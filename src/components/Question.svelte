@@ -8,7 +8,7 @@
   import type { Answer } from '../lib/study/grade'
   import { chooseOptions } from '../lib/study/options'
   import type { Grade } from '../lib/storage/schema'
-  import { audio, blocksOn, setBlocks, settings } from '../state/app.svelte'
+  import { audio, setView, settings, viewOn } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { t } from '../state/i18n.svelte'
   import { preload } from '../state/speak'
@@ -77,7 +77,12 @@
   const expectedBlocks = $derived(parseBlocks(answerValue?.blocks, answerValue?.text))
   /** Whether this card has words in sound blocks, and whether to show them (per template). */
   const hasBlocks = $derived(Object.values(card.fields).some((v) => 'blocks' in v && !!v.blocks))
-  const showBlocks = $derived(blocksOn(deck.id, template.id))
+  const showBlocks = $derived(viewOn('blocks', deck.id, template.id))
+  /** The same for klankgroepen. */
+  const hasGroups = $derived(
+    Object.values(card.fields).some((v) => 'syllables' in v && !!v.syllables),
+  )
+  const showGroups = $derived(viewOn('groups', deck.id, template.id))
   let painter = $state<BlockPainter>()
   /** Colouring: the learner's blocks that were wrong, and a message while it isn't finished. */
   let wrongBlocks = $state<number[]>([])
@@ -241,20 +246,32 @@
 
 <div
   class="question"
-  class:with-toggle={hasBlocks && method !== 'blocks'}
+  class:with-toggle={(hasBlocks || hasGroups) && method !== 'blocks'}
   class:done={phase === 'done'}
   class:right={phase === 'done' && correct}
   class:wrong={phase === 'done' && !correct}
 >
-  {#if hasBlocks && method !== 'blocks'}
-    <button
-      type="button"
-      class="blocks-toggle"
-      aria-pressed={showBlocks}
-      title={t('blocks.toggle')}
-      onclick={() => setBlocks(deck.id, template.id, !showBlocks)}
-      ><Icon name="blocks" /><span>{t('blocks.toggle')}</span></button
-    >
+  {#if (hasBlocks || hasGroups) && method !== 'blocks'}
+    <div class="views">
+      {#if hasBlocks}
+        <button
+          type="button"
+          class="view-toggle"
+          aria-pressed={showBlocks}
+          onclick={() => setView('blocks', deck.id, template.id, !showBlocks)}
+          ><Icon name="blocks" /><span>{t('blocks.toggle')}</span></button
+        >
+      {/if}
+      {#if hasGroups}
+        <button
+          type="button"
+          class="view-toggle"
+          aria-pressed={showGroups}
+          onclick={() => setView('groups', deck.id, template.id, !showGroups)}
+          ><Icon name="groups" /><span>{t('groups.toggle')}</span></button
+        >
+      {/if}
+    </div>
   {/if}
   <div class="prompt">
     {#each template.prompt as item, i (i)}
@@ -268,6 +285,7 @@
         size="big"
         withAudio={i === answerInPrompt && phase !== 'ask' && phase !== 'close' && !quick}
         blocks={showBlocks}
+        groups={showGroups}
       />
     {/each}
   </div>
@@ -367,7 +385,14 @@
           disabled={phase === 'done'}
           onclick={() => choose(option)}
         >
-          <FieldView {loaded} card={option} field={answerField} size="medium" blocks={showBlocks} />
+          <FieldView
+            {loaded}
+            card={option}
+            field={answerField}
+            size="medium"
+            blocks={showBlocks}
+            groups={showGroups}
+          />
           {#if captionField && phase === 'done' && (option.id === card.id || option.id === chosen)}
             <span
               class="caption word"
@@ -416,6 +441,7 @@
           size={pictureAnswer ? 'medium' : 'big'}
           withAudio={!quick}
           blocks={showBlocks || method === 'blocks'}
+          groups={showGroups}
         />
       {:else if sayField && !quick}
         <FieldView
@@ -427,6 +453,7 @@
           size="medium"
           withAudio
           blocks={showBlocks}
+          groups={showGroups}
         />
       {/if}
       {#if !quick}
@@ -440,6 +467,7 @@
                 size="small"
                 {voice}
                 blocks={showBlocks}
+                groups={showGroups}
               />
             {/if}
           {/each}
@@ -469,10 +497,14 @@
 </div>
 
 <style>
-  .blocks-toggle {
+  .views {
     position: absolute;
     top: 12px;
     right: 12px;
+    display: flex;
+    gap: 6px;
+  }
+  .view-toggle {
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -489,7 +521,7 @@
   .question.with-toggle {
     padding-top: 52px;
   }
-  .blocks-toggle[aria-pressed='true'] {
+  .view-toggle[aria-pressed='true'] {
     color: var(--primary-ink);
     background: var(--primary);
   }

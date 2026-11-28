@@ -349,6 +349,11 @@
           "type": "string",
           "pattern": "^[^|/]+/[kltsmdrx](\\|[^|/]+/[kltsmdrx])*$"
         },
+        "syllables": {
+          "description": "The text in klankgroepen (syllables), separated by `|`, e.g. \"bo|men\". Without the `|`s it must be the text.",
+          "type": "string",
+          "minLength": 1
+        },
         "audio": {
           "description": "Pronunciation per voice id (see `voices`).",
           "type": "object",

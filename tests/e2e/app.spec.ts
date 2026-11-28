@@ -450,8 +450,12 @@ test('Staal: colour a word in sound blocks, and show blocks while reading', asyn
   await expect(page.locator('.prompt .blocks')).toHaveCount(0)
   await page.getByRole('button', { name: 'Blokjes' }).click()
   await expect(page.locator('.prompt .blocks .block').first()).toBeVisible()
+  // Klankgroepen too: schit-te-ren in three klankgroepen.
+  await page.getByRole('button', { name: 'Klankgroepen', exact: true }).click()
+  await expect(page.locator('.prompt .group-line').first()).toBeVisible()
   await page.goto(`/#/deck/${staal.id}/settings`)
   await expect(page.getByRole('checkbox').nth(4)).toBeChecked()
+  await expect(page.getByRole('checkbox').nth(7)).toBeChecked()
 })
 
 test("a big deck's pronunciation is kept once played, not downloaded up front", async ({

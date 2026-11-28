@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["pyphen"]
+# ///
 """Build the Staal decks (public/decks/staal-groep-5 and staal-groep-4) from their word lists
 (scripts/staal/woorden.tsv and woorden-groep-4.tsv, see DECKS).
 
@@ -7,8 +11,8 @@ Staal's regelkaart for groep 5 (Malmberg), with the word filled in where the rul
 the list doesn't give it). New words get a card id, which is written back into the word list:
 ids never change, so progress is kept.
 
-Every word gets its blokjes (see scripts/staal/blokjes.py; words the rules get wrong have
-them in the blokjes column of the word list). The numbered categories get Staal's pictogram
+Every word gets its blokjes and its klankgroepen (see scripts/staal/blokjes.py; words the
+rules get wrong have their blokjes in the blokjes column of the word list). The numbered categories get Staal's pictogram
 (copied from scripts/staal/icons/<number>.webp, cut out of the category cards by
 scripts/staal/extract_icons.sh). Run `just audio public/decks/<deck>` afterwards for the
 pronunciation (Piper).
@@ -27,7 +31,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "staal"))
-from blokjes import blocks as sound_blocks, notation  # noqa: E402
+from blokjes import blocks as sound_blocks, notation, staal_klankgroepen  # noqa: E402
 
 L = lambda nl, en: {"nl": nl, "en": en}  # noqa: E731
 CREDITS = ("Rules from Staal's regelkaart for groep 5; pictograms from Staal's category cards "
@@ -322,7 +326,10 @@ def build(name: str) -> None:
         # A samenstelling's blokjes are those of its two words (nieuws + be-richt).
         parts = detail.split("+") if "+" in detail else []
         auto = "|".join(notation(p) for p in parts) if "".join(parts) == word.lower() == word else notation(word)
-        value = {"text": word, "blocks": blokjes or auto}
+        value = {"text": word, "blocks": blokjes or auto,
+                 "syllables": ""}
+        value["syllables"] = staal_klankgroepen(word, parts if "".join(parts) == word else None,
+                                          prefix="voorvoegsel" in [category, *others], sounds=value["blocks"])
         if "".join(b.split("/")[0] for b in value["blocks"].split("|")) != word:
             raise SystemExit(f"{word}: the blokjes {value['blocks']} don't spell the word")
         if audio.get(cid):

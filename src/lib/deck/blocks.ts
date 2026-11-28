@@ -84,3 +84,12 @@ export function sameBlocks(answer: Block[], expected: Block[]): boolean {
   const e = real(expected)
   return a.length === e.length && a.every((b, i) => b.text === e[i].text && b.type === e[i].type)
 }
+
+/** The klankgroepen of a text ("bo|men" → ["bo", "men"]), or undefined if they don't spell it. */
+export function parseSyllables(syllables: string | undefined, text?: string): string[] | undefined {
+  if (!syllables) return undefined
+  const groups = syllables.split('|')
+  if (groups.some((g) => !g)) return undefined
+  if (text !== undefined && groups.join('') !== text) return undefined
+  return groups
+}

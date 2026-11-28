@@ -28,7 +28,9 @@ export interface DeckProgress {
   testDate?: string
   /** Template ids whose words are shown in coloured sound blocks ("taal in blokjes"). */
   blocks?: string[]
-  /** When `templates`, `testDate` or `blocks` last changed, for merging. */
+  /** Template ids whose words are shown in coloured klankgroepen. */
+  groups?: string[]
+  /** When `templates`, `testDate`, `blocks` or `groups` last changed, for merging. */
   updatedAt: number
   /** card id → template id → record */
   items: Record<string, Record<string, ItemRecord>>

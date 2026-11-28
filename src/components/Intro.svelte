@@ -14,6 +14,7 @@
     card,
     voice,
     blocks = false,
+    groups = false,
     ondone,
   }: {
     loaded: LoadedDeck
@@ -21,6 +22,8 @@
     voice?: Voice
     /** Show the word in coloured sound blocks. */
     blocks?: boolean
+    /** Show the word in coloured klankgroepen. */
+    groups?: boolean
     ondone: () => void
   } = $props()
 
@@ -59,6 +62,7 @@
       size="big"
       withAudio
       {blocks}
+      {groups}
     />
   {/if}
   {#if translation && card.fields[translation]}

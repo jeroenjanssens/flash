@@ -148,6 +148,10 @@ export const en = {
   'method.blocks': 'colouring',
   'practice.blocks': 'Colour',
   'practice.blocksText': 'Split the word into blocks and give each block its colour.',
+  'groups.toggle': 'Klankgroepen',
+  'groups.title': 'Klankgroepen (syllables)',
+  'groups.text':
+    'Show the words in klankgroepen (syllables), coloured in turn: bo-men. Choose per way of practising; while practising, use the button in the corner.',
   'blocks.toggle': 'Blocks',
   'blocks.title': 'Blocks',
   'blocks.text':

@@ -5,7 +5,7 @@
   import { promptField } from '../lib/deck/parse'
   import type { Template } from '../lib/deck/types'
   import { addDays, dayKey } from '../lib/time'
-  import { blocksOn, save, setBlocks } from '../state/app.svelte'
+  import { save, setView, viewOn, type WordView } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { formatDate, loc, t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
@@ -38,11 +38,24 @@
     p.updatedAt = Date.now()
   }
 
-  /** Templates whose words can be shown in sound blocks (not colouring itself). */
-  const blockTemplates = $derived(
-    deck.cards.some((c) => Object.values(c.fields).some((v) => 'blocks' in v && !!v.blocks))
-      ? deck.templates.filter((x) => !x.methods?.every((m) => m === 'blocks'))
-      : [],
+  /** Ways to show words that the deck's cards have (sound blocks, klankgroepen), and the
+   * templates they can be switched on for (not colouring itself). */
+  const views = $derived(
+    (
+      [
+        ['blocks', 'blocks'],
+        ['groups', 'syllables'],
+      ] as const
+    )
+      .filter(([, prop]) =>
+        deck.cards.some((c) =>
+          Object.values(c.fields).some((v) => prop in v && !!v[prop as keyof typeof v]),
+        ),
+      )
+      .map(([view]) => view as WordView),
+  )
+  const viewTemplates = $derived(
+    deck.templates.filter((x) => !x.methods?.every((m) => m === 'blocks')),
   )
 
   const testDate = $derived(s.decks[deck.id]?.testDate ?? '')
@@ -94,24 +107,24 @@
       {/if}
     </section>
 
-    {#if blockTemplates.length}
+    {#each views as view (view)}
       <section class="panel stack">
         <div>
-          <h2>{t('blocks.title')}</h2>
-          <p class="muted">{t('blocks.text')}</p>
+          <h2>{t(`${view}.title`)}</h2>
+          <p class="muted">{t(`${view}.text`)}</p>
         </div>
-        {#each blockTemplates as tpl (tpl.id)}
+        {#each viewTemplates as tpl (tpl.id)}
           <label class="switch">
             <span><strong>{loc(tpl.name) || tpl.id}</strong></span>
             <input
               type="checkbox"
-              checked={blocksOn(deck.id, tpl.id)}
-              onchange={(e) => setBlocks(deck.id, tpl.id, e.currentTarget.checked)}
+              checked={viewOn(view, deck.id, tpl.id)}
+              onchange={(e) => setView(view, deck.id, tpl.id, e.currentTarget.checked)}
             />
           </label>
         {/each}
       </section>
-    {/if}
+    {/each}
 
     <section class="panel stack">
       <div>

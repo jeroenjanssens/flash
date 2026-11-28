@@ -19,7 +19,7 @@
   import type { Answer } from '../lib/study/grade'
   import { levelOf } from '../lib/study/stats'
   import type { ItemRecord } from '../lib/storage/schema'
-  import { audio, blocksOn, save } from '../state/app.svelte'
+  import { audio, blocksOn, save, viewOn } from '../state/app.svelte'
   import { deckById, decks, type LoadedDeck } from '../state/decks.svelte'
   import { t } from '../state/i18n.svelte'
   import { href, navigate, route } from '../state/router.svelte'
@@ -252,6 +252,7 @@
             card={current.card}
             {voice}
             blocks={blocksOn(current.deck.id, current.template.id)}
+            groups={viewOn('groups', current.deck.id, current.template.id)}
             ondone={() => (showIntro = false)}
           />
         {:else}

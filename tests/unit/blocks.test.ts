@@ -4,6 +4,7 @@ import {
   joinLikeExpected,
   letters,
   parseBlocks,
+  parseSyllables,
   sameBlocks,
 } from '../../src/lib/deck/blocks'
 import { parseDeck } from '../../src/lib/deck/parse'
@@ -51,6 +52,12 @@ describe('sound blocks', () => {
     const s = parseBlocks("'/x|s/m| /x|m/m|o/k|r/m|g/m|e/s|n/m|s/m")!
     expect(sameBlocks(joinLikeExpected(s, s), s)).toBe(true)
   })
+  it('reads klankgroepen, only when they spell the word', () => {
+    expect(parseSyllables('bo|men', 'bomen')).toEqual(['bo', 'men'])
+    expect(parseSyllables("'s mor|gens", "'s morgens")).toEqual(["'s mor", 'gens'])
+    expect(parseSyllables('bo|men', 'bommen')).toBeUndefined()
+    expect(parseSyllables('bo||men', 'bomen')).toBeUndefined()
+  })
   it('drops invalid blocks from a deck, with a warning', () => {
     const deck = testDeck()
     ;(deck.cards[0].fields.word as { blocks?: string }).blocks = 'x/m'
@@ -66,6 +73,10 @@ describe('sound blocks', () => {
     const b = emptySave('p')
     b.decks.d = { updatedAt: 2, items: {}, blocks: ['read', 'dictation'] }
     expect(mergeSaves(a, b).decks.d.blocks).toEqual(['read', 'dictation'])
+    a.decks.d.groups = ['read']
+    b.decks.d.updatedAt = 0
+    expect(mergeSaves(a, b).decks.d.groups).toEqual(['read'])
+    expect(migrate(JSON.parse(JSON.stringify(a)), 'p').decks.d.groups).toEqual(['read'])
     expect(migrate(JSON.parse(JSON.stringify(a)), 'p').decks.d.blocks).toEqual(['read'])
   })
 })

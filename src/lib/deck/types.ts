@@ -51,6 +51,8 @@ export interface TextValue {
   hint?: string
   /** Sound blocks, `letters/type|…` (see lib/deck/blocks.ts). */
   blocks?: string
+  /** Klankgroepen (syllables), separated by `|`: "bo|men". */
+  syllables?: string
   audio?: Record<string, string>
 }
 

@@ -11,7 +11,7 @@
   import { applyAnswer } from '../lib/study/apply'
   import { shuffle } from '../lib/study/options'
   import { cardsInSet, defaultSet, type CardSet } from '../lib/study/sets'
-  import { audio, blocksOn, save, setBlocks, settings } from '../state/app.svelte'
+  import { audio, save, setView, settings, viewOn } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
@@ -28,7 +28,11 @@
   const tpl = $derived(deck.templates.find((x) => x.id === template))
   const pool = $derived(tpl ? cardsInSet(deck, tpl, set, s) : [])
   const voice = $derived(pickVoice(deck.voices, s.settings.voice))
-  const showBlocks = $derived(tpl ? blocksOn(deck.id, tpl.id) : false)
+  const showBlocks = $derived(tpl ? viewOn('blocks', deck.id, tpl.id) : false)
+  const showGroups = $derived(tpl ? viewOn('groups', deck.id, tpl.id) : false)
+  const hasGroups = $derived(
+    deck.cards.some((c) => Object.values(c.fields).some((v) => 'syllables' in v && !!v.syllables)),
+  )
   const hasBlocks = $derived(
     deck.cards.some((c) => Object.values(c.fields).some((v) => 'blocks' in v && !!v.blocks)),
   )
@@ -127,6 +131,7 @@
                 as={typeof item === 'string' ? 'text' : (item.as ?? 'text')}
                 {voice}
                 blocks={showBlocks}
+                groups={showGroups}
               />
             {/each}
             <span class="tap muted small">{t('flip.tap')}</span>
@@ -140,6 +145,7 @@
               {voice}
               withAudio
               blocks={showBlocks}
+              groups={showGroups}
             />
             {#each tpl.reveal ?? [] as item (promptField(item))}
               <FieldView
@@ -148,20 +154,32 @@
                 field={promptField(item)}
                 size="small"
                 blocks={showBlocks}
+                groups={showGroups}
               />
             {/each}
           </div>
         </button>
       {/key}
-      {#if hasBlocks}
+      {#if hasBlocks || hasGroups}
         <div class="row blocks-row">
-          <button
-            type="button"
-            class="chip"
-            aria-pressed={showBlocks}
-            onclick={() => setBlocks(deck.id, tpl.id, !showBlocks)}
-            ><Icon name="blocks" />{t('blocks.toggle')}</button
-          >
+          {#if hasBlocks}
+            <button
+              type="button"
+              class="chip"
+              aria-pressed={showBlocks}
+              onclick={() => setView('blocks', deck.id, tpl.id, !showBlocks)}
+              ><Icon name="blocks" />{t('blocks.toggle')}</button
+            >
+          {/if}
+          {#if hasGroups}
+            <button
+              type="button"
+              class="chip"
+              aria-pressed={showGroups}
+              onclick={() => setView('groups', deck.id, tpl.id, !showGroups)}
+              ><Icon name="groups" />{t('groups.toggle')}</button
+            >
+          {/if}
         </div>
       {/if}
       <div class="row marks" class:hidden={!flipped}>

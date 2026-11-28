@@ -3,9 +3,9 @@
   "format": "flash-deck",
   "formatVersion": 1,
   "id": "0b6f2c43-7f53-4d0e-9a5c-6c2d0e8a7b15",
-  "revision": 4,
+  "revision": 14,
   "createdAt": "2026-11-27T16:48:19+01:00",
-  "updatedAt": "2026-11-27T23:38:29+01:00",
+  "updatedAt": "2026-11-28T11:38:09+01:00",
   "title": {
     "nl": "Staal spelling groep 5",
     "en": "Staal spelling, group 5"
@@ -298,6 +298,7 @@
         "word": {
           "text": "stroop",
           "blocks": "s/m|t/m|r/m|oo/l|p/m",
+          "syllables": "stroop",
           "audio": {
             "male": "media/audio/male/2NZKCovI5U-word.mp3"
           }
@@ -330,6 +331,7 @@
         "word": {
           "text": "spreuk",
           "blocks": "s/m|p/m|r/m|eu/t|k/m",
+          "syllables": "spreuk",
           "audio": {
             "male": "media/audio/male/L03TK2J7Sq-word.mp3"
           }
@@ -362,6 +364,7 @@
         "word": {
           "text": "strop",
           "blocks": "s/m|t/m|r/m|o/k|p/m",
+          "syllables": "strop",
           "audio": {
             "male": "media/audio/male/2IWJV2lGiH-word.mp3"
           }
@@ -394,6 +397,7 @@
         "word": {
           "text": "straft",
           "blocks": "s/m|t/m|r/m|a/k|f/m|t/m",
+          "syllables": "straft",
           "audio": {
             "male": "media/audio/male/fjBk0txllj-word.mp3"
           }
@@ -426,6 +430,7 @@
         "word": {
           "text": "arts",
           "blocks": "a/k|r/m|t/m|s/m",
+          "syllables": "arts",
           "audio": {
             "male": "media/audio/male/hXtCcgS8Xw-word.mp3"
           }
@@ -458,6 +463,7 @@
         "word": {
           "text": "films",
           "blocks": "f/m|i/k|l/m|m/m|s/m",
+          "syllables": "films",
           "audio": {
             "male": "media/audio/male/rqUP6zxUAB-word.mp3"
           }
@@ -490,6 +496,7 @@
         "word": {
           "text": "stampt",
           "blocks": "s/m|t/m|a/k|m/m|p/m|t/m",
+          "syllables": "stampt",
           "audio": {
             "male": "media/audio/male/XCKQImdoI6-word.mp3"
           }
@@ -522,6 +529,7 @@
         "word": {
           "text": "zwerft",
           "blocks": "z/m|w/m|e/k|r/m|f/m|t/m",
+          "syllables": "zwerft",
           "audio": {
             "male": "media/audio/male/54OWzmq6Nd-word.mp3"
           }
@@ -554,6 +562,7 @@
         "word": {
           "text": "tjilpt",
           "blocks": "t/m|j/m|i/k|l/m|p/m|t/m",
+          "syllables": "tjilpt",
           "audio": {
             "male": "media/audio/male/z8YQeySEyJ-word.mp3"
           }
@@ -586,6 +595,7 @@
         "word": {
           "text": "zwermt",
           "blocks": "z/m|w/m|e/k|r/m|m/m|t/m",
+          "syllables": "zwermt",
           "audio": {
             "male": "media/audio/male/qp7EwaP5Vu-word.mp3"
           }
@@ -618,6 +628,7 @@
         "word": {
           "text": "half",
           "blocks": "h/m|a/k|l/m|f/m",
+          "syllables": "half",
           "audio": {
             "male": "media/audio/male/KtPh7VMSAJ-word.mp3"
           }
@@ -650,6 +661,7 @@
         "word": {
           "text": "kalf",
           "blocks": "k/m|a/k|l/m|f/m",
+          "syllables": "kalf",
           "audio": {
             "male": "media/audio/male/lVr1u2lZ7N-word.mp3"
           }
@@ -682,6 +694,7 @@
         "word": {
           "text": "wolf",
           "blocks": "w/m|o/k|l/m|f/m",
+          "syllables": "wolf",
           "audio": {
             "male": "media/audio/male/3LCjv0fCyS-word.mp3"
           }
@@ -714,6 +727,7 @@
         "word": {
           "text": "berg",
           "blocks": "b/m|e/k|r/m|g/m",
+          "syllables": "berg",
           "audio": {
             "male": "media/audio/male/yDcZiq6nj0-word.mp3"
           }
@@ -746,6 +760,7 @@
         "word": {
           "text": "zwerm",
           "blocks": "z/m|w/m|e/k|r/m|m/m",
+          "syllables": "zwerm",
           "audio": {
             "male": "media/audio/male/hDLdQrkgIU-word.mp3"
           }
@@ -778,6 +793,7 @@
         "word": {
           "text": "worm",
           "blocks": "w/m|o/k|r/m|m/m",
+          "syllables": "worm",
           "audio": {
             "male": "media/audio/male/Dxx33QWYLr-word.mp3"
           }
@@ -810,6 +826,7 @@
         "word": {
           "text": "werp",
           "blocks": "w/m|e/k|r/m|p/m",
+          "syllables": "werp",
           "audio": {
             "male": "media/audio/male/pFMSxCm10r-word.mp3"
           }
@@ -842,6 +859,7 @@
         "word": {
           "text": "hoorn",
           "blocks": "h/m|oo/l|r/m|n/m",
+          "syllables": "hoorn",
           "audio": {
             "male": "media/audio/male/I4QeWZvVet-word.mp3"
           }
@@ -874,6 +892,7 @@
         "word": {
           "text": "kern",
           "blocks": "k/m|e/k|r/m|n/m",
+          "syllables": "kern",
           "audio": {
             "male": "media/audio/male/PFXVSBbDiA-word.mp3"
           }
@@ -906,6 +925,7 @@
         "word": {
           "text": "hulp",
           "blocks": "h/m|u/k|l/m|p/m",
+          "syllables": "hulp",
           "audio": {
             "male": "media/audio/male/AiZZAQi5Qg-word.mp3"
           }
@@ -938,6 +958,7 @@
         "word": {
           "text": "brengen",
           "blocks": "b/m|r/m|e/k|ng/m|e/s|n/m",
+          "syllables": "bren|gen",
           "audio": {
             "male": "media/audio/male/aX579SmgIh-word.mp3"
           }
@@ -970,6 +991,7 @@
         "word": {
           "text": "wringen",
           "blocks": "w/m|r/m|i/k|ng/m|e/s|n/m",
+          "syllables": "wrin|gen",
           "audio": {
             "male": "media/audio/male/ETP7kaiKbq-word.mp3"
           }
@@ -1002,6 +1024,7 @@
         "word": {
           "text": "zanger",
           "blocks": "z/m|a/k|ng/m|e/s|r/m",
+          "syllables": "zan|ger",
           "audio": {
             "male": "media/audio/male/r1MfyQrARQ-word.mp3"
           }
@@ -1034,6 +1057,7 @@
         "word": {
           "text": "verrassing",
           "blocks": "v/m|e/s|r/m|r/m|a/k|s/m|s/m|i/k|ng/m",
+          "syllables": "ver|ra|ssing",
           "audio": {
             "male": "media/audio/male/rTajjYnPiU-word.mp3"
           }
@@ -1066,6 +1090,7 @@
         "word": {
           "text": "uitbreiding",
           "blocks": "ui/t|t/m|b/m|r/m|ei/t|d/m|i/k|ng/m",
+          "syllables": "uit|brei|ding",
           "audio": {
             "male": "media/audio/male/hVDQTN5hd3-word.mp3"
           }
@@ -1098,6 +1123,7 @@
         "word": {
           "text": "tangen",
           "blocks": "t/m|a/k|ng/m|e/s|n/m",
+          "syllables": "tan|gen",
           "audio": {
             "male": "media/audio/male/MsFzz8IVxV-word.mp3"
           }
@@ -1130,6 +1156,7 @@
         "word": {
           "text": "triangel",
           "blocks": "t/m|r/m|i/l|a/k|ng/m|e/s|l/m",
+          "syllables": "tri|an|gel",
           "audio": {
             "male": "media/audio/male/1XMFTRsU2c-word.mp3"
           }
@@ -1162,6 +1189,7 @@
         "word": {
           "text": "meng",
           "blocks": "m/m|e/k|ng/m",
+          "syllables": "meng",
           "audio": {
             "male": "media/audio/male/ZH1rOhavda-word.mp3"
           }
@@ -1194,6 +1222,7 @@
         "word": {
           "text": "kringen",
           "blocks": "k/m|r/m|i/k|ng/m|e/s|n/m",
+          "syllables": "krin|gen",
           "audio": {
             "male": "media/audio/male/yZDgzVR7cJ-word.mp3"
           }
@@ -1226,6 +1255,7 @@
         "word": {
           "text": "koning",
           "blocks": "k/m|o/l|n/m|i/k|ng/m",
+          "syllables": "ko|ning",
           "audio": {
             "male": "media/audio/male/RPVqdJcWJU-word.mp3"
           }
@@ -1258,6 +1288,7 @@
         "word": {
           "text": "lucht",
           "blocks": "l/m|u/k|ch/m|t/m",
+          "syllables": "lucht",
           "audio": {
             "male": "media/audio/male/kZSOmYPwk5-word.mp3"
           }
@@ -1290,6 +1321,7 @@
         "word": {
           "text": "nicht",
           "blocks": "n/m|i/k|ch/m|t/m",
+          "syllables": "nicht",
           "audio": {
             "male": "media/audio/male/jmzOhq5h3Q-word.mp3"
           }
@@ -1322,6 +1354,7 @@
         "word": {
           "text": "specht",
           "blocks": "s/m|p/m|e/k|ch/m|t/m",
+          "syllables": "specht",
           "audio": {
             "male": "media/audio/male/6c42b8Rtjv-word.mp3"
           }
@@ -1354,6 +1387,7 @@
         "word": {
           "text": "tachtig",
           "blocks": "t/m|a/k|ch/m|t/m|i/s|g/m",
+          "syllables": "tach|tig",
           "audio": {
             "male": "media/audio/male/7SiLFF1K91-word.mp3"
           }
@@ -1386,6 +1420,7 @@
         "word": {
           "text": "bericht",
           "blocks": "b/m|e/s|r/m|i/k|ch/m|t/m",
+          "syllables": "be|richt",
           "audio": {
             "male": "media/audio/male/UWsMxDXH83-word.mp3"
           }
@@ -1422,6 +1457,7 @@
         "word": {
           "text": "verwachten",
           "blocks": "v/m|e/s|r/m|w/m|a/k|ch/m|t/m|e/s|n/m",
+          "syllables": "ver|wach|ten",
           "audio": {
             "male": "media/audio/male/hLWJPyKSni-word.mp3"
           }
@@ -1454,6 +1490,7 @@
         "word": {
           "text": "kachel",
           "blocks": "k/m|a/k|ch/m|e/s|l/m",
+          "syllables": "ka|chel",
           "audio": {
             "male": "media/audio/male/LIDfe3Xxbg-word.mp3"
           }
@@ -1486,6 +1523,7 @@
         "word": {
           "text": "zich",
           "blocks": "z/m|i/k|ch/m",
+          "syllables": "zich",
           "audio": {
             "male": "media/audio/male/TY4RqqUXAe-word.mp3"
           }
@@ -1518,6 +1556,7 @@
         "word": {
           "text": "knechten",
           "blocks": "k/m|n/m|e/k|ch/m|t/m|e/s|n/m",
+          "syllables": "knech|ten",
           "audio": {
             "male": "media/audio/male/gXmQsBl0zi-word.mp3"
           }
@@ -1550,6 +1589,7 @@
         "word": {
           "text": "nachtegaal",
           "blocks": "n/m|a/k|ch/m|t/m|e/s|g/m|aa/l|l/m",
+          "syllables": "nach|te|gaal",
           "audio": {
             "male": "media/audio/male/VvEhYE4fY7-word.mp3"
           }
@@ -1582,6 +1622,7 @@
         "word": {
           "text": "bedankt",
           "blocks": "b/m|e/s|d/m|a/k|nk/m|t/m",
+          "syllables": "be|dankt",
           "audio": {
             "male": "media/audio/male/LFMRaOClIi-word.mp3"
           }
@@ -1614,6 +1655,7 @@
         "word": {
           "text": "pink",
           "blocks": "p/m|i/k|nk/m",
+          "syllables": "pink",
           "audio": {
             "male": "media/audio/male/Sc3J4JVb96-word.mp3"
           }
@@ -1646,6 +1688,7 @@
         "word": {
           "text": "danken",
           "blocks": "d/m|a/k|nk/m|e/s|n/m",
+          "syllables": "dan|ken",
           "audio": {
             "male": "media/audio/male/Kgssiwe2R9-word.mp3"
           }
@@ -1678,6 +1721,7 @@
         "word": {
           "text": "vinken",
           "blocks": "v/m|i/k|nk/m|e/s|n/m",
+          "syllables": "vin|ken",
           "audio": {
             "male": "media/audio/male/uK49ZXFai7-word.mp3"
           }
@@ -1710,6 +1754,7 @@
         "word": {
           "text": "vonk",
           "blocks": "v/m|o/k|nk/m",
+          "syllables": "vonk",
           "audio": {
             "male": "media/audio/male/OMLaKIh7iv-word.mp3"
           }
@@ -1742,6 +1787,7 @@
         "word": {
           "text": "stinkt",
           "blocks": "s/m|t/m|i/k|nk/m|t/m",
+          "syllables": "stinkt",
           "audio": {
             "male": "media/audio/male/B945cUu0zG-word.mp3"
           }
@@ -1774,6 +1820,7 @@
         "word": {
           "text": "bonken",
           "blocks": "b/m|o/k|nk/m|e/s|n/m",
+          "syllables": "bon|ken",
           "audio": {
             "male": "media/audio/male/Ms0bn169Fm-word.mp3"
           }
@@ -1806,6 +1853,7 @@
         "word": {
           "text": "denk",
           "blocks": "d/m|e/k|nk/m",
+          "syllables": "denk",
           "audio": {
             "male": "media/audio/male/FiwPw8Mgw0-word.mp3"
           }
@@ -1838,6 +1886,7 @@
         "word": {
           "text": "jonkvrouw",
           "blocks": "j/m|o/k|nk/m|v/m|r/m|ou/t|w/m",
+          "syllables": "jonk|vrouw",
           "audio": {
             "male": "media/audio/male/bg04mqqkQY-word.mp3"
           }
@@ -1870,6 +1919,7 @@
         "word": {
           "text": "klank",
           "blocks": "k/m|l/m|a/k|nk/m",
+          "syllables": "klank",
           "audio": {
             "male": "media/audio/male/zeyz5pSBRG-word.mp3"
           }
@@ -1902,6 +1952,7 @@
         "word": {
           "text": "eb",
           "blocks": "e/k|b/m",
+          "syllables": "eb",
           "audio": {
             "male": "media/audio/male/JAfx9wKzwO-word.mp3"
           }
@@ -1934,6 +1985,7 @@
         "word": {
           "text": "heb",
           "blocks": "h/m|e/k|b/m",
+          "syllables": "heb",
           "audio": {
             "male": "media/audio/male/8tx5qxTv2f-word.mp3"
           }
@@ -1966,6 +2018,7 @@
         "word": {
           "text": "web",
           "blocks": "w/m|e/k|b/m",
+          "syllables": "web",
           "audio": {
             "male": "media/audio/male/SdyBreos4s-word.mp3"
           }
@@ -1998,6 +2051,7 @@
         "word": {
           "text": "drab",
           "blocks": "d/m|r/m|a/k|b/m",
+          "syllables": "drab",
           "audio": {
             "male": "media/audio/male/Pm4LzW66m5-word.mp3"
           }
@@ -2030,6 +2084,7 @@
         "word": {
           "text": "krab",
           "blocks": "k/m|r/m|a/k|b/m",
+          "syllables": "krab",
           "audio": {
             "male": "media/audio/male/EI9aNqCp1l-word.mp3"
           }
@@ -2062,6 +2117,7 @@
         "word": {
           "text": "slab",
           "blocks": "s/m|l/m|a/k|b/m",
+          "syllables": "slab",
           "audio": {
             "male": "media/audio/male/84XVO6WS5h-word.mp3"
           }
@@ -2094,6 +2150,7 @@
         "word": {
           "text": "Bob",
           "blocks": "B/m|o/k|b/m",
+          "syllables": "Bob",
           "audio": {
             "male": "media/audio/male/TjMrYOVPF3-word.mp3"
           }
@@ -2126,6 +2183,7 @@
         "word": {
           "text": "Job",
           "blocks": "J/m|o/k|b/m",
+          "syllables": "Job",
           "audio": {
             "male": "media/audio/male/PlyQEsJ9p0-word.mp3"
           }
@@ -2158,6 +2216,7 @@
         "word": {
           "text": "Rob",
           "blocks": "R/m|o/k|b/m",
+          "syllables": "Rob",
           "audio": {
             "male": "media/audio/male/cKOgMwNwyx-word.mp3"
           }
@@ -2190,6 +2249,7 @@
         "word": {
           "text": "rib",
           "blocks": "r/m|i/k|b/m",
+          "syllables": "rib",
           "audio": {
             "male": "media/audio/male/4XMiatesT8-word.mp3"
           }
@@ -2222,6 +2282,7 @@
         "word": {
           "text": "beneden",
           "blocks": "b/m|e/s|n/m|e/l|d/m|e/s|n/m",
+          "syllables": "be|ne|den",
           "audio": {
             "male": "media/audio/male/LNiCIIjqOT-word.mp3"
           }
@@ -2254,6 +2315,7 @@
         "word": {
           "text": "bezocht",
           "blocks": "b/m|e/s|z/m|o/k|ch/m|t/m",
+          "syllables": "be|zocht",
           "audio": {
             "male": "media/audio/male/0jdt00wXhP-word.mp3"
           }
@@ -2286,6 +2348,7 @@
         "word": {
           "text": "gemengd",
           "blocks": "g/m|e/s|m/m|e/k|ng/m|d/m",
+          "syllables": "ge|mengd",
           "audio": {
             "male": "media/audio/male/gThRUL5VeC-word.mp3"
           }
@@ -2318,6 +2381,7 @@
         "word": {
           "text": "geschikt",
           "blocks": "g/m|e/s|sch/m|i/k|k/m|t/m",
+          "syllables": "ge|schikt",
           "audio": {
             "male": "media/audio/male/OUWnasCjX6-word.mp3"
           }
@@ -2350,6 +2414,7 @@
         "word": {
           "text": "gesteente",
           "blocks": "g/m|e/s|s/m|t/m|ee/l|n/m|t/m|e/s",
+          "syllables": "ge|steen|te",
           "audio": {
             "male": "media/audio/male/ILMSyykjyb-word.mp3"
           }
@@ -2382,6 +2447,7 @@
         "word": {
           "text": "vereist",
           "blocks": "v/m|e/s|r/m|ei/t|s/m|t/m",
+          "syllables": "ver|eist",
           "audio": {
             "male": "media/audio/male/roX0rAF7on-word.mp3"
           }
@@ -2414,6 +2480,7 @@
         "word": {
           "text": "verroest",
           "blocks": "v/m|e/s|r/m|r/m|oe/t|s/m|t/m",
+          "syllables": "ver|roest",
           "audio": {
             "male": "media/audio/male/vZBcnsakBD-word.mp3"
           }
@@ -2446,6 +2513,7 @@
         "word": {
           "text": "verhongeren",
           "blocks": "v/m|e/s|r/m|h/m|o/k|ng/m|e/s|r/m|e/s|n/m",
+          "syllables": "ver|hon|ge|ren",
           "audio": {
             "male": "media/audio/male/6Y3Bmr63L7-word.mp3"
           }
@@ -2478,6 +2546,7 @@
         "word": {
           "text": "meteen",
           "blocks": "m/m|e/s|t/m|ee/l|n/m",
+          "syllables": "me|teen",
           "audio": {
             "male": "media/audio/male/YjbMbzYx8d-word.mp3"
           }
@@ -2510,6 +2579,7 @@
         "word": {
           "text": "kabouters",
           "blocks": "k/m|a/l|b/m|ou/t|t/m|e/s|r/m|s/m",
+          "syllables": "ka|bou|ters",
           "audio": {
             "male": "media/audio/male/p45uZy3BsK-word.mp3"
           }
@@ -2542,6 +2612,7 @@
         "word": {
           "text": "kleuren",
           "blocks": "k/m|l/m|eu/t|r/m|e/s|n/m",
+          "syllables": "kleu|ren",
           "audio": {
             "male": "media/audio/male/1umDNwaAmR-word.mp3"
           }
@@ -2574,6 +2645,7 @@
         "word": {
           "text": "getuige",
           "blocks": "g/m|e/s|t/m|ui/t|g/m|e/s",
+          "syllables": "ge|tui|ge",
           "audio": {
             "male": "media/audio/male/5EMhzl2wM9-word.mp3"
           }
@@ -2606,6 +2678,7 @@
         "word": {
           "text": "buitenlands",
           "blocks": "b/m|ui/t|t/m|e/s|n/m|l/m|a/k|n/m|d/m|s/m",
+          "syllables": "bui|ten|lands",
           "audio": {
             "male": "media/audio/male/9w5xh0ChvL-word.mp3"
           }
@@ -2638,6 +2711,7 @@
         "word": {
           "text": "eenvoudig",
           "blocks": "ee/l|n/m|v/m|ou/t|d/m|i/s|g/m",
+          "syllables": "een|vou|dig",
           "audio": {
             "male": "media/audio/male/IcS4npwuwh-word.mp3"
           }
@@ -2670,6 +2744,7 @@
         "word": {
           "text": "vernietigen",
           "blocks": "v/m|e/s|r/m|n/m|ie/t|t/m|i/s|g/m|e/s|n/m",
+          "syllables": "ver|nie|ti|gen",
           "audio": {
             "male": "media/audio/male/PbxaOHzV42-word.mp3"
           }
@@ -2702,6 +2777,7 @@
         "word": {
           "text": "rijkelijk",
           "blocks": "r/m|ij/t|k/m|e/s|l/m|ij/s|k/m",
+          "syllables": "rij|ke|lijk",
           "audio": {
             "male": "media/audio/male/9aC1Jafrxk-word.mp3"
           }
@@ -2734,6 +2810,7 @@
         "word": {
           "text": "wijzen",
           "blocks": "w/m|ij/t|z/m|e/s|n/m",
+          "syllables": "wij|zen",
           "audio": {
             "male": "media/audio/male/bALoZU3pZF-word.mp3"
           }
@@ -2766,6 +2843,7 @@
         "word": {
           "text": "stiekem",
           "blocks": "s/m|t/m|ie/t|k/m|e/s|m/m",
+          "syllables": "stie|kem",
           "audio": {
             "male": "media/audio/male/Yu4uX1IFkZ-word.mp3"
           }
@@ -2798,6 +2876,7 @@
         "word": {
           "text": "trouwen",
           "blocks": "t/m|r/m|ou/t|w/m|e/s|n/m",
+          "syllables": "trou|wen",
           "audio": {
             "male": "media/audio/male/NSiM6EpxN9-word.mp3"
           }
@@ -2830,6 +2909,7 @@
         "word": {
           "text": "pienter",
           "blocks": "p/m|ie/t|n/m|t/m|e/s|r/m",
+          "syllables": "pien|ter",
           "audio": {
             "male": "media/audio/male/mkeyPnmRbF-word.mp3"
           }
@@ -2862,6 +2942,7 @@
         "word": {
           "text": "bevestigen",
           "blocks": "b/m|e/s|v/m|e/k|s/m|t/m|i/s|g/m|e/s|n/m",
+          "syllables": "be|ves|ti|gen",
           "audio": {
             "male": "media/audio/male/D2auwI37pY-word.mp3"
           }
@@ -2894,6 +2975,7 @@
         "word": {
           "text": "artikel",
           "blocks": "a/k|r/m|t/m|i/l|k/m|e/s|l/m",
+          "syllables": "ar|ti|kel",
           "audio": {
             "male": "media/audio/male/SS7uddRo4L-word.mp3"
           }
@@ -2930,6 +3012,7 @@
         "word": {
           "text": "asfalt",
           "blocks": "a/k|s/m|f/m|a/k|l/m|t/m",
+          "syllables": "as|falt",
           "audio": {
             "male": "media/audio/male/Co7oWDMgYa-word.mp3"
           }
@@ -2962,6 +3045,7 @@
         "word": {
           "text": "uitzondering",
           "blocks": "ui/t|t/m|z/m|o/k|n/m|d/m|e/s|r/m|i/k|ng/m",
+          "syllables": "uit|zon|de|ring",
           "audio": {
             "male": "media/audio/male/BdlmW0kv17-word.mp3"
           }
@@ -2994,6 +3078,7 @@
         "word": {
           "text": "waarde",
           "blocks": "w/m|aa/l|r/m|d/m|e/s",
+          "syllables": "waar|de",
           "audio": {
             "male": "media/audio/male/3yx24SEqv4-word.mp3"
           }
@@ -3026,6 +3111,7 @@
         "word": {
           "text": "sponsor",
           "blocks": "s/m|p/m|o/k|n/m|s/m|o/k|r/m",
+          "syllables": "spon|sor",
           "audio": {
             "male": "media/audio/male/kF7YztNmdP-word.mp3"
           }
@@ -3058,6 +3144,7 @@
         "word": {
           "text": "optimaal",
           "blocks": "o/k|p/m|t/m|i/l|m/m|aa/l|l/m",
+          "syllables": "op|ti|maal",
           "audio": {
             "male": "media/audio/male/vg7nclWU0T-word.mp3"
           }
@@ -3090,6 +3177,7 @@
         "word": {
           "text": "morgen",
           "blocks": "m/m|o/k|r/m|g/m|e/s|n/m",
+          "syllables": "mor|gen",
           "audio": {
             "male": "media/audio/male/Lei95WKUZ7-word.mp3"
           }
@@ -3122,6 +3210,7 @@
         "word": {
           "text": "dolfijn",
           "blocks": "d/m|o/k|l/m|f/m|ij/t|n/m",
+          "syllables": "dol|fijn",
           "audio": {
             "male": "media/audio/male/6ME2KmtdZ0-word.mp3"
           }
@@ -3154,6 +3243,7 @@
         "word": {
           "text": "amusant",
           "blocks": "a/l|m/m|u/l|s/m|a/k|n/m|t/m",
+          "syllables": "a|mu|sant",
           "audio": {
             "male": "media/audio/male/0VUZDLXe2J-word.mp3"
           }
@@ -3186,6 +3276,7 @@
         "word": {
           "text": "patat",
           "blocks": "p/m|a/l|t/m|a/k|t/m",
+          "syllables": "pa|tat",
           "audio": {
             "male": "media/audio/male/dfYdv3svlb-word.mp3"
           }
@@ -3218,6 +3309,7 @@
         "word": {
           "text": "patroon",
           "blocks": "p/m|a/l|t/m|r/m|oo/l|n/m",
+          "syllables": "pa|troon",
           "audio": {
             "male": "media/audio/male/X7guqxL8UW-word.mp3"
           }
@@ -3250,6 +3342,7 @@
         "word": {
           "text": "gazon",
           "blocks": "g/m|a/l|z/m|o/k|n/m",
+          "syllables": "ga|zon",
           "audio": {
             "male": "media/audio/male/1AdDlQxrl5-word.mp3"
           }
@@ -3282,6 +3375,7 @@
         "word": {
           "text": "kaneel",
           "blocks": "k/m|a/l|n/m|ee/l|l/m",
+          "syllables": "ka|neel",
           "audio": {
             "male": "media/audio/male/ShblvH7Hph-word.mp3"
           }
@@ -3314,6 +3408,7 @@
         "word": {
           "text": "matras",
           "blocks": "m/m|a/l|t/m|r/m|a/k|s/m",
+          "syllables": "ma|tras",
           "audio": {
             "male": "media/audio/male/5O90LT5nA9-word.mp3"
           }
@@ -3346,6 +3441,7 @@
         "word": {
           "text": "tapijt",
           "blocks": "t/m|a/l|p/m|ij/t|t/m",
+          "syllables": "ta|pijt",
           "audio": {
             "male": "media/audio/male/O15SEOcOm9-word.mp3"
           }
@@ -3378,6 +3474,7 @@
         "word": {
           "text": "salade",
           "blocks": "s/m|a/l|l/m|a/l|d/m|e/s",
+          "syllables": "sa|la|de",
           "audio": {
             "male": "media/audio/male/HlRskJ8cEw-word.mp3"
           }
@@ -3410,6 +3507,7 @@
         "word": {
           "text": "kanon",
           "blocks": "k/m|a/l|n/m|o/k|n/m",
+          "syllables": "ka|non",
           "audio": {
             "male": "media/audio/male/Pe39XiY7fN-word.mp3"
           }
@@ -3442,6 +3540,7 @@
         "word": {
           "text": "fazant",
           "blocks": "f/m|a/l|z/m|a/k|n/m|t/m",
+          "syllables": "fa|zant",
           "audio": {
             "male": "media/audio/male/e2pnftBKzD-word.mp3"
           }
@@ -3474,6 +3573,7 @@
         "word": {
           "text": "cello",
           "blocks": "c/m|e/k|l/m|l/m|o/l",
+          "syllables": "ce|llo",
           "audio": {
             "male": "media/audio/male/0Rnk18wGTG-word.mp3"
           }
@@ -3506,6 +3606,7 @@
         "word": {
           "text": "cement",
           "blocks": "c/m|e/s|m/m|e/k|n/m|t/m",
+          "syllables": "ce|ment",
           "audio": {
             "male": "media/audio/male/kcqrbm5LVo-word.mp3"
           }
@@ -3538,6 +3639,7 @@
         "word": {
           "text": "cider",
           "blocks": "c/m|i/l|d/m|e/s|r/m",
+          "syllables": "ci|der",
           "audio": {
             "male": "media/audio/male/mn0rrnJaWl-word.mp3"
           }
@@ -3570,6 +3672,7 @@
         "word": {
           "text": "cilinder",
           "blocks": "c/m|i/l|l/m|i/k|n/m|d/m|e/s|r/m",
+          "syllables": "ci|lin|der",
           "audio": {
             "male": "media/audio/male/7ZDd9qcPZg-word.mp3"
           }
@@ -3602,6 +3705,7 @@
         "word": {
           "text": "cellulose",
           "blocks": "c/m|e/k|l/m|l/m|u/l|l/m|o/l|s/m|e/s",
+          "syllables": "ce|llu|lo|se",
           "audio": {
             "male": "media/audio/male/Dkn6FKYBdG-word.mp3"
           }
@@ -3634,6 +3738,7 @@
         "word": {
           "text": "centrisch",
           "blocks": "c/m|e/k|n/m|t/m|r/m|i/k|sch/m",
+          "syllables": "cen|trisch",
           "audio": {
             "male": "media/audio/male/Valkhdbi57-word.mp3"
           }
@@ -3666,6 +3771,7 @@
         "word": {
           "text": "euro's",
           "blocks": "eu/t|r/m|o/l|'/x|s/m",
+          "syllables": "eu|ro's",
           "audio": {
             "male": "media/audio/male/7FekQouopW-word.mp3"
           }
@@ -3698,6 +3804,7 @@
         "word": {
           "text": "motto's",
           "blocks": "m/m|o/k|t/m|t/m|o/l|'/x|s/m",
+          "syllables": "mo|tto's",
           "audio": {
             "male": "media/audio/male/sGLz4xkVsp-word.mp3"
           }
@@ -3730,6 +3837,7 @@
         "word": {
           "text": "gorilla's",
           "blocks": "g/m|o/l|r/m|i/k|l/m|l/m|a/l|'/x|s/m",
+          "syllables": "go|ri|lla's",
           "audio": {
             "male": "media/audio/male/nFJupqUGSP-word.mp3"
           }
@@ -3762,6 +3870,7 @@
         "word": {
           "text": "diploma's",
           "blocks": "d/m|i/l|p/m|l/m|o/l|m/m|a/l|'/x|s/m",
+          "syllables": "di|plo|ma's",
           "audio": {
             "male": "media/audio/male/epSiU7YsJw-word.mp3"
           }
@@ -3794,6 +3903,7 @@
         "word": {
           "text": "piano's",
           "blocks": "p/m|i/l|a/l|n/m|o/l|'/x|s/m",
+          "syllables": "pi|a|no's",
           "audio": {
             "male": "media/audio/male/WJftGiXwpY-word.mp3"
           }
@@ -3826,6 +3936,7 @@
         "word": {
           "text": "pagina's",
           "blocks": "p/m|a/l|g/m|i/l|n/m|a/l|'/x|s/m",
+          "syllables": "pa|gi|na's",
           "audio": {
             "male": "media/audio/male/M2BKu465p4-word.mp3"
           }
@@ -3858,6 +3969,7 @@
         "word": {
           "text": "paprika's",
           "blocks": "p/m|a/l|p/m|r/m|i/l|k/m|a/l|'/x|s/m",
+          "syllables": "pa|pri|ka's",
           "audio": {
             "male": "media/audio/male/s73iGf53VO-word.mp3"
           }
@@ -3890,6 +4002,7 @@
         "word": {
           "text": "panda's",
           "blocks": "p/m|a/k|n/m|d/m|a/l|'/x|s/m",
+          "syllables": "pan|da's",
           "audio": {
             "male": "media/audio/male/pEYdJtgBqi-word.mp3"
           }
@@ -3922,6 +4035,7 @@
         "word": {
           "text": "mamma's",
           "blocks": "m/m|a/k|m/m|m/m|a/l|'/x|s/m",
+          "syllables": "ma|mma's",
           "audio": {
             "male": "media/audio/male/MUJXG2oI1p-word.mp3"
           }
@@ -3954,6 +4068,7 @@
         "word": {
           "text": "ara's",
           "blocks": "a/l|r/m|a/l|'/x|s/m",
+          "syllables": "a|ra's",
           "audio": {
             "male": "media/audio/male/uyZ3iTQjSi-word.mp3"
           }
@@ -3986,6 +4101,7 @@
         "word": {
           "text": "cello's",
           "blocks": "c/m|e/k|l/m|l/m|o/l|'/x|s/m",
+          "syllables": "ce|llo's",
           "audio": {
             "male": "media/audio/male/wzYEC3vst4-word.mp3"
           }
@@ -4018,6 +4134,7 @@
         "word": {
           "text": "mannetje",
           "blocks": "m/m|a/k|n/m|n/m|e/s|t/m|j/m|e/s",
+          "syllables": "ma|nnet|je",
           "audio": {
             "male": "media/audio/male/k5lZ4xO92T-word.mp3"
           }
@@ -4050,6 +4167,7 @@
         "word": {
           "text": "snorretje",
           "blocks": "s/m|n/m|o/k|r/m|r/m|e/s|t/m|j/m|e/s",
+          "syllables": "sno|rret|je",
           "audio": {
             "male": "media/audio/male/MqbsvN6XnA-word.mp3"
           }
@@ -4082,6 +4200,7 @@
         "word": {
           "text": "kartonnetje",
           "blocks": "k/m|a/k|r/m|t/m|o/k|n/m|n/m|e/s|t/m|j/m|e/s",
+          "syllables": "kar|to|nnet|je",
           "audio": {
             "male": "media/audio/male/NurslxAQk3-word.mp3"
           }
@@ -4114,6 +4233,7 @@
         "word": {
           "text": "tonnetje",
           "blocks": "t/m|o/k|n/m|n/m|e/s|t/m|j/m|e/s",
+          "syllables": "to|nnet|je",
           "audio": {
             "male": "media/audio/male/91kdKIAmdR-word.mp3"
           }
@@ -4146,6 +4266,7 @@
         "word": {
           "text": "brilletjes",
           "blocks": "b/m|r/m|i/k|l/m|l/m|e/s|t/m|j/m|e/s|s/m",
+          "syllables": "bri|llet|jes",
           "audio": {
             "male": "media/audio/male/J9NQiSTfvj-word.mp3"
           }
@@ -4178,6 +4299,7 @@
         "word": {
           "text": "pennetje",
           "blocks": "p/m|e/k|n/m|n/m|e/s|t/m|j/m|e/s",
+          "syllables": "pe|nnet|je",
           "audio": {
             "male": "media/audio/male/nITbdb09gU-word.mp3"
           }
@@ -4210,6 +4332,7 @@
         "word": {
           "text": "tangetje",
           "blocks": "t/m|a/k|ng/m|e/s|t/m|j/m|e/s",
+          "syllables": "tan|get|je",
           "audio": {
             "male": "media/audio/male/frzBUKaJvC-word.mp3"
           }
@@ -4242,6 +4365,7 @@
         "word": {
           "text": "spatie",
           "blocks": "s/m|p/m|a/l|t/m|ie/t",
+          "syllables": "spa|tie",
           "audio": {
             "male": "media/audio/male/0w63pq5E2O-word.mp3"
           }
@@ -4274,6 +4398,7 @@
         "word": {
           "text": "vakantie",
           "blocks": "v/m|a/l|k/m|a/k|n/m|t/m|ie/t",
+          "syllables": "va|kan|tie",
           "audio": {
             "male": "media/audio/male/G7JG9pSqz8-word.mp3"
           }
@@ -4306,6 +4431,7 @@
         "word": {
           "text": "presentatie",
           "blocks": "p/m|r/m|e/l|s/m|e/k|n/m|t/m|a/l|t/m|ie/t",
+          "syllables": "pre|sen|ta|tie",
           "audio": {
             "male": "media/audio/male/MxJv05AQQm-word.mp3"
           }
@@ -4338,6 +4464,7 @@
         "word": {
           "text": "traditie",
           "blocks": "t/m|r/m|a/l|d/m|i/l|t/m|ie/t",
+          "syllables": "tra|di|tie",
           "audio": {
             "male": "media/audio/male/7I54Mr9sI4-word.mp3"
           }
@@ -4370,6 +4497,7 @@
         "word": {
           "text": "operatie",
           "blocks": "o/l|p/m|e/l|r/m|a/l|t/m|ie/t",
+          "syllables": "o|pe|ra|tie",
           "audio": {
             "male": "media/audio/male/x56SoeFOyM-word.mp3"
           }
@@ -4402,6 +4530,7 @@
         "word": {
           "text": "portie",
           "blocks": "p/m|o/k|r/m|t/m|ie/t",
+          "syllables": "por|tie",
           "audio": {
             "male": "media/audio/male/AoGppZY4rO-word.mp3"
           }
@@ -4434,6 +4563,7 @@
         "word": {
           "text": "traktatie",
           "blocks": "t/m|r/m|a/k|k/m|t/m|a/l|t/m|ie/t",
+          "syllables": "trak|ta|tie",
           "audio": {
             "male": "media/audio/male/sizNIIUOzl-word.mp3"
           }
@@ -4466,6 +4596,7 @@
         "word": {
           "text": "optie",
           "blocks": "o/k|p/m|t/m|ie/t",
+          "syllables": "op|tie",
           "audio": {
             "male": "media/audio/male/vo60A5m8Jr-word.mp3"
           }
@@ -4498,6 +4629,7 @@
         "word": {
           "text": "compliment",
           "blocks": "c/m|o/k|m/m|p/m|l/m|i/l|m/m|e/k|n/m|t/m",
+          "syllables": "com|pli|ment",
           "audio": {
             "male": "media/audio/male/RE8VnbI7NB-word.mp3"
           }
@@ -4530,6 +4662,7 @@
         "word": {
           "text": "code",
           "blocks": "c/m|o/l|d/m|e/s",
+          "syllables": "co|de",
           "audio": {
             "male": "media/audio/male/ht0gex4N1F-word.mp3"
           }
@@ -4562,6 +4695,7 @@
         "word": {
           "text": "carnaval",
           "blocks": "c/m|a/k|r/m|n/m|a/l|v/m|a/k|l/m",
+          "syllables": "car|na|val",
           "audio": {
             "male": "media/audio/male/difS4T3vvG-word.mp3"
           }
@@ -4594,6 +4728,7 @@
         "word": {
           "text": "Canada",
           "blocks": "C/m|a/l|n/m|a/l|d/m|a/l",
+          "syllables": "Ca|na|da",
           "audio": {
             "male": "media/audio/male/zd3K0Zctvg-word.mp3"
           }
@@ -4626,6 +4761,7 @@
         "word": {
           "text": "coltrui",
           "blocks": "c/m|o/k|l/m|t/m|r/m|ui/t",
+          "syllables": "col|trui",
           "audio": {
             "male": "media/audio/male/hIzlHYMon1-word.mp3"
           }
@@ -4658,6 +4794,7 @@
         "word": {
           "text": "camera",
           "blocks": "c/m|a/l|m/m|e/s|r/m|a/l",
+          "syllables": "ca|me|ra",
           "audio": {
             "male": "media/audio/male/WCY4ncUL3A-word.mp3"
           }
@@ -4690,6 +4827,7 @@
         "word": {
           "text": "categorie",
           "blocks": "c/m|a/l|t/m|e/l|g/m|o/l|r/m|ie/t",
+          "syllables": "ca|te|go|rie",
           "audio": {
             "male": "media/audio/male/sOjnk08sGy-word.mp3"
           }
@@ -4722,6 +4860,7 @@
         "word": {
           "text": "cola",
           "blocks": "c/m|o/l|l/m|a/l",
+          "syllables": "co|la",
           "audio": {
             "male": "media/audio/male/X4Ir5PutXv-word.mp3"
           }
@@ -4754,6 +4893,7 @@
         "word": {
           "text": "praktisch",
           "blocks": "p/m|r/m|a/k|k/m|t/m|i/k|sch/m",
+          "syllables": "prak|tisch",
           "audio": {
             "male": "media/audio/male/CWyrmzel1b-word.mp3"
           }
@@ -4786,6 +4926,7 @@
         "word": {
           "text": "gigantisch",
           "blocks": "g/m|i/l|g/m|a/k|n/m|t/m|i/k|sch/m",
+          "syllables": "gi|gan|tisch",
           "audio": {
             "male": "media/audio/male/kTYrLSOnuU-word.mp3"
           }
@@ -4818,6 +4959,7 @@
         "word": {
           "text": "kritisch",
           "blocks": "k/m|r/m|i/l|t/m|i/k|sch/m",
+          "syllables": "kri|tisch",
           "audio": {
             "male": "media/audio/male/f9SrD7WYx9-word.mp3"
           }
@@ -4850,6 +4992,7 @@
         "word": {
           "text": "toeristisch",
           "blocks": "t/m|oe/t|r/m|i/k|s/m|t/m|i/k|sch/m",
+          "syllables": "toe|ris|tisch",
           "audio": {
             "male": "media/audio/male/S6Nufr5AtL-word.mp3"
           }
@@ -4882,6 +5025,7 @@
         "word": {
           "text": "elektrisch",
           "blocks": "e/l|l/m|e/k|k/m|t/m|r/m|i/k|sch/m",
+          "syllables": "e|lek|trisch",
           "audio": {
             "male": "media/audio/male/eMj5vy1GEM-word.mp3"
           }
@@ -4914,6 +5058,7 @@
         "word": {
           "text": "allergisch",
           "blocks": "a/k|l/m|l/m|e/k|r/m|g/m|i/k|sch/m",
+          "syllables": "a|ller|gisch",
           "audio": {
             "male": "media/audio/male/X5ib2OWFrY-word.mp3"
           }
@@ -4946,6 +5091,7 @@
         "word": {
           "text": "medisch",
           "blocks": "m/m|e/l|d/m|i/k|sch/m",
+          "syllables": "me|disch",
           "audio": {
             "male": "media/audio/male/sgPj25Qg2J-word.mp3"
           }
@@ -4978,6 +5124,7 @@
         "word": {
           "text": "komisch",
           "blocks": "k/m|o/l|m/m|i/k|sch/m",
+          "syllables": "ko|misch",
           "audio": {
             "male": "media/audio/male/LpMCXgBfp0-word.mp3"
           }
@@ -5010,6 +5157,7 @@
         "word": {
           "text": "aardbei",
           "blocks": "aa/l|r/m|d/m|b/m|ei/t",
+          "syllables": "aard|bei",
           "audio": {
             "male": "media/audio/male/FvwVBbQaMk-word.mp3"
           }
@@ -5032,6 +5180,7 @@
         "word": {
           "text": "afscheid",
           "blocks": "a/k|f/m|sch/m|ei/t|d/m",
+          "syllables": "af|scheid",
           "audio": {
             "male": "media/audio/male/W5iSWg6v8w-word.mp3"
           }
@@ -5054,6 +5203,7 @@
         "word": {
           "text": "allebei",
           "blocks": "a/k|l/m|l/m|e/s|b/m|ei/t",
+          "syllables": "a|lle|bei",
           "audio": {
             "male": "media/audio/male/xefiYg7DSm-word.mp3"
           }
@@ -5076,6 +5226,7 @@
         "word": {
           "text": "arbeid",
           "blocks": "a/k|r/m|b/m|ei/t|d/m",
+          "syllables": "ar|beid",
           "audio": {
             "male": "media/audio/male/Uk6aSwMHMq-word.mp3"
           }
@@ -5098,6 +5249,7 @@
         "word": {
           "text": "feit",
           "blocks": "f/m|ei/t|t/m",
+          "syllables": "feit",
           "audio": {
             "male": "media/audio/male/kOtqI8e8dP-word.mp3"
           }
@@ -5120,6 +5272,7 @@
         "word": {
           "text": "fontein",
           "blocks": "f/m|o/k|n/m|t/m|ei/t|n/m",
+          "syllables": "fon|tein",
           "audio": {
             "male": "media/audio/male/gjvQYX1M6C-word.mp3"
           }
@@ -5142,6 +5295,7 @@
         "word": {
           "text": "weigeren",
           "blocks": "w/m|ei/t|g/m|e/s|r/m|e/s|n/m",
+          "syllables": "wei|ge|ren",
           "audio": {
             "male": "media/audio/male/g55ztLMQ2C-word.mp3"
           }
@@ -5164,6 +5318,7 @@
         "word": {
           "text": "scheikunde",
           "blocks": "sch/m|ei/t|k/m|u/k|n/m|d/m|e/s",
+          "syllables": "schei|kun|de",
           "audio": {
             "male": "media/audio/male/dltSdSbpKr-word.mp3"
           }
@@ -5186,6 +5341,7 @@
         "word": {
           "text": "ravijn",
           "blocks": "r/m|a/l|v/m|ij/t|n/m",
+          "syllables": "ra|vijn",
           "audio": {
             "male": "media/audio/male/LbCDGKlnrL-word.mp3"
           }
@@ -5208,6 +5364,7 @@
         "word": {
           "text": "tijger",
           "blocks": "t/m|ij/t|g/m|e/s|r/m",
+          "syllables": "tij|ger",
           "audio": {
             "male": "media/audio/male/X0UWTJoJty-word.mp3"
           }
@@ -5230,6 +5387,7 @@
         "word": {
           "text": "tijdens",
           "blocks": "t/m|ij/t|d/m|e/s|n/m|s/m",
+          "syllables": "tij|dens",
           "audio": {
             "male": "media/audio/male/6XVIaXn3Wg-word.mp3"
           }
@@ -5252,6 +5410,7 @@
         "word": {
           "text": "vijl",
           "blocks": "v/m|ij/t|l/m",
+          "syllables": "vijl",
           "audio": {
             "male": "media/audio/male/87fvQvIake-word.mp3"
           }
@@ -5274,6 +5433,7 @@
         "word": {
           "text": "wijken",
           "blocks": "w/m|ij/t|k/m|e/s|n/m",
+          "syllables": "wij|ken",
           "audio": {
             "male": "media/audio/male/cwgiVZayWh-word.mp3"
           }
@@ -5296,6 +5456,7 @@
         "word": {
           "text": "rijpen",
           "blocks": "r/m|ij/t|p/m|e/s|n/m",
+          "syllables": "rij|pen",
           "audio": {
             "male": "media/audio/male/f8No06XQHr-word.mp3"
           }
@@ -5318,6 +5479,7 @@
         "word": {
           "text": "schatrijk",
           "blocks": "sch/m|a/l|t/m|r/m|ij/t|k/m",
+          "syllables": "schat|rijk",
           "audio": {
             "male": "media/audio/male/9qBanclEOO-word.mp3"
           }
@@ -5340,6 +5502,7 @@
         "word": {
           "text": "slijpen",
           "blocks": "s/m|l/m|ij/t|p/m|e/s|n/m",
+          "syllables": "slij|pen",
           "audio": {
             "male": "media/audio/male/RodRc3Pk6j-word.mp3"
           }
@@ -5362,6 +5525,7 @@
         "word": {
           "text": "droogste",
           "blocks": "d/m|r/m|oo/l|g/m|s/m|t/m|e/s",
+          "syllables": "droog|ste",
           "audio": {
             "male": "media/audio/male/GLYLBDaM6N-word.mp3"
           }
@@ -5384,6 +5548,7 @@
         "word": {
           "text": "spannendste",
           "blocks": "s/m|p/m|a/k|n/m|n/m|e/s|n/m|d/m|s/m|t/m|e/s",
+          "syllables": "spa|nnend|ste",
           "audio": {
             "male": "media/audio/male/sMfdMhawY5-word.mp3"
           }
@@ -5406,6 +5571,7 @@
         "word": {
           "text": "breedte",
           "blocks": "b/m|r/m|ee/l|d/m|t/m|e/s",
+          "syllables": "breed|te",
           "audio": {
             "male": "media/audio/male/5EToxGLpUQ-word.mp3"
           }
@@ -5428,6 +5594,7 @@
         "word": {
           "text": "grootte",
           "blocks": "g/m|r/m|oo/l|t/m|t/m|e/s",
+          "syllables": "groo|tte",
           "audio": {
             "male": "media/audio/male/U4cMm367cA-word.mp3"
           }
@@ -5450,6 +5617,7 @@
         "word": {
           "text": "wijdte",
           "blocks": "w/m|ij/t|d/m|t/m|e/s",
+          "syllables": "wijd|te",
           "audio": {
             "male": "media/audio/male/CTdvO2vXki-word.mp3"
           }
@@ -5472,6 +5640,7 @@
         "word": {
           "text": "heerlijkste",
           "blocks": "h/m|ee/l|r/m|l/m|ij/t|k/m|s/m|t/m|e/s",
+          "syllables": "heer|lijk|ste",
           "audio": {
             "male": "media/audio/male/xy8OUgPsYY-word.mp3"
           }
@@ -5494,6 +5663,7 @@
         "word": {
           "text": "stoutste",
           "blocks": "s/m|t/m|ou/t|t/m|s/m|t/m|e/s",
+          "syllables": "stout|ste",
           "audio": {
             "male": "media/audio/male/pLUWNfr8W4-word.mp3"
           }
@@ -5516,6 +5686,7 @@
         "word": {
           "text": "zwaarste",
           "blocks": "z/m|w/m|aa/l|r/m|s/m|t/m|e/s",
+          "syllables": "zwaar|ste",
           "audio": {
             "male": "media/audio/male/tkxyL9ZORN-word.mp3"
           }
@@ -5538,6 +5709,7 @@
         "word": {
           "text": "scherpste",
           "blocks": "sch/m|e/k|r/m|p/m|s/m|t/m|e/s",
+          "syllables": "scherp|ste",
           "audio": {
             "male": "media/audio/male/OkZlqDKrlA-word.mp3"
           }
@@ -5560,6 +5732,7 @@
         "word": {
           "text": "bosbouw",
           "blocks": "b/m|o/k|s/m|b/m|ou/t|w/m",
+          "syllables": "bos|bouw",
           "audio": {
             "male": "media/audio/male/x162rfu8zD-word.mp3"
           }
@@ -5582,6 +5755,7 @@
         "word": {
           "text": "kinderboerderij",
           "blocks": "k/m|i/k|n/m|d/m|e/s|r/m|b/m|oe/t|r/m|d/m|e/s|r/m|ij/t",
+          "syllables": "kin|der|boer|de|rij",
           "audio": {
             "male": "media/audio/male/T6vl8V4OdA-word.mp3"
           }
@@ -5604,6 +5778,7 @@
         "word": {
           "text": "handdoek",
           "blocks": "h/m|a/k|n/m|d/m|d/m|oe/t|k/m",
+          "syllables": "hand|doek",
           "audio": {
             "male": "media/audio/male/WsvYhrVozv-word.mp3"
           }
@@ -5626,6 +5801,7 @@
         "word": {
           "text": "fietsketting",
           "blocks": "f/m|ie/t|t/m|s/m|k/m|e/k|t/m|t/m|i/k|ng/m",
+          "syllables": "fiets|ke|tting",
           "audio": {
             "male": "media/audio/male/IjHHYf5SzH-word.mp3"
           }
@@ -5648,6 +5824,7 @@
         "word": {
           "text": "draaideur",
           "blocks": "d/m|r/m|aai/d|d/m|eu/t|r/m",
+          "syllables": "draai|deur",
           "audio": {
             "male": "media/audio/male/bXxxbpwVVF-word.mp3"
           }
@@ -5670,6 +5847,7 @@
         "word": {
           "text": "colafles",
           "blocks": "c/m|o/l|l/m|a/l|f/m|l/m|e/k|s/m",
+          "syllables": "co|la|fles",
           "audio": {
             "male": "media/audio/male/RUhnhTpR9a-word.mp3"
           }
@@ -5692,6 +5870,7 @@
         "word": {
           "text": "koperblazers",
           "blocks": "k/m|o/l|p/m|e/s|r/m|b/m|l/m|a/l|z/m|e/s|r/m|s/m",
+          "syllables": "ko|per|bla|zers",
           "audio": {
             "male": "media/audio/male/dyApK4ONEI-word.mp3"
           }
@@ -5714,6 +5893,7 @@
         "word": {
           "text": "landbouw",
           "blocks": "l/m|a/k|n/m|d/m|b/m|ou/t|w/m",
+          "syllables": "land|bouw",
           "audio": {
             "male": "media/audio/male/IkXEyKJwZv-word.mp3"
           }
@@ -5736,6 +5916,7 @@
         "word": {
           "text": "achttien",
           "blocks": "a/k|ch/m|t/m|t/m|ie/t|n/m",
+          "syllables": "acht|tien",
           "audio": {
             "male": "media/audio/male/Qh2aRhstPS-word.mp3"
           }
@@ -5758,6 +5939,7 @@
         "word": {
           "text": "eergisteren",
           "blocks": "ee/l|r/m|g/m|i/k|s/m|t/m|e/s|r/m|e/s|n/m",
+          "syllables": "eer|gis|te|ren",
           "audio": {
             "male": "media/audio/male/nFDXpIk6GI-word.mp3"
           }
@@ -5790,6 +5972,7 @@
         "word": {
           "text": "meervoud",
           "blocks": "m/m|ee/l|r/m|v/m|ou/t|d/m",
+          "syllables": "meer|voud",
           "audio": {
             "male": "media/audio/male/B16GoKEKaL-word.mp3"
           }
@@ -5822,6 +6005,7 @@
         "word": {
           "text": "veertien",
           "blocks": "v/m|ee/l|r/m|t/m|ie/t|n/m",
+          "syllables": "veer|tien",
           "audio": {
             "male": "media/audio/male/uZMnCmNcoL-word.mp3"
           }
@@ -5854,6 +6038,7 @@
         "word": {
           "text": "kantoor",
           "blocks": "k/m|a/k|n/m|t/m|oo/l|r/m",
+          "syllables": "kan|toor",
           "audio": {
             "male": "media/audio/male/YSSxxKzWYX-word.mp3"
           }
@@ -5886,6 +6071,7 @@
         "word": {
           "text": "voorwaarde",
           "blocks": "v/m|oo/l|r/m|w/m|aa/l|r/m|d/m|e/s",
+          "syllables": "voor|waar|de",
           "audio": {
             "male": "media/audio/male/ck29mwFJae-word.mp3"
           }
@@ -5918,6 +6104,7 @@
         "word": {
           "text": "kleurt",
           "blocks": "k/m|l/m|eu/t|r/m|t/m",
+          "syllables": "kleurt",
           "audio": {
             "male": "media/audio/male/qj4cI93DHM-word.mp3"
           }
@@ -5950,6 +6137,7 @@
         "word": {
           "text": "scheurt",
           "blocks": "sch/m|eu/t|r/m|t/m",
+          "syllables": "scheurt",
           "audio": {
             "male": "media/audio/male/MpqPqF4LJ1-word.mp3"
           }
@@ -5982,6 +6170,7 @@
         "word": {
           "text": "deel",
           "blocks": "d/m|ee/l|l/m",
+          "syllables": "deel",
           "audio": {
             "male": "media/audio/male/5LVKrRxUYj-word.mp3"
           }
@@ -6014,6 +6203,7 @@
         "word": {
           "text": "geel",
           "blocks": "g/m|ee/l|l/m",
+          "syllables": "geel",
           "audio": {
             "male": "media/audio/male/RJWfoiC1tX-word.mp3"
           }
@@ -6046,6 +6236,7 @@
         "word": {
           "text": "momenteel",
           "blocks": "m/m|o/l|m/m|e/k|n/m|t/m|ee/l|l/m",
+          "syllables": "mo|men|teel",
           "audio": {
             "male": "media/audio/male/m7jljWVNM3-word.mp3"
           }
@@ -6078,6 +6269,7 @@
         "word": {
           "text": "duwt",
           "blocks": "d/m|uw/r|t/m",
+          "syllables": "duwt",
           "audio": {
             "male": "media/audio/male/fFAC1bE0eo-word.mp3"
           }
@@ -6100,6 +6292,7 @@
         "word": {
           "text": "sluw",
           "blocks": "s/m|l/m|uw/r",
+          "syllables": "sluw",
           "audio": {
             "male": "media/audio/male/IYzEwC2hHX-word.mp3"
           }
@@ -6122,6 +6315,7 @@
         "word": {
           "text": "schuw",
           "blocks": "sch/m|uw/r",
+          "syllables": "schuw",
           "audio": {
             "male": "media/audio/male/0g1ifMBkme-word.mp3"
           }
@@ -6144,6 +6338,7 @@
         "word": {
           "text": "uw",
           "blocks": "uw/r",
+          "syllables": "uw",
           "audio": {
             "male": "media/audio/male/pZJIH7JdyM-word.mp3"
           }
@@ -6166,6 +6361,7 @@
         "word": {
           "text": "zenuw",
           "blocks": "z/m|e/l|n/m|uw/r",
+          "syllables": "ze|nuw",
           "audio": {
             "male": "media/audio/male/o7cvmoKsW8-word.mp3"
           }
@@ -6188,6 +6384,7 @@
         "word": {
           "text": "waarschuw",
           "blocks": "w/m|aa/l|r/m|sch/m|uw/r",
+          "syllables": "waar|schuw",
           "audio": {
             "male": "media/audio/male/tPGxV8wov5-word.mp3"
           }
@@ -6210,6 +6407,7 @@
         "word": {
           "text": "ruw",
           "blocks": "r/m|uw/r",
+          "syllables": "ruw",
           "audio": {
             "male": "media/audio/male/jn86FukSYq-word.mp3"
           }
@@ -6232,6 +6430,7 @@
         "word": {
           "text": "zwaluw",
           "blocks": "z/m|w/m|a/l|l/m|uw/r",
+          "syllables": "zwa|luw",
           "audio": {
             "male": "media/audio/male/cFMwqFNFoc-word.mp3"
           }
@@ -6254,6 +6453,7 @@
         "word": {
           "text": "zenuwachtig",
           "blocks": "z/m|e/l|n/m|uw/r|a/k|ch/m|t/m|i/s|g/m",
+          "syllables": "ze|nuw|ach|tig",
           "audio": {
             "male": "media/audio/male/ZpefsA4ypx-word.mp3"
           }
@@ -6276,6 +6476,7 @@
         "word": {
           "text": "afschuw",
           "blocks": "a/k|f/m|sch/m|uw/r",
+          "syllables": "af|schuw",
           "audio": {
             "male": "media/audio/male/Q8Ou5LUbtV-word.mp3"
           }
@@ -6298,6 +6499,7 @@
         "word": {
           "text": "draai",
           "blocks": "d/m|r/m|aai/d",
+          "syllables": "draai",
           "audio": {
             "male": "media/audio/male/aIt4vPYfqQ-word.mp3"
           }
@@ -6330,6 +6532,7 @@
         "word": {
           "text": "fraai",
           "blocks": "f/m|r/m|aai/d",
+          "syllables": "fraai",
           "audio": {
             "male": "media/audio/male/394Vcu0fxx-word.mp3"
           }
@@ -6362,6 +6565,7 @@
         "word": {
           "text": "dooi",
           "blocks": "d/m|ooi/d",
+          "syllables": "dooi",
           "audio": {
             "male": "media/audio/male/Ju3O6hlyM6-word.mp3"
           }
@@ -6394,6 +6598,7 @@
         "word": {
           "text": "prooi",
           "blocks": "p/m|r/m|ooi/d",
+          "syllables": "prooi",
           "audio": {
             "male": "media/audio/male/6UHU9FscW9-word.mp3"
           }
@@ -6426,6 +6631,7 @@
         "word": {
           "text": "loei",
           "blocks": "l/m|oei/d",
+          "syllables": "loei",
           "audio": {
             "male": "media/audio/male/rXEIH9tLUn-word.mp3"
           }
@@ -6458,6 +6664,7 @@
         "word": {
           "text": "knoei",
           "blocks": "k/m|n/m|oei/d",
+          "syllables": "knoei",
           "audio": {
             "male": "media/audio/male/cVztbb3AYP-word.mp3"
           }
@@ -6490,6 +6697,7 @@
         "word": {
           "text": "ronddraaien",
           "blocks": "r/m|o/k|n/m|d/m|d/m|r/m|aai/d|e/s|n/m",
+          "syllables": "rond|draai|en",
           "audio": {
             "male": "media/audio/male/GmYUyWrWvW-word.mp3"
           }
@@ -6522,6 +6730,7 @@
         "word": {
           "text": "vlaaien",
           "blocks": "v/m|l/m|aai/d|e/s|n/m",
+          "syllables": "vlaai|en",
           "audio": {
             "male": "media/audio/male/Ed8P0Sdwx6-word.mp3"
           }
@@ -6554,6 +6763,7 @@
         "word": {
           "text": "gooien",
           "blocks": "g/m|ooi/d|e/s|n/m",
+          "syllables": "gooi|en",
           "audio": {
             "male": "media/audio/male/7ZIBDBdds4-word.mp3"
           }
@@ -6586,6 +6796,7 @@
         "word": {
           "text": "loeien",
           "blocks": "l/m|oei/d|e/s|n/m",
+          "syllables": "loei|en",
           "audio": {
             "male": "media/audio/male/opJfNhlJFQ-word.mp3"
           }
@@ -6618,6 +6829,7 @@
         "word": {
           "text": "geeuw",
           "blocks": "g/m|eeuw/r",
+          "syllables": "geeuw",
           "audio": {
             "male": "media/audio/male/0sbZ7dU5r3-word.mp3"
           }
@@ -6650,6 +6862,7 @@
         "word": {
           "text": "meeuw",
           "blocks": "m/m|eeuw/r",
+          "syllables": "meeuw",
           "audio": {
             "male": "media/audio/male/pm2DP6aEaw-word.mp3"
           }
@@ -6682,6 +6895,7 @@
         "word": {
           "text": "kieuw",
           "blocks": "k/m|ieuw/r",
+          "syllables": "kieuw",
           "audio": {
             "male": "media/audio/male/0so2dWk5R9-word.mp3"
           }
@@ -6714,6 +6928,7 @@
         "word": {
           "text": "opnieuw",
           "blocks": "o/k|p/m|n/m|ieuw/r",
+          "syllables": "op|nieuw",
           "audio": {
             "male": "media/audio/male/AKKeBBvJZk-word.mp3"
           }
@@ -6746,6 +6961,7 @@
         "word": {
           "text": "eeuwen",
           "blocks": "eeuw/r|e/s|n/m",
+          "syllables": "eeu|wen",
           "audio": {
             "male": "media/audio/male/YMqI15NAd9-word.mp3"
           }
@@ -6778,6 +6994,7 @@
         "word": {
           "text": "leeuwinnen",
           "blocks": "l/m|eeuw/r|i/k|n/m|n/m|e/s|n/m",
+          "syllables": "leeu|wi|nnen",
           "audio": {
             "male": "media/audio/male/bDcHKRXGdP-word.mp3"
           }
@@ -6810,6 +7027,7 @@
         "word": {
           "text": "Zeeuwen",
           "blocks": "Z/m|eeuw/r|e/s|n/m",
+          "syllables": "Zeeu|wen",
           "audio": {
             "male": "media/audio/male/Am5aPkiRaC-word.mp3"
           }
@@ -6842,6 +7060,7 @@
         "word": {
           "text": "meeuwen",
           "blocks": "m/m|eeuw/r|e/s|n/m",
+          "syllables": "meeu|wen",
           "audio": {
             "male": "media/audio/male/Gx6AdNnNKo-word.mp3"
           }
@@ -6874,6 +7093,7 @@
         "word": {
           "text": "nieuwer",
           "blocks": "n/m|ieuw/r|e/s|r/m",
+          "syllables": "nieu|wer",
           "audio": {
             "male": "media/audio/male/IWW2M5Aqsp-word.mp3"
           }
@@ -6906,6 +7126,7 @@
         "word": {
           "text": "sneeuwt",
           "blocks": "s/m|n/m|eeuw/r|t/m",
+          "syllables": "sneeuwt",
           "audio": {
             "male": "media/audio/male/35gR4kkxTc-word.mp3"
           }
@@ -6938,6 +7159,7 @@
         "word": {
           "text": "honderd",
           "blocks": "h/m|o/k|n/m|d/m|e/s|r/m|d/m",
+          "syllables": "hon|derd",
           "audio": {
             "male": "media/audio/male/CZslXmq4No-word.mp3"
           }
@@ -6970,6 +7192,7 @@
         "word": {
           "text": "kleed",
           "blocks": "k/m|l/m|ee/l|d/m",
+          "syllables": "kleed",
           "audio": {
             "male": "media/audio/male/RSBxXmeiio-word.mp3"
           }
@@ -7002,6 +7225,7 @@
         "word": {
           "text": "wreed",
           "blocks": "w/m|r/m|ee/l|d/m",
+          "syllables": "wreed",
           "audio": {
             "male": "media/audio/male/T2OFvQexMV-word.mp3"
           }
@@ -7034,6 +7258,7 @@
         "word": {
           "text": "tand",
           "blocks": "t/m|a/k|n/m|d/m",
+          "syllables": "tand",
           "audio": {
             "male": "media/audio/male/l3YSMtfpL0-word.mp3"
           }
@@ -7066,6 +7291,7 @@
         "word": {
           "text": "uitstekend",
           "blocks": "ui/t|t/m|s/m|t/m|e/l|k/m|e/s|n/m|d/m",
+          "syllables": "uit|ste|kend",
           "audio": {
             "male": "media/audio/male/9zngDQJDJC-word.mp3"
           }
@@ -7098,6 +7324,7 @@
         "word": {
           "text": "aanwinst",
           "blocks": "aa/l|n/m|w/m|i/k|n/m|s/m|t/m",
+          "syllables": "aan|winst",
           "audio": {
             "male": "media/audio/male/mAzaHd6o8O-word.mp3"
           }
@@ -7130,6 +7357,7 @@
         "word": {
           "text": "barst",
           "blocks": "b/m|a/k|r/m|s/m|t/m",
+          "syllables": "barst",
           "audio": {
             "male": "media/audio/male/XieisvtaNB-word.mp3"
           }
@@ -7162,6 +7390,7 @@
         "word": {
           "text": "beest",
           "blocks": "b/m|ee/l|s/m|t/m",
+          "syllables": "beest",
           "audio": {
             "male": "media/audio/male/aSv2hPvzHu-word.mp3"
           }
@@ -7194,6 +7423,7 @@
         "word": {
           "text": "tekort",
           "blocks": "t/m|e/s|k/m|o/k|r/m|t/m",
+          "syllables": "te|kort",
           "audio": {
             "male": "media/audio/male/4MBeKZxMpr-word.mp3"
           }
@@ -7226,6 +7456,7 @@
         "word": {
           "text": "sprint",
           "blocks": "s/m|p/m|r/m|i/k|n/m|t/m",
+          "syllables": "sprint",
           "audio": {
             "male": "media/audio/male/JZ2Jieqy0N-word.mp3"
           }
@@ -7258,6 +7489,7 @@
         "word": {
           "text": "ja",
           "blocks": "j/m|a/l",
+          "syllables": "ja",
           "audio": {
             "male": "media/audio/male/IMEA2jQxXr-word.mp3"
           }
@@ -7290,6 +7522,7 @@
         "word": {
           "text": "judo",
           "blocks": "j/m|u/l|d/m|o/l",
+          "syllables": "ju|do",
           "audio": {
             "male": "media/audio/male/xLnqrhkVEL-word.mp3"
           }
@@ -7322,6 +7555,7 @@
         "word": {
           "text": "solo",
           "blocks": "s/m|o/l|l/m|o/l",
+          "syllables": "so|lo",
           "audio": {
             "male": "media/audio/male/qC3yYnHHUE-word.mp3"
           }
@@ -7354,6 +7588,7 @@
         "word": {
           "text": "sta",
           "blocks": "s/m|t/m|a/l",
+          "syllables": "sta",
           "audio": {
             "male": "media/audio/male/1xfEJztYRL-word.mp3"
           }
@@ -7386,6 +7621,7 @@
         "word": {
           "text": "vlo",
           "blocks": "v/m|l/m|o/l",
+          "syllables": "vlo",
           "audio": {
             "male": "media/audio/male/V3JVpunYGb-word.mp3"
           }
@@ -7418,6 +7654,7 @@
         "word": {
           "text": "zebra",
           "blocks": "z/m|e/l|b/m|r/m|a/l",
+          "syllables": "ze|bra",
           "audio": {
             "male": "media/audio/male/ipaUK2M2NR-word.mp3"
           }
@@ -7450,6 +7687,7 @@
         "word": {
           "text": "prima",
           "blocks": "p/m|r/m|i/l|m/m|a/l",
+          "syllables": "pri|ma",
           "audio": {
             "male": "media/audio/male/2Fs8LwmKJM-word.mp3"
           }
@@ -7482,6 +7720,7 @@
         "word": {
           "text": "radio",
           "blocks": "r/m|a/l|d/m|i/l|o/l",
+          "syllables": "ra|di|o",
           "audio": {
             "male": "media/audio/male/Fdnca4yDwM-word.mp3"
           }
@@ -7514,6 +7753,7 @@
         "word": {
           "text": "schema",
           "blocks": "sch/m|e/l|m/m|a/l",
+          "syllables": "sche|ma",
           "audio": {
             "male": "media/audio/male/fLdEaw6Wc5-word.mp3"
           }
@@ -7546,6 +7786,7 @@
         "word": {
           "text": "opa",
           "blocks": "o/l|p/m|a/l",
+          "syllables": "o|pa",
           "audio": {
             "male": "media/audio/male/xmkswoyebV-word.mp3"
           }
@@ -7578,6 +7819,7 @@
         "word": {
           "text": "buikje",
           "blocks": "b/m|ui/t|k/m|j/m|e/s",
+          "syllables": "buik|je",
           "audio": {
             "male": "media/audio/male/uPoWXMz8eV-word.mp3"
           }
@@ -7610,6 +7852,7 @@
         "word": {
           "text": "drankje",
           "blocks": "d/m|r/m|a/k|nk/m|j/m|e/s",
+          "syllables": "drank|je",
           "audio": {
             "male": "media/audio/male/gXGl0NkOLw-word.mp3"
           }
@@ -7642,6 +7885,7 @@
         "word": {
           "text": "schepje",
           "blocks": "sch/m|e/k|p/m|j/m|e/s",
+          "syllables": "schep|je",
           "audio": {
             "male": "media/audio/male/z1Z2um3E18-word.mp3"
           }
@@ -7674,6 +7918,7 @@
         "word": {
           "text": "snoepje",
           "blocks": "s/m|n/m|oe/t|p/m|j/m|e/s",
+          "syllables": "snoep|je",
           "audio": {
             "male": "media/audio/male/SriN49IhLG-word.mp3"
           }
@@ -7706,6 +7951,7 @@
         "word": {
           "text": "deurtje",
           "blocks": "d/m|eu/t|r/m|t/m|j/m|e/s",
+          "syllables": "deur|tje",
           "audio": {
             "male": "media/audio/male/dqtQRuxUbw-word.mp3"
           }
@@ -7738,6 +7984,7 @@
         "word": {
           "text": "heuveltje",
           "blocks": "h/m|eu/t|v/m|e/s|l/m|t/m|j/m|e/s",
+          "syllables": "heu|vel|tje",
           "audio": {
             "male": "media/audio/male/BZknLI4Uwm-word.mp3"
           }
@@ -7770,6 +8017,7 @@
         "word": {
           "text": "lachertje",
           "blocks": "l/m|a/k|ch/m|e/s|r/m|t/m|j/m|e/s",
+          "syllables": "la|cher|tje",
           "audio": {
             "male": "media/audio/male/Ngkayq1Rcj-word.mp3"
           }
@@ -7802,6 +8050,7 @@
         "word": {
           "text": "rommeltje",
           "blocks": "r/m|o/k|m/m|m/m|e/s|l/m|t/m|j/m|e/s",
+          "syllables": "ro|mmel|tje",
           "audio": {
             "male": "media/audio/male/ZltDd7b5OS-word.mp3"
           }
@@ -7834,6 +8083,7 @@
         "word": {
           "text": "brilletje",
           "blocks": "b/m|r/m|i/k|l/m|l/m|e/s|t/m|j/m|e/s",
+          "syllables": "bri|llet|je",
           "audio": {
             "male": "media/audio/male/xY6Coobxhl-word.mp3"
           }
@@ -7866,6 +8116,7 @@
         "word": {
           "text": "lolletje",
           "blocks": "l/m|o/k|l/m|l/m|e/s|t/m|j/m|e/s",
+          "syllables": "lo|llet|je",
           "audio": {
             "male": "media/audio/male/jeCq8Kpigb-word.mp3"
           }
@@ -7898,6 +8149,7 @@
         "word": {
           "text": "bevestig",
           "blocks": "b/m|e/s|v/m|e/k|s/m|t/m|i/s|g/m",
+          "syllables": "be|ves|tig",
           "audio": {
             "male": "media/audio/male/X7BUIRFxcQ-word.mp3"
           }
@@ -7930,6 +8182,7 @@
         "word": {
           "text": "lastig",
           "blocks": "l/m|a/k|s/m|t/m|i/s|g/m",
+          "syllables": "las|tig",
           "audio": {
             "male": "media/audio/male/Z0QJgmrL31-word.mp3"
           }
@@ -7962,6 +8215,7 @@
         "word": {
           "text": "kunstig",
           "blocks": "k/m|u/k|n/m|s/m|t/m|i/s|g/m",
+          "syllables": "kun|stig",
           "audio": {
             "male": "media/audio/male/lq4O84v7dw-word.mp3"
           }
@@ -7994,6 +8248,7 @@
         "word": {
           "text": "wollig",
           "blocks": "w/m|o/k|l/m|l/m|i/s|g/m",
+          "syllables": "wo|llig",
           "audio": {
             "male": "media/audio/male/tDZdOaXzUj-word.mp3"
           }
@@ -8026,6 +8281,7 @@
         "word": {
           "text": "zuinig",
           "blocks": "z/m|ui/t|n/m|i/s|g/m",
+          "syllables": "zui|nig",
           "audio": {
             "male": "media/audio/male/oIVtQLpLMq-word.mp3"
           }
@@ -8058,6 +8314,7 @@
         "word": {
           "text": "afgrijselijk",
           "blocks": "a/k|f/m|g/m|r/m|ij/t|s/m|e/s|l/m|ij/s|k/m",
+          "syllables": "af|grij|se|lijk",
           "audio": {
             "male": "media/audio/male/v4UTdy79ue-word.mp3"
           }
@@ -8090,6 +8347,7 @@
         "word": {
           "text": "besmettelijk",
           "blocks": "b/m|e/s|s/m|m/m|e/k|t/m|t/m|e/s|l/m|ij/s|k/m",
+          "syllables": "be|sme|tte|lijk",
           "audio": {
             "male": "media/audio/male/oAd3kMwQDU-word.mp3"
           }
@@ -8122,6 +8380,7 @@
         "word": {
           "text": "figuurlijk",
           "blocks": "f/m|i/l|g/m|uu/l|r/m|l/m|ij/s|k/m",
+          "syllables": "fi|guur|lijk",
           "audio": {
             "male": "media/audio/male/q6UXR4ckjR-word.mp3"
           }
@@ -8154,6 +8413,7 @@
         "word": {
           "text": "jaarlijks",
           "blocks": "j/m|aa/l|r/m|l/m|ij/s|k/m|s/m",
+          "syllables": "jaar|lijks",
           "audio": {
             "male": "media/audio/male/Q6vqR82ibM-word.mp3"
           }
@@ -8186,6 +8446,7 @@
         "word": {
           "text": "huwelijk",
           "blocks": "h/m|u/l|w/m|e/s|l/m|ij/s|k/m",
+          "syllables": "hu|we|lijk",
           "audio": {
             "male": "media/audio/male/pVrjWKjQZN-word.mp3"
           }
@@ -8218,6 +8479,7 @@
         "word": {
           "text": "kilometer",
           "blocks": "k/m|i/l|l/m|o/l|m/m|e/l|t/m|e/s|r/m",
+          "syllables": "ki|lo|me|ter",
           "audio": {
             "male": "media/audio/male/m3BtVT304U-word.mp3"
           }
@@ -8250,6 +8512,7 @@
         "word": {
           "text": "diamant",
           "blocks": "d/m|i/l|a/l|m/m|a/k|n/m|t/m",
+          "syllables": "di|a|mant",
           "audio": {
             "male": "media/audio/male/74sFHe1SpV-word.mp3"
           }
@@ -8282,6 +8545,7 @@
         "word": {
           "text": "etiket",
           "blocks": "e/l|t/m|i/l|k/m|e/k|t/m",
+          "syllables": "e|ti|ket",
           "audio": {
             "male": "media/audio/male/uA80IeQrzH-word.mp3"
           }
@@ -8314,6 +8578,7 @@
         "word": {
           "text": "prieel",
           "blocks": "p/m|r/m|i/l|ee/l|l/m",
+          "syllables": "pri|eel",
           "audio": {
             "male": "media/audio/male/KAPK9T49np-word.mp3"
           }
@@ -8346,6 +8611,7 @@
         "word": {
           "text": "ivoor",
           "blocks": "i/l|v/m|oo/l|r/m",
+          "syllables": "i|voor",
           "audio": {
             "male": "media/audio/male/v2NwKu16YA-word.mp3"
           }
@@ -8378,6 +8644,7 @@
         "word": {
           "text": "ledikant",
           "blocks": "l/m|e/l|d/m|i/l|k/m|a/k|n/m|t/m",
+          "syllables": "le|di|kant",
           "audio": {
             "male": "media/audio/male/dicpjJe8Rt-word.mp3"
           }
@@ -8410,6 +8677,7 @@
         "word": {
           "text": "minimum",
           "blocks": "m/m|i/l|n/m|i/l|m/m|u/k|m/m",
+          "syllables": "mi|ni|mum",
           "audio": {
             "male": "media/audio/male/yKp3nJjG9V-word.mp3"
           }
@@ -8442,6 +8710,7 @@
         "word": {
           "text": "januari",
           "blocks": "j/m|a/l|n/m|u/l|a/l|r/m|i/l",
+          "syllables": "ja|nu|a|ri",
           "audio": {
             "male": "media/audio/male/ac7imsatDB-word.mp3"
           }
@@ -8474,6 +8743,7 @@
         "word": {
           "text": "silo",
           "blocks": "s/m|i/l|l/m|o/l",
+          "syllables": "si|lo",
           "audio": {
             "male": "media/audio/male/H0iGRmbquk-word.mp3"
           }
@@ -8506,6 +8776,7 @@
         "word": {
           "text": "'s morgens",
           "blocks": "'/x|s/m| /x|m/m|o/k|r/m|g/m|e/s|n/m|s/m",
+          "syllables": "'s mor|gens",
           "audio": {
             "male": "media/audio/male/EwRWBxzBCh-word.mp3"
           }
@@ -8538,6 +8809,7 @@
         "word": {
           "text": "'s avonds",
           "blocks": "'/x|s/m| /x|a/l|v/m|o/k|n/m|d/m|s/m",
+          "syllables": "'s a|vonds",
           "audio": {
             "male": "media/audio/male/UKMNTpLCNn-word.mp3"
           }
@@ -8570,6 +8842,7 @@
         "word": {
           "text": "'s maandags",
           "blocks": "'/x|s/m| /x|m/m|aa/l|n/m|d/m|a/k|g/m|s/m",
+          "syllables": "'s maan|dags",
           "audio": {
             "male": "media/audio/male/9j8bDy1QGM-word.mp3"
           }
@@ -8602,6 +8875,7 @@
         "word": {
           "text": "'s werelds",
           "blocks": "'/x|s/m| /x|w/m|e/l|r/m|e/s|l/m|d/m|s/m",
+          "syllables": "'s we|relds",
           "audio": {
             "male": "media/audio/male/KGuvW8JmzU-word.mp3"
           }
@@ -8634,6 +8908,7 @@
         "word": {
           "text": "'s zomers",
           "blocks": "'/x|s/m| /x|z/m|o/l|m/m|e/s|r/m|s/m",
+          "syllables": "'s zo|mers",
           "audio": {
             "male": "media/audio/male/l3M8BiwhQh-word.mp3"
           }
@@ -8666,6 +8941,7 @@
         "word": {
           "text": "'s ochtends",
           "blocks": "'/x|s/m| /x|o/k|ch/m|t/m|e/s|n/m|d/m|s/m",
+          "syllables": "'s och|tends",
           "audio": {
             "male": "media/audio/male/i3tNdOP3j6-word.mp3"
           }
@@ -8698,6 +8974,7 @@
         "word": {
           "text": "'s winters",
           "blocks": "'/x|s/m| /x|w/m|i/k|n/m|t/m|e/s|r/m|s/m",
+          "syllables": "'s win|ters",
           "audio": {
             "male": "media/audio/male/JUJYIwmSTC-word.mp3"
           }
@@ -8730,6 +9007,7 @@
         "word": {
           "text": "'s woensdags",
           "blocks": "'/x|s/m| /x|w/m|oe/t|n/m|s/m|d/m|a/k|g/m|s/m",
+          "syllables": "'s woens|dags",
           "audio": {
             "male": "media/audio/male/CvGjqfzDnU-word.mp3"
           }
@@ -8762,6 +9040,7 @@
         "word": {
           "text": "'s middags",
           "blocks": "'/x|s/m| /x|m/m|i/k|d/m|d/m|a/k|g/m|s/m",
+          "syllables": "'s mi|ddags",
           "audio": {
             "male": "media/audio/male/ttxeHLCJps-word.mp3"
           }
@@ -8794,6 +9073,7 @@
         "word": {
           "text": "'s nachts",
           "blocks": "'/x|s/m| /x|n/m|a/k|ch/m|t/m|s/m",
+          "syllables": "'s nachts",
           "audio": {
             "male": "media/audio/male/xvGw04QL67-word.mp3"
           }
@@ -8826,6 +9106,7 @@
         "word": {
           "text": "astronaut",
           "blocks": "a/k|s/m|t/m|r/m|o/l|n/m|au/t|t/m",
+          "syllables": "as|tro|naut",
           "audio": {
             "male": "media/audio/male/2pHgmfxOVD-word.mp3"
           }
@@ -8848,6 +9129,7 @@
         "word": {
           "text": "augurk",
           "blocks": "au/t|g/m|u/k|r/m|k/m",
+          "syllables": "au|gurk",
           "audio": {
             "male": "media/audio/male/A7khNm6npn-word.mp3"
           }
@@ -8870,6 +9152,7 @@
         "word": {
           "text": "automaat",
           "blocks": "au/t|t/m|o/l|m/m|aa/l|t/m",
+          "syllables": "au|to|maat",
           "audio": {
             "male": "media/audio/male/zUCpVsU6vr-word.mp3"
           }
@@ -8892,6 +9175,7 @@
         "word": {
           "text": "miauw",
           "blocks": "m/m|i/l|au/t|w/m",
+          "syllables": "mi|auw",
           "audio": {
             "male": "media/audio/male/cpOdHZWpF6-word.mp3"
           }
@@ -8914,6 +9198,7 @@
         "word": {
           "text": "nauw",
           "blocks": "n/m|au/t|w/m",
+          "syllables": "nauw",
           "audio": {
             "male": "media/audio/male/jc6JeVni8U-word.mp3"
           }
@@ -8936,6 +9221,7 @@
         "word": {
           "text": "wenkbrauw",
           "blocks": "w/m|e/k|nk/m|b/m|r/m|au/t|w/m",
+          "syllables": "wenk|brauw",
           "audio": {
             "male": "media/audio/male/wy8u8CaS6T-word.mp3"
           }
@@ -8958,6 +9244,7 @@
         "word": {
           "text": "snauw",
           "blocks": "s/m|n/m|au/t|w/m",
+          "syllables": "snauw",
           "audio": {
             "male": "media/audio/male/XVfb1jmkDM-word.mp3"
           }
@@ -8980,6 +9267,7 @@
         "word": {
           "text": "rauw",
           "blocks": "r/m|au/t|w/m",
+          "syllables": "rauw",
           "audio": {
             "male": "media/audio/male/IHw6aoV9Qm-word.mp3"
           }
@@ -9002,6 +9290,7 @@
         "word": {
           "text": "oerwoud",
           "blocks": "oe/t|r/m|w/m|ou/t|d/m",
+          "syllables": "oer|woud",
           "audio": {
             "male": "media/audio/male/yzp2EJn1YD-word.mp3"
           }
@@ -9024,6 +9313,7 @@
         "word": {
           "text": "rouw",
           "blocks": "r/m|ou/t|w/m",
+          "syllables": "rouw",
           "audio": {
             "male": "media/audio/male/ErRqIBZIR5-word.mp3"
           }
@@ -9046,6 +9336,7 @@
         "word": {
           "text": "toeschouwer",
           "blocks": "t/m|oe/t|sch/m|ou/t|w/m|e/s|r/m",
+          "syllables": "toe|schou|wer",
           "audio": {
             "male": "media/audio/male/AjarZHgjm2-word.mp3"
           }
@@ -9068,6 +9359,7 @@
         "word": {
           "text": "wantrouwen",
           "blocks": "w/m|a/k|n/m|t/m|r/m|ou/t|w/m|e/s|n/m",
+          "syllables": "wan|trou|wen",
           "audio": {
             "male": "media/audio/male/MttjJ3fsIz-word.mp3"
           }
@@ -9090,6 +9382,7 @@
         "word": {
           "text": "woud",
           "blocks": "w/m|ou/t|d/m",
+          "syllables": "woud",
           "audio": {
             "male": "media/audio/male/mCL4M195UW-word.mp3"
           }
@@ -9112,6 +9405,7 @@
         "word": {
           "text": "veelvoud",
           "blocks": "v/m|ee/l|l/m|v/m|ou/t|d/m",
+          "syllables": "veel|voud",
           "audio": {
             "male": "media/audio/male/Mcig8QYOzX-word.mp3"
           }
@@ -9134,6 +9428,7 @@
         "word": {
           "text": "mevrouw",
           "blocks": "m/m|e/s|v/m|r/m|ou/t|w/m",
+          "syllables": "me|vrouw",
           "audio": {
             "male": "media/audio/male/38ak9aqI7k-word.mp3"
           }
@@ -9156,6 +9451,7 @@
         "word": {
           "text": "gebouw",
           "blocks": "g/m|e/s|b/m|ou/t|w/m",
+          "syllables": "ge|bouw",
           "audio": {
             "male": "media/audio/male/L8vBtvXcZZ-word.mp3"
           }
@@ -9178,6 +9474,7 @@
         "word": {
           "text": "schitteren",
           "blocks": "sch/m|i/k|t/m|t/m|e/s|r/m|e/s|n/m",
+          "syllables": "schi|tte|ren",
           "audio": {
             "male": "media/audio/male/UXL5nWwuT4-word.mp3"
           }
@@ -9200,6 +9497,7 @@
         "word": {
           "text": "tekenen",
           "blocks": "t/m|e/l|k/m|e/s|n/m|e/s|n/m",
+          "syllables": "te|ke|nen",
           "audio": {
             "male": "media/audio/male/ht8KKtYDrB-word.mp3"
           }
@@ -9222,6 +9520,7 @@
         "word": {
           "text": "gniffelen",
           "blocks": "g/m|n/m|i/k|f/m|f/m|e/s|l/m|e/s|n/m",
+          "syllables": "gni|ffe|len",
           "audio": {
             "male": "media/audio/male/oKyspwuIR2-word.mp3"
           }
@@ -9244,6 +9543,7 @@
         "word": {
           "text": "scharrelen",
           "blocks": "sch/m|a/k|r/m|r/m|e/s|l/m|e/s|n/m",
+          "syllables": "scha|rre|len",
           "audio": {
             "male": "media/audio/male/VnoCOHZrV6-word.mp3"
           }
@@ -9266,6 +9566,7 @@
         "word": {
           "text": "pingelen",
           "blocks": "p/m|i/k|ng/m|e/s|l/m|e/s|n/m",
+          "syllables": "pin|ge|len",
           "audio": {
             "male": "media/audio/male/NAxCxo5jy5-word.mp3"
           }
@@ -9288,6 +9589,7 @@
         "word": {
           "text": "twinkelen",
           "blocks": "t/m|w/m|i/k|nk/m|e/s|l/m|e/s|n/m",
+          "syllables": "twin|ke|len",
           "audio": {
             "male": "media/audio/male/oUJzOMdvPN-word.mp3"
           }
@@ -9310,6 +9612,7 @@
         "word": {
           "text": "gisteren",
           "blocks": "g/m|i/k|s/m|t/m|e/s|r/m|e/s|n/m",
+          "syllables": "gis|te|ren",
           "audio": {
             "male": "media/audio/male/GAOMXRdvHU-word.mp3"
           }
@@ -9332,6 +9635,7 @@
         "word": {
           "text": "zegenen",
           "blocks": "z/m|e/l|g/m|e/s|n/m|e/s|n/m",
+          "syllables": "ze|ge|nen",
           "audio": {
             "male": "media/audio/male/NiKZtIQx1N-word.mp3"
           }
@@ -9354,6 +9658,7 @@
         "word": {
           "text": "as",
           "blocks": "a/k|s/m",
+          "syllables": "as",
           "audio": {
             "male": "media/audio/male/iMKo5jeTTS-word.mp3"
           }
@@ -9386,6 +9691,7 @@
         "word": {
           "text": "bak",
           "blocks": "b/m|a/k|k/m",
+          "syllables": "bak",
           "audio": {
             "male": "media/audio/male/Y1V0ADoc16-word.mp3"
           }
@@ -9418,6 +9724,7 @@
         "word": {
           "text": "boom",
           "blocks": "b/m|oo/l|m/m",
+          "syllables": "boom",
           "audio": {
             "male": "media/audio/male/W1pIBXz0Lo-word.mp3"
           }
@@ -9450,6 +9757,7 @@
         "word": {
           "text": "dak",
           "blocks": "d/m|a/k|k/m",
+          "syllables": "dak",
           "audio": {
             "male": "media/audio/male/laibJtry6a-word.mp3"
           }
@@ -9482,6 +9790,7 @@
         "word": {
           "text": "den",
           "blocks": "d/m|e/k|n/m",
+          "syllables": "den",
           "audio": {
             "male": "media/audio/male/l9WDyasrul-word.mp3"
           }
@@ -9514,6 +9823,7 @@
         "word": {
           "text": "dit",
           "blocks": "d/m|i/k|t/m",
+          "syllables": "dit",
           "audio": {
             "male": "media/audio/male/7iL5WAnpGc-word.mp3"
           }
@@ -9546,6 +9856,7 @@
         "word": {
           "text": "dom",
           "blocks": "d/m|o/k|m/m",
+          "syllables": "dom",
           "audio": {
             "male": "media/audio/male/DFK2yn7Son-word.mp3"
           }
@@ -9578,6 +9889,7 @@
         "word": {
           "text": "hoog",
           "blocks": "h/m|oo/l|g/m",
+          "syllables": "hoog",
           "audio": {
             "male": "media/audio/male/Woq2tapNcq-word.mp3"
           }
@@ -9610,6 +9922,7 @@
         "word": {
           "text": "hut",
           "blocks": "h/m|u/k|t/m",
+          "syllables": "hut",
           "audio": {
             "male": "media/audio/male/vgPETJafZt-word.mp3"
           }
@@ -9642,6 +9955,7 @@
         "word": {
           "text": "jas",
           "blocks": "j/m|a/k|s/m",
+          "syllables": "jas",
           "audio": {
             "male": "media/audio/male/qVz6UunhaZ-word.mp3"
           }
@@ -9674,6 +9988,7 @@
         "word": {
           "text": "muur",
           "blocks": "m/m|uu/l|r/m",
+          "syllables": "muur",
           "audio": {
             "male": "media/audio/male/17A7CCJqoO-word.mp3"
           }
@@ -9706,6 +10021,7 @@
         "word": {
           "text": "rook",
           "blocks": "r/m|oo/l|k/m",
+          "syllables": "rook",
           "audio": {
             "male": "media/audio/male/5AxlbpWDwJ-word.mp3"
           }
@@ -9738,6 +10054,7 @@
         "word": {
           "text": "toon",
           "blocks": "t/m|oo/l|n/m",
+          "syllables": "toon",
           "audio": {
             "male": "media/audio/male/wtWWiusV3O-word.mp3"
           }
@@ -9770,6 +10087,7 @@
         "word": {
           "text": "val",
           "blocks": "v/m|a/k|l/m",
+          "syllables": "val",
           "audio": {
             "male": "media/audio/male/54o2CxGlB3-word.mp3"
           }
@@ -9802,6 +10120,7 @@
         "word": {
           "text": "zaak",
           "blocks": "z/m|aa/l|k/m",
+          "syllables": "zaak",
           "audio": {
             "male": "media/audio/male/mfbP8o2Uhb-word.mp3"
           }
@@ -9834,6 +10153,7 @@
         "word": {
           "text": "beul",
           "blocks": "b/m|eu/t|l/m",
+          "syllables": "beul",
           "audio": {
             "male": "media/audio/male/u7heD4Yf2d-word.mp3"
           }
@@ -9866,6 +10186,7 @@
         "word": {
           "text": "deuk",
           "blocks": "d/m|eu/t|k/m",
+          "syllables": "deuk",
           "audio": {
             "male": "media/audio/male/5BhGfsJtm5-word.mp3"
           }
@@ -9898,6 +10219,7 @@
         "word": {
           "text": "dief",
           "blocks": "d/m|ie/t|f/m",
+          "syllables": "dief",
           "audio": {
             "male": "media/audio/male/HU3lSPRDIF-word.mp3"
           }
@@ -9930,6 +10252,7 @@
         "word": {
           "text": "doek",
           "blocks": "d/m|oe/t|k/m",
+          "syllables": "doek",
           "audio": {
             "male": "media/audio/male/kGwXSpnf04-word.mp3"
           }
@@ -9962,6 +10285,7 @@
         "word": {
           "text": "geul",
           "blocks": "g/m|eu/t|l/m",
+          "syllables": "geul",
           "audio": {
             "male": "media/audio/male/Bo26okndhJ-word.mp3"
           }
@@ -9994,6 +10318,7 @@
         "word": {
           "text": "luik",
           "blocks": "l/m|ui/t|k/m",
+          "syllables": "luik",
           "audio": {
             "male": "media/audio/male/2srEUwvJYr-word.mp3"
           }
@@ -10026,6 +10351,7 @@
         "word": {
           "text": "poes",
           "blocks": "p/m|oe/t|s/m",
+          "syllables": "poes",
           "audio": {
             "male": "media/audio/male/1HATZW5Yoz-word.mp3"
           }
@@ -10058,6 +10384,7 @@
         "word": {
           "text": "wieg",
           "blocks": "w/m|ie/t|g/m",
+          "syllables": "wieg",
           "audio": {
             "male": "media/audio/male/7o3Xfy2pTn-word.mp3"
           }
@@ -10090,6 +10417,7 @@
         "word": {
           "text": "bouw",
           "blocks": "b/m|ou/t|w/m",
+          "syllables": "bouw",
           "audio": {
             "male": "media/audio/male/EbWsq7p3fX-word.mp3"
           }
@@ -10112,6 +10440,7 @@
         "word": {
           "text": "hout",
           "blocks": "h/m|ou/t|t/m",
+          "syllables": "hout",
           "audio": {
             "male": "media/audio/male/eFYOVsfIOE-word.mp3"
           }
@@ -10134,6 +10463,7 @@
         "word": {
           "text": "jouw",
           "blocks": "j/m|ou/t|w/m",
+          "syllables": "jouw",
           "audio": {
             "male": "media/audio/male/za17U6szD9-word.mp3"
           }
@@ -10156,6 +10486,7 @@
         "word": {
           "text": "kous",
           "blocks": "k/m|ou/t|s/m",
+          "syllables": "kous",
           "audio": {
             "male": "media/audio/male/QiPOf6YtS6-word.mp3"
           }
@@ -10178,6 +10509,7 @@
         "word": {
           "text": "mouw",
           "blocks": "m/m|ou/t|w/m",
+          "syllables": "mouw",
           "audio": {
             "male": "media/audio/male/3d6GUYZABv-word.mp3"
           }
@@ -10200,6 +10532,7 @@
         "word": {
           "text": "trouwt",
           "blocks": "t/m|r/m|ou/t|w/m|t/m",
+          "syllables": "trouwt",
           "audio": {
             "male": "media/audio/male/UrNf3wakZS-word.mp3"
           }
@@ -10222,6 +10555,7 @@
         "word": {
           "text": "zoet",
           "blocks": "z/m|oe/t|t/m",
+          "syllables": "zoet",
           "audio": {
             "male": "media/audio/male/fjkikQxjTi-word.mp3"
           }
@@ -10254,6 +10588,7 @@
         "word": {
           "text": "heer",
           "blocks": "h/m|ee/l|r/m",
+          "syllables": "heer",
           "audio": {
             "male": "media/audio/male/RfuBzJB8KS-word.mp3"
           }
@@ -10286,6 +10621,7 @@
         "word": {
           "text": "meer",
           "blocks": "m/m|ee/l|r/m",
+          "syllables": "meer",
           "audio": {
             "male": "media/audio/male/O2p24rREKF-word.mp3"
           }
@@ -10318,6 +10654,7 @@
         "word": {
           "text": "peer",
           "blocks": "p/m|ee/l|r/m",
+          "syllables": "peer",
           "audio": {
             "male": "media/audio/male/J9Q0ZMrkY8-word.mp3"
           }
@@ -10350,6 +10687,7 @@
         "word": {
           "text": "weer",
           "blocks": "w/m|ee/l|r/m",
+          "syllables": "weer",
           "audio": {
             "male": "media/audio/male/fUuYH4HIm4-word.mp3"
           }
@@ -10382,6 +10720,7 @@
         "word": {
           "text": "zeer",
           "blocks": "z/m|ee/l|r/m",
+          "syllables": "zeer",
           "audio": {
             "male": "media/audio/male/QHQAffBLvu-word.mp3"
           }
@@ -10414,6 +10753,7 @@
         "word": {
           "text": "boor",
           "blocks": "b/m|oo/l|r/m",
+          "syllables": "boor",
           "audio": {
             "male": "media/audio/male/qmWmYQOkp3-word.mp3"
           }
@@ -10446,6 +10786,7 @@
         "word": {
           "text": "goor",
           "blocks": "g/m|oo/l|r/m",
+          "syllables": "goor",
           "audio": {
             "male": "media/audio/male/7xVteQ3uGt-word.mp3"
           }
@@ -10478,6 +10819,7 @@
         "word": {
           "text": "hoor",
           "blocks": "h/m|oo/l|r/m",
+          "syllables": "hoor",
           "audio": {
             "male": "media/audio/male/l0g7xisLvl-word.mp3"
           }
@@ -10510,6 +10852,7 @@
         "word": {
           "text": "koor",
           "blocks": "k/m|oo/l|r/m",
+          "syllables": "koor",
           "audio": {
             "male": "media/audio/male/3YDitGUTyF-word.mp3"
           }
@@ -10542,6 +10885,7 @@
         "word": {
           "text": "voor",
           "blocks": "v/m|oo/l|r/m",
+          "syllables": "voor",
           "audio": {
             "male": "media/audio/male/5G2XxpJ2ES-word.mp3"
           }
@@ -10574,6 +10918,7 @@
         "word": {
           "text": "deur",
           "blocks": "d/m|eu/t|r/m",
+          "syllables": "deur",
           "audio": {
             "male": "media/audio/male/hDzMhxNlaA-word.mp3"
           }
@@ -10606,6 +10951,7 @@
         "word": {
           "text": "geur",
           "blocks": "g/m|eu/t|r/m",
+          "syllables": "geur",
           "audio": {
             "male": "media/audio/male/UM26IE0x25-word.mp3"
           }
@@ -10638,6 +10984,7 @@
         "word": {
           "text": "keur",
           "blocks": "k/m|eu/t|r/m",
+          "syllables": "keur",
           "audio": {
             "male": "media/audio/male/NDxa0EvcKN-word.mp3"
           }
@@ -10670,6 +11017,7 @@
         "word": {
           "text": "zeur",
           "blocks": "z/m|eu/t|r/m",
+          "syllables": "zeur",
           "audio": {
             "male": "media/audio/male/3rrRdmpj8F-word.mp3"
           }
@@ -10702,6 +11050,7 @@
         "word": {
           "text": "koorts",
           "blocks": "k/m|oo/l|r/m|t/m|s/m",
+          "syllables": "koorts",
           "audio": {
             "male": "media/audio/male/8q8OprXMho-word.mp3"
           }
@@ -10734,6 +11083,7 @@
         "word": {
           "text": "scheur",
           "blocks": "sch/m|eu/t|r/m",
+          "syllables": "scheur",
           "audio": {
             "male": "media/audio/male/zrqirmDkqD-word.mp3"
           }
@@ -10766,6 +11116,7 @@
         "word": {
           "text": "beurt",
           "blocks": "b/m|eu/t|r/m|t/m",
+          "syllables": "beurt",
           "audio": {
             "male": "media/audio/male/QBSF3JeoWN-word.mp3"
           }
@@ -10798,6 +11149,7 @@
         "word": {
           "text": "bleek",
           "blocks": "b/m|l/m|ee/l|k/m",
+          "syllables": "bleek",
           "audio": {
             "male": "media/audio/male/fB2LCxh749-word.mp3"
           }
@@ -10830,6 +11182,7 @@
         "word": {
           "text": "bruin",
           "blocks": "b/m|r/m|ui/t|n/m",
+          "syllables": "bruin",
           "audio": {
             "male": "media/audio/male/djzG0kOJLa-word.mp3"
           }
@@ -10862,6 +11215,7 @@
         "word": {
           "text": "dwaas",
           "blocks": "d/m|w/m|aa/l|s/m",
+          "syllables": "dwaas",
           "audio": {
             "male": "media/audio/male/mWgIHwrnhe-word.mp3"
           }
@@ -10894,6 +11248,7 @@
         "word": {
           "text": "klaar",
           "blocks": "k/m|l/m|aa/l|r/m",
+          "syllables": "klaar",
           "audio": {
             "male": "media/audio/male/Mx6ytDEukj-word.mp3"
           }
@@ -10926,6 +11281,7 @@
         "word": {
           "text": "kluis",
           "blocks": "k/m|l/m|ui/t|s/m",
+          "syllables": "kluis",
           "audio": {
             "male": "media/audio/male/0GgxuitSOt-word.mp3"
           }
@@ -10958,6 +11314,7 @@
         "word": {
           "text": "knoop",
           "blocks": "k/m|n/m|oo/l|p/m",
+          "syllables": "knoop",
           "audio": {
             "male": "media/audio/male/JI5IdB34bd-word.mp3"
           }
@@ -10990,6 +11347,7 @@
         "word": {
           "text": "ploeg",
           "blocks": "p/m|l/m|oe/t|g/m",
+          "syllables": "ploeg",
           "audio": {
             "male": "media/audio/male/y9KVbTRpwT-word.mp3"
           }
@@ -11022,6 +11380,7 @@
         "word": {
           "text": "slaap",
           "blocks": "s/m|l/m|aa/l|p/m",
+          "syllables": "slaap",
           "audio": {
             "male": "media/audio/male/sUQnON3rLz-word.mp3"
           }
@@ -11054,6 +11413,7 @@
         "word": {
           "text": "spek",
           "blocks": "s/m|p/m|e/k|k/m",
+          "syllables": "spek",
           "audio": {
             "male": "media/audio/male/MlFVxWzh1B-word.mp3"
           }
@@ -11086,6 +11446,7 @@
         "word": {
           "text": "tram",
           "blocks": "t/m|r/m|a/k|m/m",
+          "syllables": "tram",
           "audio": {
             "male": "media/audio/male/5drwjMQJTu-word.mp3"
           }
@@ -11118,6 +11479,7 @@
         "word": {
           "text": "fluit",
           "blocks": "f/m|l/m|ui/t|t/m",
+          "syllables": "fluit",
           "audio": {
             "male": "media/audio/male/GH63B5jkXC-word.mp3"
           }
@@ -11150,6 +11512,7 @@
         "word": {
           "text": "groot",
           "blocks": "g/m|r/m|oo/l|t/m",
+          "syllables": "groot",
           "audio": {
             "male": "media/audio/male/E5aV88nh0l-word.mp3"
           }
@@ -11182,6 +11545,7 @@
         "word": {
           "text": "kreet",
           "blocks": "k/m|r/m|ee/l|t/m",
+          "syllables": "kreet",
           "audio": {
             "male": "media/audio/male/eWQw0ZGQGP-word.mp3"
           }
@@ -11214,6 +11578,7 @@
         "word": {
           "text": "vlot",
           "blocks": "v/m|l/m|o/k|t/m",
+          "syllables": "vlot",
           "audio": {
             "male": "media/audio/male/hIyoraJ1Cy-word.mp3"
           }
@@ -11246,6 +11611,7 @@
         "word": {
           "text": "zweet",
           "blocks": "z/m|w/m|ee/l|t/m",
+          "syllables": "zweet",
           "audio": {
             "male": "media/audio/male/k1cb09HP6s-word.mp3"
           }
@@ -11278,6 +11644,7 @@
         "word": {
           "text": "baars",
           "blocks": "b/m|aa/l|r/m|s/m",
+          "syllables": "baars",
           "audio": {
             "male": "media/audio/male/e8QJlfLiP4-word.mp3"
           }
@@ -11310,6 +11677,7 @@
         "word": {
           "text": "geeft",
           "blocks": "g/m|ee/l|f/m|t/m",
+          "syllables": "geeft",
           "audio": {
             "male": "media/audio/male/acEXeq89rW-word.mp3"
           }
@@ -11342,6 +11710,7 @@
         "word": {
           "text": "gilt",
           "blocks": "g/m|i/k|l/m|t/m",
+          "syllables": "gilt",
           "audio": {
             "male": "media/audio/male/yB8BJd2rkz-word.mp3"
           }
@@ -11374,6 +11743,7 @@
         "word": {
           "text": "haalt",
           "blocks": "h/m|aa/l|l/m|t/m",
+          "syllables": "haalt",
           "audio": {
             "male": "media/audio/male/ekMjmpu3Ir-word.mp3"
           }
@@ -11406,6 +11776,7 @@
         "word": {
           "text": "hoest",
           "blocks": "h/m|oe/t|s/m|t/m",
+          "syllables": "hoest",
           "audio": {
             "male": "media/audio/male/mGNhH8sPkA-word.mp3"
           }
@@ -11438,6 +11809,7 @@
         "word": {
           "text": "poets",
           "blocks": "p/m|oe/t|t/m|s/m",
+          "syllables": "poets",
           "audio": {
             "male": "media/audio/male/jZaSLtqPgv-word.mp3"
           }
@@ -11470,6 +11842,7 @@
         "word": {
           "text": "soms",
           "blocks": "s/m|o/k|m/m|s/m",
+          "syllables": "soms",
           "audio": {
             "male": "media/audio/male/rb53GZQ9BP-word.mp3"
           }
@@ -11502,6 +11875,7 @@
         "word": {
           "text": "wens",
           "blocks": "w/m|e/k|n/m|s/m",
+          "syllables": "wens",
           "audio": {
             "male": "media/audio/male/Z4kbticc11-word.mp3"
           }
@@ -11534,6 +11908,7 @@
         "word": {
           "text": "zoekt",
           "blocks": "z/m|oe/t|k/m|t/m",
+          "syllables": "zoekt",
           "audio": {
             "male": "media/audio/male/iVmYEKvA4V-word.mp3"
           }
@@ -11566,6 +11941,7 @@
         "word": {
           "text": "buurt",
           "blocks": "b/m|uu/l|r/m|t/m",
+          "syllables": "buurt",
           "audio": {
             "male": "media/audio/male/5xPdBfrLWd-word.mp3"
           }
@@ -11598,6 +11974,7 @@
         "word": {
           "text": "kaft",
           "blocks": "k/m|a/k|f/m|t/m",
+          "syllables": "kaft",
           "audio": {
             "male": "media/audio/male/xrpStMLG7k-word.mp3"
           }
@@ -11630,6 +12007,7 @@
         "word": {
           "text": "lift",
           "blocks": "l/m|i/k|f/m|t/m",
+          "syllables": "lift",
           "audio": {
             "male": "media/audio/male/quVWliMKD8-word.mp3"
           }
@@ -11662,6 +12040,7 @@
         "word": {
           "text": "lint",
           "blocks": "l/m|i/k|n/m|t/m",
+          "syllables": "lint",
           "audio": {
             "male": "media/audio/male/BQs4YDY4ld-word.mp3"
           }
@@ -11694,6 +12073,7 @@
         "word": {
           "text": "mist",
           "blocks": "m/m|i/k|s/m|t/m",
+          "syllables": "mist",
           "audio": {
             "male": "media/audio/male/kLIuxINULn-word.mp3"
           }
@@ -11726,6 +12106,7 @@
         "word": {
           "text": "rijmt",
           "blocks": "r/m|ij/t|m/m|t/m",
+          "syllables": "rijmt",
           "audio": {
             "male": "media/audio/male/VdZBMd86Zk-word.mp3"
           }
@@ -11748,6 +12129,7 @@
         "word": {
           "text": "blaast",
           "blocks": "b/m|l/m|aa/l|s/m|t/m",
+          "syllables": "blaast",
           "audio": {
             "male": "media/audio/male/CHyLKgIywW-word.mp3"
           }
@@ -11780,6 +12162,7 @@
         "word": {
           "text": "draagt",
           "blocks": "d/m|r/m|aa/l|g/m|t/m",
+          "syllables": "draagt",
           "audio": {
             "male": "media/audio/male/vgZvXR9JR0-word.mp3"
           }
@@ -11812,6 +12195,7 @@
         "word": {
           "text": "flits",
           "blocks": "f/m|l/m|i/k|t/m|s/m",
+          "syllables": "flits",
           "audio": {
             "male": "media/audio/male/1lPaXGyPFn-word.mp3"
           }
@@ -11844,6 +12228,7 @@
         "word": {
           "text": "glans",
           "blocks": "g/m|l/m|a/k|n/m|s/m",
+          "syllables": "glans",
           "audio": {
             "male": "media/audio/male/9nPJSzEggC-word.mp3"
           }
@@ -11876,6 +12261,7 @@
         "word": {
           "text": "glimt",
           "blocks": "g/m|l/m|i/k|m/m|t/m",
+          "syllables": "glimt",
           "audio": {
             "male": "media/audio/male/IrnE1XIlH6-word.mp3"
           }
@@ -11908,6 +12294,7 @@
         "word": {
           "text": "knalt",
           "blocks": "k/m|n/m|a/k|l/m|t/m",
+          "syllables": "knalt",
           "audio": {
             "male": "media/audio/male/FUnRlDx30j-word.mp3"
           }
@@ -11940,6 +12327,7 @@
         "word": {
           "text": "plukt",
           "blocks": "p/m|l/m|u/k|k/m|t/m",
+          "syllables": "plukt",
           "audio": {
             "male": "media/audio/male/RAxYj87hrP-word.mp3"
           }
@@ -11972,6 +12360,7 @@
         "word": {
           "text": "slikt",
           "blocks": "s/m|l/m|i/k|k/m|t/m",
+          "syllables": "slikt",
           "audio": {
             "male": "media/audio/male/iG97VUvGlf-word.mp3"
           }
@@ -12004,6 +12393,7 @@
         "word": {
           "text": "stomp",
           "blocks": "s/m|t/m|o/k|m/m|p/m",
+          "syllables": "stomp",
           "audio": {
             "male": "media/audio/male/IFFm3P1pEO-word.mp3"
           }
@@ -12036,6 +12426,7 @@
         "word": {
           "text": "stuurt",
           "blocks": "s/m|t/m|uu/l|r/m|t/m",
+          "syllables": "stuurt",
           "audio": {
             "male": "media/audio/male/QpP0ZEKj6d-word.mp3"
           }
@@ -12068,6 +12459,7 @@
         "word": {
           "text": "trimt",
           "blocks": "t/m|r/m|i/k|m/m|t/m",
+          "syllables": "trimt",
           "audio": {
             "male": "media/audio/male/FIfx59kwg4-word.mp3"
           }
@@ -12100,6 +12492,7 @@
         "word": {
           "text": "zwoegt",
           "blocks": "z/m|w/m|oe/t|g/m|t/m",
+          "syllables": "zwoegt",
           "audio": {
             "male": "media/audio/male/l0LRu1jUxf-word.mp3"
           }
@@ -12132,6 +12525,7 @@
         "word": {
           "text": "knoest",
           "blocks": "k/m|n/m|oe/t|s/m|t/m",
+          "syllables": "knoest",
           "audio": {
             "male": "media/audio/male/EG9jsiYdy7-word.mp3"
           }
@@ -12164,6 +12558,7 @@
         "word": {
           "text": "plant",
           "blocks": "p/m|l/m|a/k|n/m|t/m",
+          "syllables": "plant",
           "audio": {
             "male": "media/audio/male/CooeAifOPV-word.mp3"
           }
@@ -12196,6 +12591,7 @@
         "word": {
           "text": "borst",
           "blocks": "b/m|o/k|r/m|s/m|t/m",
+          "syllables": "borst",
           "audio": {
             "male": "media/audio/male/8WRMMQplNY-word.mp3"
           }
@@ -12228,6 +12624,7 @@
         "word": {
           "text": "dorst",
           "blocks": "d/m|o/k|r/m|s/m|t/m",
+          "syllables": "dorst",
           "audio": {
             "male": "media/audio/male/mgBvur50Dn-word.mp3"
           }
@@ -12260,6 +12657,7 @@
         "word": {
           "text": "vorst",
           "blocks": "v/m|o/k|r/m|s/m|t/m",
+          "syllables": "vorst",
           "audio": {
             "male": "media/audio/male/puRnXntNq3-word.mp3"
           }
@@ -12292,6 +12690,7 @@
         "word": {
           "text": "winst",
           "blocks": "w/m|i/k|n/m|s/m|t/m",
+          "syllables": "winst",
           "audio": {
             "male": "media/audio/male/oJyarWU0k4-word.mp3"
           }
@@ -12324,6 +12723,7 @@
         "word": {
           "text": "worst",
           "blocks": "w/m|o/k|r/m|s/m|t/m",
+          "syllables": "worst",
           "audio": {
             "male": "media/audio/male/4XumWZsosi-word.mp3"
           }
@@ -12356,6 +12756,7 @@
         "word": {
           "text": "danst",
           "blocks": "d/m|a/k|n/m|s/m|t/m",
+          "syllables": "danst",
           "audio": {
             "male": "media/audio/male/E87odQl5YO-word.mp3"
           }
@@ -12388,6 +12789,7 @@
         "word": {
           "text": "diepst",
           "blocks": "d/m|ie/t|p/m|s/m|t/m",
+          "syllables": "diepst",
           "audio": {
             "male": "media/audio/male/PQQEBfDk9A-word.mp3"
           }
@@ -12420,6 +12822,7 @@
         "word": {
           "text": "fietst",
           "blocks": "f/m|ie/t|t/m|s/m|t/m",
+          "syllables": "fietst",
           "audio": {
             "male": "media/audio/male/tBYH0sO5gL-word.mp3"
           }
@@ -12452,6 +12855,7 @@
         "word": {
           "text": "laagst",
           "blocks": "l/m|aa/l|g/m|s/m|t/m",
+          "syllables": "laagst",
           "audio": {
             "male": "media/audio/male/6tF7ws6LVY-word.mp3"
           }
@@ -12484,6 +12888,7 @@
         "word": {
           "text": "leukst",
           "blocks": "l/m|eu/t|k/m|s/m|t/m",
+          "syllables": "leukst",
           "audio": {
             "male": "media/audio/male/5EPSPhTzWy-word.mp3"
           }
@@ -12516,6 +12921,7 @@
         "word": {
           "text": "minst",
           "blocks": "m/m|i/k|n/m|s/m|t/m",
+          "syllables": "minst",
           "audio": {
             "male": "media/audio/male/zs22R2nCOO-word.mp3"
           }
@@ -12548,6 +12954,7 @@
         "word": {
           "text": "poetst",
           "blocks": "p/m|oe/t|t/m|s/m|t/m",
+          "syllables": "poetst",
           "audio": {
             "male": "media/audio/male/895V4LM4ut-word.mp3"
           }
@@ -12580,6 +12987,7 @@
         "word": {
           "text": "walst",
           "blocks": "w/m|a/k|l/m|s/m|t/m",
+          "syllables": "walst",
           "audio": {
             "male": "media/audio/male/qZxWb7DHSi-word.mp3"
           }
@@ -12612,6 +13020,7 @@
         "word": {
           "text": "wenst",
           "blocks": "w/m|e/k|n/m|s/m|t/m",
+          "syllables": "wenst",
           "audio": {
             "male": "media/audio/male/jbTL1qMOg4-word.mp3"
           }
@@ -12644,6 +13053,7 @@
         "word": {
           "text": "spraak",
           "blocks": "s/m|p/m|r/m|aa/l|k/m",
+          "syllables": "spraak",
           "audio": {
             "male": "media/audio/male/H2uJzwYCBF-word.mp3"
           }
@@ -12676,6 +13086,7 @@
         "word": {
           "text": "spreek",
           "blocks": "s/m|p/m|r/m|ee/l|k/m",
+          "syllables": "spreek",
           "audio": {
             "male": "media/audio/male/abYpMZVn6P-word.mp3"
           }
@@ -12708,6 +13119,7 @@
         "word": {
           "text": "straf",
           "blocks": "s/m|t/m|r/m|a/k|f/m",
+          "syllables": "straf",
           "audio": {
             "male": "media/audio/male/vUGDCgbXfm-word.mp3"
           }
@@ -12740,6 +13152,7 @@
         "word": {
           "text": "streek",
           "blocks": "s/m|t/m|r/m|ee/l|k/m",
+          "syllables": "streek",
           "audio": {
             "male": "media/audio/male/krgZzQVNnV-word.mp3"
           }
@@ -12772,6 +13185,7 @@
         "word": {
           "text": "streep",
           "blocks": "s/m|t/m|r/m|ee/l|p/m",
+          "syllables": "streep",
           "audio": {
             "male": "media/audio/male/HUyOrA4DxW-word.mp3"
           }
@@ -12804,6 +13218,7 @@
         "word": {
           "text": "strek",
           "blocks": "s/m|t/m|r/m|e/k|k/m",
+          "syllables": "strek",
           "audio": {
             "male": "media/audio/male/mdBYzuOTVE-word.mp3"
           }
@@ -12836,6 +13251,7 @@
         "word": {
           "text": "striem",
           "blocks": "s/m|t/m|r/m|ie/t|m/m",
+          "syllables": "striem",
           "audio": {
             "male": "media/audio/male/tSMB4MELuh-word.mp3"
           }
@@ -12868,6 +13284,7 @@
         "word": {
           "text": "strip",
           "blocks": "s/m|t/m|r/m|i/k|p/m",
+          "syllables": "strip",
           "audio": {
             "male": "media/audio/male/s8vAFvvEUB-word.mp3"
           }
@@ -12900,6 +13317,7 @@
         "word": {
           "text": "stroef",
           "blocks": "s/m|t/m|r/m|oe/t|f/m",
+          "syllables": "stroef",
           "audio": {
             "male": "media/audio/male/F8xjaRNq3U-word.mp3"
           }
@@ -12932,6 +13350,7 @@
         "word": {
           "text": "struik",
           "blocks": "s/m|t/m|r/m|ui/t|k/m",
+          "syllables": "struik",
           "audio": {
             "male": "media/audio/male/hKGxiVGyvv-word.mp3"
           }
@@ -12964,6 +13383,7 @@
         "word": {
           "text": "strook",
           "blocks": "s/m|t/m|r/m|oo/l|k/m",
+          "syllables": "strook",
           "audio": {
             "male": "media/audio/male/lsXdXa2P30-word.mp3"
           }
@@ -12996,6 +13416,7 @@
         "word": {
           "text": "spriet",
           "blocks": "s/m|p/m|r/m|ie/t|t/m",
+          "syllables": "spriet",
           "audio": {
             "male": "media/audio/male/7WbZPiqq1Y-word.mp3"
           }
@@ -13028,6 +13449,7 @@
         "word": {
           "text": "sproet",
           "blocks": "s/m|p/m|r/m|oe/t|t/m",
+          "syllables": "sproet",
           "audio": {
             "male": "media/audio/male/Mp1CbZMEgx-word.mp3"
           }
@@ -13060,6 +13482,7 @@
         "word": {
           "text": "spruit",
           "blocks": "s/m|p/m|r/m|ui/t|t/m",
+          "syllables": "spruit",
           "audio": {
             "male": "media/audio/male/7eYInVOPA9-word.mp3"
           }
@@ -13092,6 +13515,7 @@
         "word": {
           "text": "straat",
           "blocks": "s/m|t/m|r/m|aa/l|t/m",
+          "syllables": "straat",
           "audio": {
             "male": "media/audio/male/cdICNfzjsE-word.mp3"
           }
@@ -13124,6 +13548,7 @@
         "word": {
           "text": "schaaf",
           "blocks": "sch/m|aa/l|f/m",
+          "syllables": "schaaf",
           "audio": {
             "male": "media/audio/male/LFUIRPxINA-word.mp3"
           }
@@ -13156,6 +13581,7 @@
         "word": {
           "text": "schaam",
           "blocks": "sch/m|aa/l|m/m",
+          "syllables": "schaam",
           "audio": {
             "male": "media/audio/male/we85edVpdq-word.mp3"
           }
@@ -13188,6 +13614,7 @@
         "word": {
           "text": "schaft",
           "blocks": "sch/m|a/k|f/m|t/m",
+          "syllables": "schaft",
           "audio": {
             "male": "media/audio/male/dOEilFp7GQ-word.mp3"
           }
@@ -13220,6 +13647,7 @@
         "word": {
           "text": "schep",
           "blocks": "sch/m|e/k|p/m",
+          "syllables": "schep",
           "audio": {
             "male": "media/audio/male/hFLozQQvwe-word.mp3"
           }
@@ -13252,6 +13680,7 @@
         "word": {
           "text": "schiet",
           "blocks": "sch/m|ie/t|t/m",
+          "syllables": "schiet",
           "audio": {
             "male": "media/audio/male/BzFKfvHT0W-word.mp3"
           }
@@ -13284,6 +13713,7 @@
         "word": {
           "text": "schim",
           "blocks": "sch/m|i/k|m/m",
+          "syllables": "schim",
           "audio": {
             "male": "media/audio/male/rkQjU6bscX-word.mp3"
           }
@@ -13316,6 +13746,7 @@
         "word": {
           "text": "school",
           "blocks": "sch/m|oo/l|l/m",
+          "syllables": "school",
           "audio": {
             "male": "media/audio/male/8YsDNDHFYh-word.mp3"
           }
@@ -13348,6 +13779,7 @@
         "word": {
           "text": "schuim",
           "blocks": "sch/m|ui/t|m/m",
+          "syllables": "schuim",
           "audio": {
             "male": "media/audio/male/KEWnqPow8q-word.mp3"
           }
@@ -13380,6 +13812,7 @@
         "word": {
           "text": "schuur",
           "blocks": "sch/m|uu/l|r/m",
+          "syllables": "schuur",
           "audio": {
             "male": "media/audio/male/4EuptNtASF-word.mp3"
           }
@@ -13412,6 +13845,7 @@
         "word": {
           "text": "schram",
           "blocks": "schr/m|a/k|m/m",
+          "syllables": "schram",
           "audio": {
             "male": "media/audio/male/mDABes2Qjd-word.mp3"
           }
@@ -13444,6 +13878,7 @@
         "word": {
           "text": "schreef",
           "blocks": "schr/m|ee/l|f/m",
+          "syllables": "schreef",
           "audio": {
             "male": "media/audio/male/Xj8u1lqYsp-word.mp3"
           }
@@ -13476,6 +13911,7 @@
         "word": {
           "text": "schroef",
           "blocks": "schr/m|oe/t|f/m",
+          "syllables": "schroef",
           "audio": {
             "male": "media/audio/male/88pn0bX6Z3-word.mp3"
           }
@@ -13508,6 +13944,7 @@
         "word": {
           "text": "schroot",
           "blocks": "schr/m|oo/l|t/m",
+          "syllables": "schroot",
           "audio": {
             "male": "media/audio/male/Xw0D12Rd8f-word.mp3"
           }
@@ -13540,6 +13977,7 @@
         "word": {
           "text": "schrijf",
           "blocks": "schr/m|ij/t|f/m",
+          "syllables": "schrijf",
           "audio": {
             "male": "media/audio/male/wOodjdE2Ab-word.mp3"
           }
@@ -13562,6 +14000,7 @@
         "word": {
           "text": "eik",
           "blocks": "ei/t|k/m",
+          "syllables": "eik",
           "audio": {
             "male": "media/audio/male/rKIUS2ZEX3-word.mp3"
           }
@@ -13584,6 +14023,7 @@
         "word": {
           "text": "gein",
           "blocks": "g/m|ei/t|n/m",
+          "syllables": "gein",
           "audio": {
             "male": "media/audio/male/FJ22AIu6OQ-word.mp3"
           }
@@ -13606,6 +14046,7 @@
         "word": {
           "text": "klei",
           "blocks": "k/m|l/m|ei/t",
+          "syllables": "klei",
           "audio": {
             "male": "media/audio/male/4kFPY0815v-word.mp3"
           }
@@ -13628,6 +14069,7 @@
         "word": {
           "text": "mei",
           "blocks": "m/m|ei/t",
+          "syllables": "mei",
           "audio": {
             "male": "media/audio/male/wHV2u6vPT0-word.mp3"
           }
@@ -13650,6 +14092,7 @@
         "word": {
           "text": "prei",
           "blocks": "p/m|r/m|ei/t",
+          "syllables": "prei",
           "audio": {
             "male": "media/audio/male/mR9I9yA4yH-word.mp3"
           }
@@ -13672,6 +14115,7 @@
         "word": {
           "text": "sein",
           "blocks": "s/m|ei/t|n/m",
+          "syllables": "sein",
           "audio": {
             "male": "media/audio/male/MDF236Ujmr-word.mp3"
           }
@@ -13694,6 +14138,7 @@
         "word": {
           "text": "steil",
           "blocks": "s/m|t/m|ei/t|l/m",
+          "syllables": "steil",
           "audio": {
             "male": "media/audio/male/EeFnZEpxtJ-word.mp3"
           }
@@ -13716,6 +14161,7 @@
         "word": {
           "text": "teil",
           "blocks": "t/m|ei/t|l/m",
+          "syllables": "teil",
           "audio": {
             "male": "media/audio/male/JZVdU4XbiB-word.mp3"
           }
@@ -13738,6 +14184,7 @@
         "word": {
           "text": "trein",
           "blocks": "t/m|r/m|ei/t|n/m",
+          "syllables": "trein",
           "audio": {
             "male": "media/audio/male/sTO2VGBUd3-word.mp3"
           }
@@ -13760,6 +14207,7 @@
         "word": {
           "text": "zeis",
           "blocks": "z/m|ei/t|s/m",
+          "syllables": "zeis",
           "audio": {
             "male": "media/audio/male/MFRKC4DhcT-word.mp3"
           }
@@ -13782,6 +14230,7 @@
         "word": {
           "text": "blauw",
           "blocks": "b/m|l/m|au/t|w/m",
+          "syllables": "blauw",
           "audio": {
             "male": "media/audio/male/l7Wm07ldmV-word.mp3"
           }
@@ -13804,6 +14253,7 @@
         "word": {
           "text": "dauw",
           "blocks": "d/m|au/t|w/m",
+          "syllables": "dauw",
           "audio": {
             "male": "media/audio/male/wWLXmlaBts-word.mp3"
           }
@@ -13826,6 +14276,7 @@
         "word": {
           "text": "klauw",
           "blocks": "k/m|l/m|au/t|w/m",
+          "syllables": "klauw",
           "audio": {
             "male": "media/audio/male/kdMvUARbks-word.mp3"
           }
@@ -13848,6 +14299,7 @@
         "word": {
           "text": "pauw",
           "blocks": "p/m|au/t|w/m",
+          "syllables": "pauw",
           "audio": {
             "male": "media/audio/male/3xPTBvUTLi-word.mp3"
           }
@@ -13870,6 +14322,7 @@
         "word": {
           "text": "breng",
           "blocks": "b/m|r/m|e/k|ng/m",
+          "syllables": "breng",
           "audio": {
             "male": "media/audio/male/7yu6WTe4hj-word.mp3"
           }
@@ -13902,6 +14355,7 @@
         "word": {
           "text": "drang",
           "blocks": "d/m|r/m|a/k|ng/m",
+          "syllables": "drang",
           "audio": {
             "male": "media/audio/male/coGwR1QO7g-word.mp3"
           }
@@ -13934,6 +14388,7 @@
         "word": {
           "text": "kreng",
           "blocks": "k/m|r/m|e/k|ng/m",
+          "syllables": "kreng",
           "audio": {
             "male": "media/audio/male/0yCSFvfclX-word.mp3"
           }
@@ -13966,6 +14421,7 @@
         "word": {
           "text": "zing",
           "blocks": "z/m|i/k|ng/m",
+          "syllables": "zing",
           "audio": {
             "male": "media/audio/male/Cp6mHuwb5K-word.mp3"
           }
@@ -13998,6 +14454,7 @@
         "word": {
           "text": "blank",
           "blocks": "b/m|l/m|a/k|nk/m",
+          "syllables": "blank",
           "audio": {
             "male": "media/audio/male/P89RrYJwTv-word.mp3"
           }
@@ -14030,6 +14487,7 @@
         "word": {
           "text": "bonk",
           "blocks": "b/m|o/k|nk/m",
+          "syllables": "bonk",
           "audio": {
             "male": "media/audio/male/JpNwT1alxv-word.mp3"
           }
@@ -14062,6 +14520,7 @@
         "word": {
           "text": "drank",
           "blocks": "d/m|r/m|a/k|nk/m",
+          "syllables": "drank",
           "audio": {
             "male": "media/audio/male/cnS8KoFRUf-word.mp3"
           }
@@ -14094,6 +14553,7 @@
         "word": {
           "text": "hinkt",
           "blocks": "h/m|i/k|nk/m|t/m",
+          "syllables": "hinkt",
           "audio": {
             "male": "media/audio/male/HAihGI3K0P-word.mp3"
           }
@@ -14126,6 +14586,7 @@
         "word": {
           "text": "klinkt",
           "blocks": "k/m|l/m|i/k|nk/m|t/m",
+          "syllables": "klinkt",
           "audio": {
             "male": "media/audio/male/ABmr2Tw8HU-word.mp3"
           }
@@ -14158,6 +14619,7 @@
         "word": {
           "text": "pronk",
           "blocks": "p/m|r/m|o/k|nk/m",
+          "syllables": "pronk",
           "audio": {
             "male": "media/audio/male/biVpmO8h6S-word.mp3"
           }
@@ -14190,6 +14652,7 @@
         "word": {
           "text": "slonk",
           "blocks": "s/m|l/m|o/k|nk/m",
+          "syllables": "slonk",
           "audio": {
             "male": "media/audio/male/h6Vdl0HGvo-word.mp3"
           }
@@ -14222,6 +14685,7 @@
         "word": {
           "text": "stank",
           "blocks": "s/m|t/m|a/k|nk/m",
+          "syllables": "stank",
           "audio": {
             "male": "media/audio/male/GdHJcGixUQ-word.mp3"
           }
@@ -14254,6 +14718,7 @@
         "word": {
           "text": "stronk",
           "blocks": "s/m|t/m|r/m|o/k|nk/m",
+          "syllables": "stronk",
           "audio": {
             "male": "media/audio/male/ss0KqlNgpn-word.mp3"
           }
@@ -14286,6 +14751,7 @@
         "word": {
           "text": "zink",
           "blocks": "z/m|i/k|nk/m",
+          "syllables": "zink",
           "audio": {
             "male": "media/audio/male/az48SQtYCu-word.mp3"
           }
@@ -14318,6 +14784,7 @@
         "word": {
           "text": "zinkt",
           "blocks": "z/m|i/k|nk/m|t/m",
+          "syllables": "zinkt",
           "audio": {
             "male": "media/audio/male/GOw9r2CR0X-word.mp3"
           }
@@ -14350,6 +14817,7 @@
         "word": {
           "text": "arm",
           "blocks": "a/k|r/m|m/m",
+          "syllables": "arm",
           "audio": {
             "male": "media/audio/male/dZSTZnEqBd-word.mp3"
           }
@@ -14382,6 +14850,7 @@
         "word": {
           "text": "borg",
           "blocks": "b/m|o/k|r/m|g/m",
+          "syllables": "borg",
           "audio": {
             "male": "media/audio/male/oTJvPvzQ72-word.mp3"
           }
@@ -14414,6 +14883,7 @@
         "word": {
           "text": "dwerg",
           "blocks": "d/m|w/m|e/k|r/m|g/m",
+          "syllables": "dwerg",
           "audio": {
             "male": "media/audio/male/gh1CFiwyTK-word.mp3"
           }
@@ -14446,6 +14916,7 @@
         "word": {
           "text": "ernst",
           "blocks": "e/k|r/m|n/m|s/m|t/m",
+          "syllables": "ernst",
           "audio": {
             "male": "media/audio/male/S88jSeaV5b-word.mp3"
           }
@@ -14478,6 +14949,7 @@
         "word": {
           "text": "golf",
           "blocks": "g/m|o/k|l/m|f/m",
+          "syllables": "golf",
           "audio": {
             "male": "media/audio/male/letfpM9HzU-word.mp3"
           }
@@ -14510,6 +14982,7 @@
         "word": {
           "text": "jurk",
           "blocks": "j/m|u/k|r/m|k/m",
+          "syllables": "jurk",
           "audio": {
             "male": "media/audio/male/CagXOnmDEq-word.mp3"
           }
@@ -14542,6 +15015,7 @@
         "word": {
           "text": "kalm",
           "blocks": "k/m|a/k|l/m|m/m",
+          "syllables": "kalm",
           "audio": {
             "male": "media/audio/male/km7Cn8Fd2o-word.mp3"
           }
@@ -14574,6 +15048,7 @@
         "word": {
           "text": "markt",
           "blocks": "m/m|a/k|r/m|k/m|t/m",
+          "syllables": "markt",
           "audio": {
             "male": "media/audio/male/Qf3FJJtqRb-word.mp3"
           }
@@ -14606,6 +15081,7 @@
         "word": {
           "text": "palm",
           "blocks": "p/m|a/k|l/m|m/m",
+          "syllables": "palm",
           "audio": {
             "male": "media/audio/male/QLb19JjYpa-word.mp3"
           }
@@ -14638,6 +15114,7 @@
         "word": {
           "text": "storm",
           "blocks": "s/m|t/m|o/k|r/m|m/m",
+          "syllables": "storm",
           "audio": {
             "male": "media/audio/male/HELzk9UnVV-word.mp3"
           }
@@ -14670,6 +15147,7 @@
         "word": {
           "text": "twaalf",
           "blocks": "t/m|w/m|aa/l|l/m|f/m",
+          "syllables": "twaalf",
           "audio": {
             "male": "media/audio/male/guvdScapRH-word.mp3"
           }
@@ -14702,6 +15180,7 @@
         "word": {
           "text": "warm",
           "blocks": "w/m|a/k|r/m|m/m",
+          "syllables": "warm",
           "audio": {
             "male": "media/audio/male/zQP3rvSu4b-word.mp3"
           }
@@ -14734,6 +15213,7 @@
         "word": {
           "text": "zalm",
           "blocks": "z/m|a/k|l/m|m/m",
+          "syllables": "zalm",
           "audio": {
             "male": "media/audio/male/dutNYuwTkR-word.mp3"
           }
@@ -14766,6 +15246,7 @@
         "word": {
           "text": "zulk",
           "blocks": "z/m|u/k|l/m|k/m",
+          "syllables": "zulk",
           "audio": {
             "male": "media/audio/male/wq8h8OUX7U-word.mp3"
           }
@@ -14798,6 +15279,7 @@
         "word": {
           "text": "wok",
           "blocks": "w/m|o/k|k/m",
+          "syllables": "wok",
           "audio": {
             "male": "media/audio/male/ByfhGxwXH6-word.mp3"
           }
@@ -14830,6 +15312,7 @@
         "word": {
           "text": "acht",
           "blocks": "a/k|ch/m|t/m",
+          "syllables": "acht",
           "audio": {
             "male": "media/audio/male/kOu64yD2Zo-word.mp3"
           }
@@ -14862,6 +15345,7 @@
         "word": {
           "text": "dicht",
           "blocks": "d/m|i/k|ch/m|t/m",
+          "syllables": "dicht",
           "audio": {
             "male": "media/audio/male/T9LvKNmHdy-word.mp3"
           }
@@ -14894,6 +15378,7 @@
         "word": {
           "text": "gracht",
           "blocks": "g/m|r/m|a/k|ch/m|t/m",
+          "syllables": "gracht",
           "audio": {
             "male": "media/audio/male/K8qzlIQ3eX-word.mp3"
           }
@@ -14926,6 +15411,7 @@
         "word": {
           "text": "knecht",
           "blocks": "k/m|n/m|e/k|ch/m|t/m",
+          "syllables": "knecht",
           "audio": {
             "male": "media/audio/male/p4Pfj9V3GC-word.mp3"
           }
@@ -14958,6 +15444,7 @@
         "word": {
           "text": "kracht",
           "blocks": "k/m|r/m|a/k|ch/m|t/m",
+          "syllables": "kracht",
           "audio": {
             "male": "media/audio/male/8OaEBx1SXe-word.mp3"
           }
@@ -14990,6 +15477,7 @@
         "word": {
           "text": "licht",
           "blocks": "l/m|i/k|ch/m|t/m",
+          "syllables": "licht",
           "audio": {
             "male": "media/audio/male/0F0pG3VYIi-word.mp3"
           }
@@ -15022,6 +15510,7 @@
         "word": {
           "text": "pracht",
           "blocks": "p/m|r/m|a/k|ch/m|t/m",
+          "syllables": "pracht",
           "audio": {
             "male": "media/audio/male/fXPlXMJ5lb-word.mp3"
           }
@@ -15054,6 +15543,7 @@
         "word": {
           "text": "schacht",
           "blocks": "sch/m|a/k|ch/m|t/m",
+          "syllables": "schacht",
           "audio": {
             "male": "media/audio/male/qqFLW1CHlR-word.mp3"
           }
@@ -15086,6 +15576,7 @@
         "word": {
           "text": "vlucht",
           "blocks": "v/m|l/m|u/k|ch/m|t/m",
+          "syllables": "vlucht",
           "audio": {
             "male": "media/audio/male/K4KAAKVcyO-word.mp3"
           }
@@ -15118,6 +15609,7 @@
         "word": {
           "text": "vracht",
           "blocks": "v/m|r/m|a/k|ch/m|t/m",
+          "syllables": "vracht",
           "audio": {
             "male": "media/audio/male/yuii0i4DvH-word.mp3"
           }
@@ -15150,6 +15642,7 @@
         "word": {
           "text": "vrucht",
           "blocks": "v/m|r/m|u/k|ch/m|t/m",
+          "syllables": "vrucht",
           "audio": {
             "male": "media/audio/male/umE3BUE1mq-word.mp3"
           }
@@ -15182,6 +15675,7 @@
         "word": {
           "text": "zocht",
           "blocks": "z/m|o/k|ch/m|t/m",
+          "syllables": "zocht",
           "audio": {
             "male": "media/audio/male/rYSwUHK8we-word.mp3"
           }
@@ -15214,6 +15708,7 @@
         "word": {
           "text": "zucht",
           "blocks": "z/m|u/k|ch/m|t/m",
+          "syllables": "zucht",
           "audio": {
             "male": "media/audio/male/341jQXiUzz-word.mp3"
           }
@@ -15246,6 +15741,7 @@
         "word": {
           "text": "och",
           "blocks": "o/k|ch/m",
+          "syllables": "och",
           "audio": {
             "male": "media/audio/male/20GUq3UUJr-word.mp3"
           }
@@ -15278,6 +15774,7 @@
         "word": {
           "text": "pech",
           "blocks": "p/m|e/k|ch/m",
+          "syllables": "pech",
           "audio": {
             "male": "media/audio/male/HuwVWCD6Ug-word.mp3"
           }
@@ -15310,6 +15807,7 @@
         "word": {
           "text": "grachten",
           "blocks": "g/m|r/m|a/k|ch/m|t/m|e/s|n/m",
+          "syllables": "grach|ten",
           "audio": {
             "male": "media/audio/male/HfyzQJU4sx-word.mp3"
           }
@@ -15342,6 +15840,7 @@
         "word": {
           "text": "vrachten",
           "blocks": "v/m|r/m|a/k|ch/m|t/m|e/s|n/m",
+          "syllables": "vrach|ten",
           "audio": {
             "male": "media/audio/male/HENuURrP0z-word.mp3"
           }
@@ -15374,6 +15873,7 @@
         "word": {
           "text": "wachten",
           "blocks": "w/m|a/k|ch/m|t/m|e/s|n/m",
+          "syllables": "wach|ten",
           "audio": {
             "male": "media/audio/male/LwGzpyLMzH-word.mp3"
           }
@@ -15406,6 +15906,7 @@
         "word": {
           "text": "achter",
           "blocks": "a/k|ch/m|t/m|e/s|r/m",
+          "syllables": "ach|ter",
           "audio": {
             "male": "media/audio/male/UPrgoIRcFm-word.mp3"
           }
@@ -15438,6 +15939,7 @@
         "word": {
           "text": "dochter",
           "blocks": "d/m|o/k|ch/m|t/m|e/s|r/m",
+          "syllables": "doch|ter",
           "audio": {
             "male": "media/audio/male/Wp0hQeOuXj-word.mp3"
           }
@@ -15470,6 +15972,7 @@
         "word": {
           "text": "klacht",
           "blocks": "k/m|l/m|a/k|ch/m|t/m",
+          "syllables": "klacht",
           "audio": {
             "male": "media/audio/male/SZq2QN7qR8-word.mp3"
           }
@@ -15502,6 +16005,7 @@
         "word": {
           "text": "macht",
           "blocks": "m/m|a/k|ch/m|t/m",
+          "syllables": "macht",
           "audio": {
             "male": "media/audio/male/o3VOdBppeJ-word.mp3"
           }
@@ -15534,6 +16038,7 @@
         "word": {
           "text": "opdracht",
           "blocks": "o/k|p/m|d/m|r/m|a/k|ch/m|t/m",
+          "syllables": "op|dracht",
           "audio": {
             "male": "media/audio/male/ox34FHM94Z-word.mp3"
           }
@@ -15566,6 +16071,7 @@
         "word": {
           "text": "wicht",
           "blocks": "w/m|i/k|ch/m|t/m",
+          "syllables": "wicht",
           "audio": {
             "male": "media/audio/male/US3VXhEcb5-word.mp3"
           }
@@ -15598,6 +16104,7 @@
         "word": {
           "text": "eeuw",
           "blocks": "eeuw/r",
+          "syllables": "eeuw",
           "audio": {
             "male": "media/audio/male/5kkq6ANagr-word.mp3"
           }
@@ -15630,6 +16137,7 @@
         "word": {
           "text": "leeuw",
           "blocks": "l/m|eeuw/r",
+          "syllables": "leeuw",
           "audio": {
             "male": "media/audio/male/Av13TWk8Gd-word.mp3"
           }
@@ -15662,6 +16170,7 @@
         "word": {
           "text": "sneeuw",
           "blocks": "s/m|n/m|eeuw/r",
+          "syllables": "sneeuw",
           "audio": {
             "male": "media/audio/male/HO6wrmPU9F-word.mp3"
           }
@@ -15694,6 +16203,7 @@
         "word": {
           "text": "spreeuw",
           "blocks": "s/m|p/m|r/m|eeuw/r",
+          "syllables": "spreeuw",
           "audio": {
             "male": "media/audio/male/0Hc3CKC6BZ-word.mp3"
           }
@@ -15726,6 +16236,7 @@
         "word": {
           "text": "nieuw",
           "blocks": "n/m|ieuw/r",
+          "syllables": "nieuw",
           "audio": {
             "male": "media/audio/male/9AyLKgoD3z-word.mp3"
           }
@@ -15758,6 +16269,7 @@
         "word": {
           "text": "nieuws",
           "blocks": "n/m|ieuw/r|s/m",
+          "syllables": "nieuws",
           "audio": {
             "male": "media/audio/male/lWuf9NGDdf-word.mp3"
           }
@@ -15790,6 +16302,7 @@
         "word": {
           "text": "luw",
           "blocks": "l/m|uw/r",
+          "syllables": "luw",
           "audio": {
             "male": "media/audio/male/dF7R4c0eyz-word.mp3"
           }
@@ -15812,6 +16325,7 @@
         "word": {
           "text": "spuw",
           "blocks": "s/m|p/m|uw/r",
+          "syllables": "spuw",
           "audio": {
             "male": "media/audio/male/kjW9AA0cas-word.mp3"
           }
@@ -15834,6 +16348,7 @@
         "word": {
           "text": "stuw",
           "blocks": "s/m|t/m|uw/r",
+          "syllables": "stuw",
           "audio": {
             "male": "media/audio/male/nTjyHvs9xW-word.mp3"
           }
@@ -15856,6 +16371,7 @@
         "word": {
           "text": "schaduw",
           "blocks": "sch/m|a/l|d/m|uw/r",
+          "syllables": "scha|duw",
           "audio": {
             "male": "media/audio/male/vXsP1IXI6Q-word.mp3"
           }
@@ -15878,6 +16394,7 @@
         "word": {
           "text": "baai",
           "blocks": "b/m|aai/d",
+          "syllables": "baai",
           "audio": {
             "male": "media/audio/male/hScbt8fsXR-word.mp3"
           }
@@ -15910,6 +16427,7 @@
         "word": {
           "text": "graai",
           "blocks": "g/m|r/m|aai/d",
+          "syllables": "graai",
           "audio": {
             "male": "media/audio/male/8GlJlGL7u5-word.mp3"
           }
@@ -15942,6 +16460,7 @@
         "word": {
           "text": "naai",
           "blocks": "n/m|aai/d",
+          "syllables": "naai",
           "audio": {
             "male": "media/audio/male/HPQFO5n1zz-word.mp3"
           }
@@ -15974,6 +16493,7 @@
         "word": {
           "text": "waai",
           "blocks": "w/m|aai/d",
+          "syllables": "waai",
           "audio": {
             "male": "media/audio/male/toM2SJwSnd-word.mp3"
           }
@@ -16006,6 +16526,7 @@
         "word": {
           "text": "zwaai",
           "blocks": "z/m|w/m|aai/d",
+          "syllables": "zwaai",
           "audio": {
             "male": "media/audio/male/3oPnHoNbRK-word.mp3"
           }
@@ -16038,6 +16559,7 @@
         "word": {
           "text": "gooi",
           "blocks": "g/m|ooi/d",
+          "syllables": "gooi",
           "audio": {
             "male": "media/audio/male/jJ1x4Kn5c9-word.mp3"
           }
@@ -16070,6 +16592,7 @@
         "word": {
           "text": "mooi",
           "blocks": "m/m|ooi/d",
+          "syllables": "mooi",
           "audio": {
             "male": "media/audio/male/1phi7YRi1e-word.mp3"
           }
@@ -16102,6 +16625,7 @@
         "word": {
           "text": "schooit",
           "blocks": "sch/m|ooi/d|t/m",
+          "syllables": "schooit",
           "audio": {
             "male": "media/audio/male/V9GWQwWFab-word.mp3"
           }
@@ -16134,6 +16658,7 @@
         "word": {
           "text": "strooi",
           "blocks": "s/m|t/m|r/m|ooi/d",
+          "syllables": "strooi",
           "audio": {
             "male": "media/audio/male/9CL82l9zra-word.mp3"
           }
@@ -16166,6 +16691,7 @@
         "word": {
           "text": "bloei",
           "blocks": "b/m|l/m|oei/d",
+          "syllables": "bloei",
           "audio": {
             "male": "media/audio/male/mz6IMp02WJ-word.mp3"
           }
@@ -16198,6 +16724,7 @@
         "word": {
           "text": "foei",
           "blocks": "f/m|oei/d",
+          "syllables": "foei",
           "audio": {
             "male": "media/audio/male/oI6MoLgt2f-word.mp3"
           }
@@ -16230,6 +16757,7 @@
         "word": {
           "text": "groeit",
           "blocks": "g/m|r/m|oei/d|t/m",
+          "syllables": "groeit",
           "audio": {
             "male": "media/audio/male/a4TRrAyf9K-word.mp3"
           }
@@ -16262,6 +16790,7 @@
         "word": {
           "text": "sproei",
           "blocks": "s/m|p/m|r/m|oei/d",
+          "syllables": "sproei",
           "audio": {
             "male": "media/audio/male/sYIx9qCVWU-word.mp3"
           }
@@ -16294,6 +16823,7 @@
         "word": {
           "text": "woei",
           "blocks": "w/m|oei/d",
+          "syllables": "woei",
           "audio": {
             "male": "media/audio/male/IQte6VJ3kr-word.mp3"
           }
@@ -16326,6 +16856,7 @@
         "word": {
           "text": "zwaaien",
           "blocks": "z/m|w/m|aai/d|e/s|n/m",
+          "syllables": "zwaai|en",
           "audio": {
             "male": "media/audio/male/rmZZEWx0NQ-word.mp3"
           }
@@ -16358,6 +16889,7 @@
         "word": {
           "text": "aarde",
           "blocks": "aa/l|r/m|d/m|e/s",
+          "syllables": "aar|de",
           "audio": {
             "male": "media/audio/male/eRkrDWGC2Y-word.mp3"
           }
@@ -16390,6 +16922,7 @@
         "word": {
           "text": "bloemen",
           "blocks": "b/m|l/m|oe/t|m/m|e/s|n/m",
+          "syllables": "bloe|men",
           "audio": {
             "male": "media/audio/male/ercQPD9gwF-word.mp3"
           }
@@ -16422,6 +16955,7 @@
         "word": {
           "text": "eenden",
           "blocks": "ee/l|n/m|d/m|e/s|n/m",
+          "syllables": "een|den",
           "audio": {
             "male": "media/audio/male/fGNq5m3026-word.mp3"
           }
@@ -16454,6 +16988,7 @@
         "word": {
           "text": "fluiten",
           "blocks": "f/m|l/m|ui/t|t/m|e/s|n/m",
+          "syllables": "flui|ten",
           "audio": {
             "male": "media/audio/male/QkJ6JwGmcK-word.mp3"
           }
@@ -16486,6 +17021,7 @@
         "word": {
           "text": "honden",
           "blocks": "h/m|o/k|n/m|d/m|e/s|n/m",
+          "syllables": "hon|den",
           "audio": {
             "male": "media/audio/male/k1r1WC9fgR-word.mp3"
           }
@@ -16518,6 +17054,7 @@
         "word": {
           "text": "wespen",
           "blocks": "w/m|e/k|s/m|p/m|e/s|n/m",
+          "syllables": "wes|pen",
           "audio": {
             "male": "media/audio/male/U6tYhXKMxE-word.mp3"
           }
@@ -16550,6 +17087,7 @@
         "word": {
           "text": "drempel",
           "blocks": "d/m|r/m|e/k|m/m|p/m|e/s|l/m",
+          "syllables": "drem|pel",
           "audio": {
             "male": "media/audio/male/uqDP4Uoyej-word.mp3"
           }
@@ -16582,6 +17120,7 @@
         "word": {
           "text": "kapster",
           "blocks": "k/m|a/k|p/m|s/m|t/m|e/s|r/m",
+          "syllables": "kap|ster",
           "audio": {
             "male": "media/audio/male/5QuD65Ql44-word.mp3"
           }
@@ -16614,6 +17153,7 @@
         "word": {
           "text": "liever",
           "blocks": "l/m|ie/t|v/m|e/s|r/m",
+          "syllables": "lie|ver",
           "audio": {
             "male": "media/audio/male/mrlou1npw6-word.mp3"
           }
@@ -16646,6 +17186,7 @@
         "word": {
           "text": "monster",
           "blocks": "m/m|o/k|n/m|s/m|t/m|e/s|r/m",
+          "syllables": "mon|ster",
           "audio": {
             "male": "media/audio/male/qs2mkmcJgF-word.mp3"
           }
@@ -16678,6 +17219,7 @@
         "word": {
           "text": "nagel",
           "blocks": "n/m|a/l|g/m|e/s|l/m",
+          "syllables": "na|gel",
           "audio": {
             "male": "media/audio/male/49tzeKZuVv-word.mp3"
           }
@@ -16710,6 +17252,7 @@
         "word": {
           "text": "november",
           "blocks": "n/m|o/l|v/m|e/k|m/m|b/m|e/s|r/m",
+          "syllables": "no|vem|ber",
           "audio": {
             "male": "media/audio/male/1SeJE9c8gS-word.mp3"
           }
@@ -16742,6 +17285,7 @@
         "word": {
           "text": "snorkel",
           "blocks": "s/m|n/m|o/k|r/m|k/m|e/s|l/m",
+          "syllables": "snor|kel",
           "audio": {
             "male": "media/audio/male/yBlqALMeIC-word.mp3"
           }
@@ -16774,6 +17318,7 @@
         "word": {
           "text": "stempel",
           "blocks": "s/m|t/m|e/k|m/m|p/m|e/s|l/m",
+          "syllables": "stem|pel",
           "audio": {
             "male": "media/audio/male/QIAvg57JY5-word.mp3"
           }
@@ -16806,6 +17351,7 @@
         "word": {
           "text": "winter",
           "blocks": "w/m|i/k|n/m|t/m|e/s|r/m",
+          "syllables": "win|ter",
           "audio": {
             "male": "media/audio/male/3evm8Otr4O-word.mp3"
           }
@@ -16838,6 +17384,7 @@
         "word": {
           "text": "berichten",
           "blocks": "b/m|e/s|r/m|i/k|ch/m|t/m|e/s|n/m",
+          "syllables": "be|rich|ten",
           "audio": {
             "male": "media/audio/male/RRaTxhELTv-word.mp3"
           }
@@ -16870,6 +17417,7 @@
         "word": {
           "text": "bewoners",
           "blocks": "b/m|e/s|w/m|o/l|n/m|e/s|r/m|s/m",
+          "syllables": "be|wo|ners",
           "audio": {
             "male": "media/audio/male/6StGlTo9IY-word.mp3"
           }
@@ -16902,6 +17450,7 @@
         "word": {
           "text": "grauwe",
           "blocks": "g/m|r/m|au/t|w/m|e/s",
+          "syllables": "grau|we",
           "audio": {
             "male": "media/audio/male/fnXV9K9RYJ-word.mp3"
           }
@@ -16924,6 +17473,7 @@
         "word": {
           "text": "touwen",
           "blocks": "t/m|ou/t|w/m|e/s|n/m",
+          "syllables": "tou|wen",
           "audio": {
             "male": "media/audio/male/dZD9Krifoa-word.mp3"
           }
@@ -16946,6 +17496,7 @@
         "word": {
           "text": "laatste",
           "blocks": "l/m|aa/l|t/m|s/m|t/m|e/s",
+          "syllables": "laat|ste",
           "audio": {
             "male": "media/audio/male/cNcBke9pTN-word.mp3"
           }
@@ -16968,6 +17519,7 @@
         "word": {
           "text": "engel",
           "blocks": "e/k|ng/m|e/s|l/m",
+          "syllables": "en|gel",
           "audio": {
             "male": "media/audio/male/YEjNzymmUg-word.mp3"
           }
@@ -17000,6 +17552,7 @@
         "word": {
           "text": "vinger",
           "blocks": "v/m|i/k|ng/m|e/s|r/m",
+          "syllables": "vin|ger",
           "audio": {
             "male": "media/audio/male/LnFzi6Ch3A-word.mp3"
           }
@@ -17032,6 +17585,7 @@
         "word": {
           "text": "zwanger",
           "blocks": "z/m|w/m|a/k|ng/m|e/s|r/m",
+          "syllables": "zwan|ger",
           "audio": {
             "male": "media/audio/male/OD0xhryO8q-word.mp3"
           }
@@ -17064,6 +17618,7 @@
         "word": {
           "text": "aard",
           "blocks": "aa/l|r/m|d/m",
+          "syllables": "aard",
           "audio": {
             "male": "media/audio/male/RF8v0WKKaI-word.mp3"
           }
@@ -17096,6 +17651,7 @@
         "word": {
           "text": "afgrond",
           "blocks": "a/k|f/m|g/m|r/m|o/k|n/m|d/m",
+          "syllables": "af|grond",
           "audio": {
             "male": "media/audio/male/6LnhXoaplx-word.mp3"
           }
@@ -17128,6 +17684,7 @@
         "word": {
           "text": "akkoord",
           "blocks": "a/k|k/m|k/m|oo/l|r/m|d/m",
+          "syllables": "a|kkoord",
           "audio": {
             "male": "media/audio/male/BHxkiUp9Ga-word.mp3"
           }
@@ -17160,6 +17717,7 @@
         "word": {
           "text": "baard",
           "blocks": "b/m|aa/l|r/m|d/m",
+          "syllables": "baard",
           "audio": {
             "male": "media/audio/male/F1s3t94tAL-word.mp3"
           }
@@ -17192,6 +17750,7 @@
         "word": {
           "text": "beeld",
           "blocks": "b/m|ee/l|l/m|d/m",
+          "syllables": "beeld",
           "audio": {
             "male": "media/audio/male/6AKymGEhQ1-word.mp3"
           }
@@ -17224,6 +17783,7 @@
         "word": {
           "text": "dood",
           "blocks": "d/m|oo/l|d/m",
+          "syllables": "dood",
           "audio": {
             "male": "media/audio/male/lCtsbs03CP-word.mp3"
           }
@@ -17256,6 +17816,7 @@
         "word": {
           "text": "eerbied",
           "blocks": "ee/l|r/m|b/m|ie/t|d/m",
+          "syllables": "eer|bied",
           "audio": {
             "male": "media/audio/male/8DlYsQdcLc-word.mp3"
           }
@@ -17288,6 +17849,7 @@
         "word": {
           "text": "iemand",
           "blocks": "ie/t|m/m|a/k|n/m|d/m",
+          "syllables": "ie|mand",
           "audio": {
             "male": "media/audio/male/JJUC1qKMRH-word.mp3"
           }
@@ -17320,6 +17882,7 @@
         "word": {
           "text": "kwaad",
           "blocks": "k/m|w/m|aa/l|d/m",
+          "syllables": "kwaad",
           "audio": {
             "male": "media/audio/male/XZJhLrCHti-word.mp3"
           }
@@ -17352,6 +17915,7 @@
         "word": {
           "text": "naald",
           "blocks": "n/m|aa/l|l/m|d/m",
+          "syllables": "naald",
           "audio": {
             "male": "media/audio/male/3OTpu1BpyS-word.mp3"
           }
@@ -17384,6 +17948,7 @@
         "word": {
           "text": "stand",
           "blocks": "s/m|t/m|a/k|n/m|d/m",
+          "syllables": "stand",
           "audio": {
             "male": "media/audio/male/5phgGlgkZf-word.mp3"
           }
@@ -17416,6 +17981,7 @@
         "word": {
           "text": "vreemd",
           "blocks": "v/m|r/m|ee/l|m/m|d/m",
+          "syllables": "vreemd",
           "audio": {
             "male": "media/audio/male/eA8jyZRCwq-word.mp3"
           }
@@ -17448,6 +18014,7 @@
         "word": {
           "text": "wild",
           "blocks": "w/m|i/k|l/m|d/m",
+          "syllables": "wild",
           "audio": {
             "male": "media/audio/male/LlLinH3JqJ-word.mp3"
           }
@@ -17480,6 +18047,7 @@
         "word": {
           "text": "zand",
           "blocks": "z/m|a/k|n/m|d/m",
+          "syllables": "zand",
           "audio": {
             "male": "media/audio/male/lrxIPnKCJF-word.mp3"
           }
@@ -17512,6 +18080,7 @@
         "word": {
           "text": "zwaard",
           "blocks": "z/m|w/m|aa/l|r/m|d/m",
+          "syllables": "zwaard",
           "audio": {
             "male": "media/audio/male/RRJ6wj7PYj-word.mp3"
           }
@@ -17544,6 +18113,7 @@
         "word": {
           "text": "feest",
           "blocks": "f/m|ee/l|s/m|t/m",
+          "syllables": "feest",
           "audio": {
             "male": "media/audio/male/VEUdNP2OD4-word.mp3"
           }
@@ -17576,6 +18146,7 @@
         "word": {
           "text": "groet",
           "blocks": "g/m|r/m|oe/t|t/m",
+          "syllables": "groet",
           "audio": {
             "male": "media/audio/male/qU3RJSQRO7-word.mp3"
           }
@@ -17608,6 +18179,7 @@
         "word": {
           "text": "naakt",
           "blocks": "n/m|aa/l|k/m|t/m",
+          "syllables": "naakt",
           "audio": {
             "male": "media/audio/male/hc9aQExW0U-word.mp3"
           }
@@ -17640,6 +18212,7 @@
         "word": {
           "text": "staart",
           "blocks": "s/m|t/m|aa/l|r/m|t/m",
+          "syllables": "staart",
           "audio": {
             "male": "media/audio/male/XZHgOIimzA-word.mp3"
           }
@@ -17672,6 +18245,7 @@
         "word": {
           "text": "aapje",
           "blocks": "aa/l|p/m|j/m|e/s",
+          "syllables": "aap|je",
           "audio": {
             "male": "media/audio/male/GSJMPU4cZ3-word.mp3"
           }
@@ -17704,6 +18278,7 @@
         "word": {
           "text": "fietsje",
           "blocks": "f/m|ie/t|t/m|s/m|j/m|e/s",
+          "syllables": "fiets|je",
           "audio": {
             "male": "media/audio/male/OeTmkNnUF6-word.mp3"
           }
@@ -17736,6 +18311,7 @@
         "word": {
           "text": "krantje",
           "blocks": "k/m|r/m|a/k|n/m|t/m|j/m|e/s",
+          "syllables": "krant|je",
           "audio": {
             "male": "media/audio/male/18l18VzgYK-word.mp3"
           }
@@ -17768,6 +18344,7 @@
         "word": {
           "text": "pakje",
           "blocks": "p/m|a/k|k/m|j/m|e/s",
+          "syllables": "pak|je",
           "audio": {
             "male": "media/audio/male/6cof1GwQAb-word.mp3"
           }
@@ -17800,6 +18377,7 @@
         "word": {
           "text": "werkje",
           "blocks": "w/m|e/k|r/m|k/m|j/m|e/s",
+          "syllables": "werk|je",
           "audio": {
             "male": "media/audio/male/TQthJ5aJnC-word.mp3"
           }
@@ -17832,6 +18410,7 @@
         "word": {
           "text": "baantje",
           "blocks": "b/m|aa/l|n/m|t/m|j/m|e/s",
+          "syllables": "baan|tje",
           "audio": {
             "male": "media/audio/male/lTakFNE2xF-word.mp3"
           }
@@ -17864,6 +18443,7 @@
         "word": {
           "text": "klauwtje",
           "blocks": "k/m|l/m|au/t|w/m|t/m|j/m|e/s",
+          "syllables": "klauw|tje",
           "audio": {
             "male": "media/audio/male/6TDqgCK0IK-word.mp3"
           }
@@ -17896,6 +18476,7 @@
         "word": {
           "text": "meertje",
           "blocks": "m/m|ee/l|r/m|t/m|j/m|e/s",
+          "syllables": "meer|tje",
           "audio": {
             "male": "media/audio/male/08UsB8pRpd-word.mp3"
           }
@@ -17928,6 +18509,7 @@
         "word": {
           "text": "schoentje",
           "blocks": "sch/m|oe/t|n/m|t/m|j/m|e/s",
+          "syllables": "schoen|tje",
           "audio": {
             "male": "media/audio/male/8yZ6EKvZqC-word.mp3"
           }
@@ -17960,6 +18542,7 @@
         "word": {
           "text": "vrouwtje",
           "blocks": "v/m|r/m|ou/t|w/m|t/m|j/m|e/s",
+          "syllables": "vrouw|tje",
           "audio": {
             "male": "media/audio/male/nlZUX1F2d8-word.mp3"
           }
@@ -17992,6 +18575,7 @@
         "word": {
           "text": "armpje",
           "blocks": "a/k|r/m|m/m|p/m|j/m|e/s",
+          "syllables": "arm|pje",
           "audio": {
             "male": "media/audio/male/1twwUS8zFc-word.mp3"
           }
@@ -18024,6 +18608,7 @@
         "word": {
           "text": "duimpje",
           "blocks": "d/m|ui/t|m/m|p/m|j/m|e/s",
+          "syllables": "duim|pje",
           "audio": {
             "male": "media/audio/male/Z2IqEbT59d-word.mp3"
           }
@@ -18056,6 +18641,7 @@
         "word": {
           "text": "helmpje",
           "blocks": "h/m|e/k|l/m|m/m|p/m|j/m|e/s",
+          "syllables": "helm|pje",
           "audio": {
             "male": "media/audio/male/6TmhvqRMib-word.mp3"
           }
@@ -18088,6 +18674,7 @@
         "word": {
           "text": "raampje",
           "blocks": "r/m|aa/l|m/m|p/m|j/m|e/s",
+          "syllables": "raam|pje",
           "audio": {
             "male": "media/audio/male/k6qDPNAun0-word.mp3"
           }
@@ -18120,6 +18707,7 @@
         "word": {
           "text": "wormpje",
           "blocks": "w/m|o/k|r/m|m/m|p/m|j/m|e/s",
+          "syllables": "worm|pje",
           "audio": {
             "male": "media/audio/male/H6MZF3sYCu-word.mp3"
           }
@@ -18152,6 +18740,7 @@
         "word": {
           "text": "apen",
           "blocks": "a/l|p/m|e/s|n/m",
+          "syllables": "a|pen",
           "audio": {
             "male": "media/audio/male/UYtsvVFpng-word.mp3"
           }
@@ -18184,6 +18773,7 @@
         "word": {
           "text": "avond",
           "blocks": "a/l|v/m|o/k|n/m|d/m",
+          "syllables": "a|vond",
           "audio": {
             "male": "media/audio/male/508NMTLZ2I-word.mp3"
           }
@@ -18216,6 +18806,7 @@
         "word": {
           "text": "deken",
           "blocks": "d/m|e/l|k/m|e/s|n/m",
+          "syllables": "de|ken",
           "audio": {
             "male": "media/audio/male/LgihXlfw55-word.mp3"
           }
@@ -18248,6 +18839,7 @@
         "word": {
           "text": "droge",
           "blocks": "d/m|r/m|o/l|g/m|e/s",
+          "syllables": "dro|ge",
           "audio": {
             "male": "media/audio/male/WJnTyRmdyW-word.mp3"
           }
@@ -18280,6 +18872,7 @@
         "word": {
           "text": "gratis",
           "blocks": "g/m|r/m|a/l|t/m|i/k|s/m",
+          "syllables": "gra|tis",
           "audio": {
             "male": "media/audio/male/0BSDjuUMR3-word.mp3"
           }
@@ -18312,6 +18905,7 @@
         "word": {
           "text": "konijn",
           "blocks": "k/m|o/l|n/m|ij/t|n/m",
+          "syllables": "ko|nijn",
           "audio": {
             "male": "media/audio/male/Y3hJluizu7-word.mp3"
           }
@@ -18344,6 +18938,7 @@
         "word": {
           "text": "leraar",
           "blocks": "l/m|e/l|r/m|aa/l|r/m",
+          "syllables": "le|raar",
           "audio": {
             "male": "media/audio/male/7YTtaANI7t-word.mp3"
           }
@@ -18376,6 +18971,7 @@
         "word": {
           "text": "moment",
           "blocks": "m/m|o/l|m/m|e/k|n/m|t/m",
+          "syllables": "mo|ment",
           "audio": {
             "male": "media/audio/male/HT992DTMsS-word.mp3"
           }
@@ -18408,6 +19004,7 @@
         "word": {
           "text": "motor",
           "blocks": "m/m|o/l|t/m|o/k|r/m",
+          "syllables": "mo|tor",
           "audio": {
             "male": "media/audio/male/9L0PGMMWGc-word.mp3"
           }
@@ -18440,6 +19037,7 @@
         "word": {
           "text": "muziek",
           "blocks": "m/m|u/l|z/m|ie/t|k/m",
+          "syllables": "mu|ziek",
           "audio": {
             "male": "media/audio/male/WG4fUne2CZ-word.mp3"
           }
@@ -18472,6 +19070,7 @@
         "word": {
           "text": "paling",
           "blocks": "p/m|a/l|l/m|i/k|ng/m",
+          "syllables": "pa|ling",
           "audio": {
             "male": "media/audio/male/bU54qrrxe9-word.mp3"
           }
@@ -18504,6 +19103,7 @@
         "word": {
           "text": "student",
           "blocks": "s/m|t/m|u/l|d/m|e/k|n/m|t/m",
+          "syllables": "stu|dent",
           "audio": {
             "male": "media/audio/male/B4kcUqN8Wa-word.mp3"
           }
@@ -18536,6 +19136,7 @@
         "word": {
           "text": "zoveel",
           "blocks": "z/m|o/l|v/m|ee/l|l/m",
+          "syllables": "zo|veel",
           "audio": {
             "male": "media/audio/male/pvtmsiq8i6-word.mp3"
           }
@@ -18568,6 +19169,7 @@
         "word": {
           "text": "brede",
           "blocks": "b/m|r/m|e/l|d/m|e/s",
+          "syllables": "bre|de",
           "audio": {
             "male": "media/audio/male/h3yeXlk59J-word.mp3"
           }
@@ -18600,6 +19202,7 @@
         "word": {
           "text": "kleding",
           "blocks": "k/m|l/m|e/l|d/m|i/k|ng/m",
+          "syllables": "kle|ding",
           "audio": {
             "male": "media/audio/male/JvYjuSJI7i-word.mp3"
           }
@@ -18632,6 +19235,7 @@
         "word": {
           "text": "dode",
           "blocks": "d/m|o/l|d/m|e/s",
+          "syllables": "do|de",
           "audio": {
             "male": "media/audio/male/fmOtdcnfwa-word.mp3"
           }
@@ -18664,6 +19268,7 @@
         "word": {
           "text": "draden",
           "blocks": "d/m|r/m|a/l|d/m|e/s|n/m",
+          "syllables": "dra|den",
           "audio": {
             "male": "media/audio/male/5dX2eJGfIa-word.mp3"
           }
@@ -18696,6 +19301,7 @@
         "word": {
           "text": "enorm",
           "blocks": "e/l|n/m|o/k|r/m|m/m",
+          "syllables": "e|norm",
           "audio": {
             "male": "media/audio/male/DLHTfccT8s-word.mp3"
           }
@@ -18728,6 +19334,7 @@
         "word": {
           "text": "leden",
           "blocks": "l/m|e/l|d/m|e/s|n/m",
+          "syllables": "le|den",
           "audio": {
             "male": "media/audio/male/yJxEJd5KiK-word.mp3"
           }
@@ -18760,6 +19367,7 @@
         "word": {
           "text": "meren",
           "blocks": "m/m|e/l|r/m|e/s|n/m",
+          "syllables": "me|ren",
           "audio": {
             "male": "media/audio/male/WMmNkMNyV7-word.mp3"
           }
@@ -18792,6 +19400,7 @@
         "word": {
           "text": "oma",
           "blocks": "o/l|m/m|a/l",
+          "syllables": "o|ma",
           "audio": {
             "male": "media/audio/male/A39xRHka4s-word.mp3"
           }
@@ -18824,6 +19433,7 @@
         "word": {
           "text": "poging",
           "blocks": "p/m|o/l|g/m|i/k|ng/m",
+          "syllables": "po|ging",
           "audio": {
             "male": "media/audio/male/nwhWDfmuDW-word.mp3"
           }
@@ -18856,6 +19466,7 @@
         "word": {
           "text": "regen",
           "blocks": "r/m|e/l|g/m|e/s|n/m",
+          "syllables": "re|gen",
           "audio": {
             "male": "media/audio/male/88NengecgK-word.mp3"
           }
@@ -18888,6 +19499,7 @@
         "word": {
           "text": "schepen",
           "blocks": "sch/m|e/l|p/m|e/s|n/m",
+          "syllables": "sche|pen",
           "audio": {
             "male": "media/audio/male/QtuQPLVngH-word.mp3"
           }
@@ -18920,6 +19532,7 @@
         "word": {
           "text": "woning",
           "blocks": "w/m|o/l|n/m|i/k|ng/m",
+          "syllables": "wo|ning",
           "audio": {
             "male": "media/audio/male/gwWRVJ7Hex-word.mp3"
           }

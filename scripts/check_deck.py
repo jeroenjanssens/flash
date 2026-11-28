@@ -8,7 +8,7 @@
 - card ids are unique; `confusable` refers to cards in the deck
 - every required field is present; every media file exists and nothing in media/ is unused
 - every text field marked `speak` has audio for every voice
-- sound blocks spell their text
+- sound blocks and syllables spell their text
 - spoken text is lowercase (a warning: names and "I" are allowed to have capitals)
 - no duplicate answers within a template (two cards with the same word can't be told apart),
   unless most cards share their answer (a category)
@@ -94,6 +94,8 @@ def check(deck_dir: Path) -> tuple[list[str], list[str]]:
                     warnings.append(f"{where}: capitals in “{v['text']}” (fine for names and I)")
                 if "blocks" in v and "".join(b.split("/")[0] for b in v["blocks"].split("|")) != v["text"]:
                     errors.append(f"{where}: the blocks of {fid} don't spell “{v['text']}”")
+                if "syllables" in v and v["syllables"].replace("|", "") != v["text"]:
+                    errors.append(f"{where}: the syllables of {fid} don't spell “{v['text']}”")
                 if v["text"] != v["text"].strip() or "  " in v["text"]:
                     errors.append(f"{where}: extra spaces in “{v['text']}”")
                 for src in v.get("audio", {}).values():

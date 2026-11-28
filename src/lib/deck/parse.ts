@@ -1,4 +1,4 @@
-import { parseBlocks } from './blocks'
+import { parseBlocks, parseSyllables } from './blocks'
 import { METHODS, type Deck, type PromptItem } from './types'
 
 /** The newest deck format this app can read. */
@@ -127,6 +127,14 @@ export function parseDeck(json: unknown): { deck: Deck; warnings: string[] } {
       if (blocks !== undefined && !parseBlocks(String(blocks), (v as { text: string }).text)) {
         warnings.push(`card ${c.id}: ignored blocks of ${fid}`)
         delete (v as { blocks?: unknown }).blocks
+      }
+      const syllables = (v as { syllables?: unknown }).syllables
+      if (
+        syllables !== undefined &&
+        !parseSyllables(String(syllables), (v as { text: string }).text)
+      ) {
+        warnings.push(`card ${c.id}: ignored syllables of ${fid}`)
+        delete (v as { syllables?: unknown }).syllables
       }
       const audio = (v as { audio?: Record<string, string> }).audio
       if (audio)

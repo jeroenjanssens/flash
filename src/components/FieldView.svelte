@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { parseBlocks } from '../lib/deck/blocks'
+  import { parseBlocks, parseSyllables } from '../lib/deck/blocks'
   import { fieldOf, langOf } from '../lib/deck/items'
   import { isMedia, isText, type Card, type Voice } from '../lib/deck/types'
   import { mediaUrl, type LoadedDeck } from '../state/decks.svelte'
@@ -16,6 +16,7 @@
     size = 'big',
     withAudio = false,
     blocks = false,
+    groups = false,
   }: {
     loaded: LoadedDeck
     card: Card
@@ -26,12 +27,17 @@
     withAudio?: boolean
     /** Show text in coloured sound blocks, if it has them. */
     blocks?: boolean
+    /** Show text in coloured klankgroepen, if it has them. */
+    groups?: boolean
   } = $props()
 
   const def = $derived(fieldOf(loaded.deck, field))
   const value = $derived(card.fields[field])
   const soundBlocks = $derived(
     blocks && isText(value) ? parseBlocks(value.blocks, value.text) : undefined,
+  )
+  const syllables = $derived(
+    groups && isText(value) ? parseSyllables(value.syllables, value.text) : undefined,
   )
   let button = $state<AudioButton>()
 
@@ -54,8 +60,8 @@
     />
   {:else if isText(value)}
     <div class="text {size}">
-      {#if soundBlocks}
-        <Blocks blocks={soundBlocks} lang={langOf(loaded.deck, field, value)} />
+      {#if soundBlocks || syllables}
+        <Blocks blocks={soundBlocks} groups={syllables} lang={langOf(loaded.deck, field, value)} />
       {:else}
         <span class="word" lang={langOf(loaded.deck, field, value)}>{value.text}</span>
       {/if}

@@ -151,6 +151,10 @@ export const nl = {
   'method.blocks': 'kleuren',
   'practice.blocks': 'Kleuren',
   'practice.blocksText': 'Verdeel het woord in blokjes en geef elk blokje zijn kleur.',
+  'groups.toggle': 'Klankgroepen',
+  'groups.title': 'Klankgroepen',
+  'groups.text':
+    'Laat de woorden zien in klankgroepen, om en om gekleurd: bo-men. Kies per manier van oefenen; tijdens het oefenen kan het ook met de knop in de hoek.',
   'blocks.toggle': 'Blokjes',
   'blocks.title': 'Blokjes',
   'blocks.text':

@@ -47,11 +47,15 @@
     --warn-soft: #43361a;
     --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
     --shadow-lg: 0 2px 4px rgb(0 0 0 / 0.3), 0 16px 40px rgb(0 0 0 / 0.4);
+    --group-a: #7fb2ff;
+    --group-b: #ff8fb8;
     color-scheme: dark;
   }
 }
 
 :root[data-theme='dark'] {
+  --group-a: #7fb2ff;
+  --group-b: #ff8fb8;
   --bg: #1d1a26;
   --bg-2: #252131;
   --surface: #2a2638;
@@ -451,6 +455,9 @@ kbd {
   --block-t: #ee6a6f;
   --block-s: #f5a46b;
   --block-m: #7fb6e6;
+  /* Klankgroepen take turns in these two colours. */
+  --group-a: #1d5fc2;
+  --group-b: #c2185b;
 }
 .t-k,
 .t-l,

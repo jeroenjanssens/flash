@@ -27,6 +27,7 @@ function mergeDeck(a: DeckProgress | undefined, b: DeckProgress | undefined): De
   if (choice.templates) out.templates = [...choice.templates]
   if (choice.testDate) out.testDate = choice.testDate
   if (choice.blocks) out.blocks = [...choice.blocks]
+  if (choice.groups) out.groups = [...choice.groups]
   for (const card of new Set([...Object.keys(a.items), ...Object.keys(b.items)])) {
     const x = a.items[card] ?? {}
     const y = b.items[card] ?? {}
@@ -48,7 +49,7 @@ function union<T>(a: T[], b: T[], key: (x: T) => string, order: (x: T) => number
 /**
  * Merge two copies of a profile's progress without losing work:
  * - each review item: the copy reviewed most recently
- * - deck choices (templates, test date, blocks): the copy changed most recently
+ * - deck choices (templates, test date, blocks, groups): the copy changed most recently
  * - the log, sprints and races: the union, in time order
  * - settings: the copy changed most recently
  */

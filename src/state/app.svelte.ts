@@ -178,16 +178,23 @@ export function flushSave(): void {
   flush()
 }
 
-/** Whether a template's words are shown in coloured sound blocks, for the current learner. */
-export function blocksOn(deckId: string, templateId: string): boolean {
-  return !!app.save?.decks[deckId]?.blocks?.includes(templateId)
+/** How words can be shown: in coloured sound blocks, or in coloured klankgroepen. */
+export type WordView = 'blocks' | 'groups'
+
+/** Whether a template's words are shown in a view, for the current learner. */
+export function viewOn(view: WordView, deckId: string, templateId: string): boolean {
+  return !!app.save?.decks[deckId]?.[view]?.includes(templateId)
 }
 
-/** Show a template's words in coloured sound blocks, or not (synced like the deck's templates). */
-export function setBlocks(deckId: string, templateId: string, on: boolean): void {
+/** Show a template's words in a view, or not (synced like the deck's templates). */
+export function setView(view: WordView, deckId: string, templateId: string, on: boolean): void {
   const s = save()
   const p = (s.decks[deckId] ??= { updatedAt: 0, items: {} })
-  const others = (p.blocks ?? []).filter((id) => id !== templateId)
-  p.blocks = on ? [...others, templateId] : others
+  const others = (p[view] ?? []).filter((id) => id !== templateId)
+  p[view] = on ? [...others, templateId] : others
   p.updatedAt = Date.now()
 }
+
+export const blocksOn = (deckId: string, templateId: string) => viewOn('blocks', deckId, templateId)
+export const setBlocks = (deckId: string, templateId: string, on: boolean) =>
+  setView('blocks', deckId, templateId, on)

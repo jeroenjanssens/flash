@@ -74,7 +74,16 @@ sync and merge, FSRS scheduler, sprint and race, i18n, audio engine, charts).
 >   per word. New words come in turns from every part of the list. The "twee/drie categorieën" words
 >   got their categories by hand (my reading). Its 32 MB of audio isn't part of the offline
 >   download: decks with more than 10 MB of audio keep each clip once it's played (`vite.config.ts`).
-> - **Tests:** 79 unit tests and 23 end-to-end tests, each on laptop, iPhone and iPad sizes.
+> - **Klankgroepen** (28 November): every Staal word has its klankgroepen (`syllables`): the official
+>   Dutch hyphenation (OpenTaal's patterns, via pyphen; it knows where the words of a samenstelling,
+>   a voorvoegsel and an ending start: op-luch-ting, krant-je, draag-lijk), with what you hear as in
+>   Staal where they differ: a doubled consonant goes with the next klankgroep (bo-mmen, ba-kker), a
+>   vowel on its own is a klankgroep (o-pa, van-a-vond), a klankgroep needs a vowel (knapst), and
+>   a few heard exceptions (me-teen). See `staal_klankgroepen()` in `scripts/staal/blokjes.py`;
+>   klankgroepen and blokjes come from the same sounds, so a hand-corrected blokje (pri-eel) counts
+>   for both. A second switch next to *Blokjes*: the klankgroepen in turns blue and pink, or with
+>   blocks, a line under each klankgroep.
+> - **Tests:** 80 unit tests and 23 end-to-end tests, each on laptop, iPhone and iPad sizes.
 
 Each decision lists a **default** (what I'll build unless you say otherwise) and the
 **alternatives**, with pros and cons. Open questions are numbered **Q1…** and collected at the end.

@@ -30,8 +30,8 @@ pronunciation) and knows which ones you still need to practise.
 - **Staal spelling groep 5**: 613 Dutch words in Staal's spelling categories (_hakwoord_,
   _zingwoord_, _langermaakwoord_, …) to read aloud, write down when you hear them, and sort into
   categories, with each word's rule from the regelkaart and the category's pictogram.
-  Words can be shown in coloured sound blocks (_taal in blokjes_), per exercise or with a
-  button on the card, and _Kleuren_ asks to split a word into blocks and colour them. One small mistake in the dictation is
+  Words can be shown in coloured sound blocks (_taal in blokjes_) and in coloured klankgroepen,
+  per exercise or with a button on the card, and _Kleuren_ asks to split a word into blocks and colour them. One small mistake in the dictation is
   wrong, not "almost". The words come from a groep 5 and a groep 4 list.
 - **Staal spelling groep 4**: Staal's whole word list for groep 4, about 4,000 words, with the
   same ways of practising and every part of the list (hakwoord mkm, mmkm, …) as a practice set.
