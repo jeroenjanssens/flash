@@ -19,12 +19,15 @@
   import { pickVoice } from '../state/speak'
   import { session } from '../state/ui.svelte'
 
-  /** Practice without touching the schedule: type, choose, or listen. */
-  let { loaded, mode }: { loaded: LoadedDeck; mode: 'type' | 'choose' | 'listen' } = $props()
+  /** Practice without touching the schedule: type, choose, listen, or colour blocks. */
+  let { loaded, mode }: { loaded: LoadedDeck; mode: 'type' | 'choose' | 'listen' | 'blocks' } =
+    $props()
 
   const deck = $derived(loaded.deck)
   const s = save()
-  const method: Method = $derived(mode === 'type' ? 'type' : 'choose')
+  const method: Method = $derived(
+    mode === 'type' ? 'type' : mode === 'blocks' ? 'blocks' : 'choose',
+  )
   const templates = $derived(
     mode === 'listen'
       ? templatesWithMethod(deck, 'choose').filter(hasSpokenPrompt)
@@ -92,6 +95,7 @@
     type: 'practice.type',
     choose: 'practice.choose',
     listen: 'practice.listen',
+    blocks: 'practice.blocks',
   } as const
 </script>
 

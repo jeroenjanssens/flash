@@ -42,7 +42,11 @@ export function textOf(card: Card, fieldId: string): TextValue | undefined {
 export function applies(template: Template, card: Card): boolean {
   if (card.suspended) return false
   const needed = [...template.prompt.map(promptField), template.answer]
-  return needed.every((f) => card.fields[f] !== undefined)
+  if (!needed.every((f) => card.fields[f] !== undefined)) return false
+  // Colouring blocks needs the answer's blocks.
+  if (template.methods?.length === 1 && template.methods[0] === 'blocks')
+    return !!textOf(card, template.answer)?.blocks
+  return true
 }
 
 /** The templates switched on for a learner: their own choice, or the deck's defaults. */
@@ -80,8 +84,17 @@ export function templatesWithMethod(deck: Deck, method: Method): Template[] {
 }
 
 /** All tags used by the deck's cards, in order of first use. */
+/** The tags used by the deck's cards: the named ones in the deck's order, then the others. */
 export function deckTags(deck: Deck): string[] {
-  return [...new Set(deck.cards.flatMap((c) => c.tags ?? []))]
+  const used = new Set(deck.cards.flatMap((c) => c.tags ?? []))
+  const named = Object.keys(deck.tagNames ?? {}).filter((t) => used.has(t))
+  return [...new Set([...named, ...used])]
+}
+
+/** How a tag is shown: its name in the deck, or `#tag`. */
+export function tagName(deck: Deck, tag: string, lang: string): string {
+  const name = deck.tagNames?.[tag]
+  return name ? localized(name, lang) : `#${tag}`
 }
 
 /** The text field a card is best known by (for lists): the first spoken text field, or any. */

@@ -6,6 +6,7 @@ import {
   defaultSet,
   isFixedSet,
   seenCards,
+  toggleTag,
   type CardSet,
 } from '../../src/lib/study/sets'
 import { DAY } from '../../src/lib/time'
@@ -71,5 +72,26 @@ describe('card sets', () => {
   it('keeps records only for sets that stay the same', () => {
     const sets: CardSet[] = ['all', 'tag:kitchen', 'seen', 'learning', 'list']
     expect(sets.map(isFixedSet)).toEqual([true, true, false, false, false])
+  })
+})
+
+describe('more tags at once', () => {
+  const deck = testDeck()
+  const tpl = deck.templates[0]
+  const ids = (cards: { id: string }[]) => cards.map((c) => c.id)
+  it('adds and takes out tags, in the deck order, and ends with all cards', () => {
+    let set = toggleTag(deck, 'seen', 'castle')
+    expect(set).toBe('tag:castle')
+    set = toggleTag(deck, set, 'kitchen')
+    expect(set).toBe('tag:kitchen+castle')
+    expect(isFixedSet(set)).toBe(true)
+    expect(toggleTag(deck, set, 'kitchen')).toBe('tag:castle')
+    expect(toggleTag(deck, 'tag:castle', 'castle')).toBe('all')
+  })
+  it('has the cards with any of the tags', () => {
+    const kitchen = ids(cardsInSet(deck, tpl, 'tag:kitchen', emptySave('p')))
+    const castle = ids(cardsInSet(deck, tpl, 'tag:castle', emptySave('p')))
+    const both = ids(cardsInSet(deck, tpl, 'tag:kitchen+castle', emptySave('p')))
+    expect(both.sort()).toEqual([...kitchen, ...castle].sort())
   })
 })

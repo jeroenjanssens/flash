@@ -73,7 +73,9 @@
             ? 'listen'
             : route.segments[3] === 'choose'
               ? 'choose'
-              : 'type'}
+              : route.segments[3] === 'blocks'
+                ? 'blocks'
+                : 'type'}
         />
       {/key}
     {:else if sub === 'flip'}

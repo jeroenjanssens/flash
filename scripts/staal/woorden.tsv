@@ -1,0 +1,619 @@
+# Words for the Staal groep 5 deck (see make_staal_deck.py). Columns: card id (filled in
+# by the script), word, Staal category, detail (klankgroep, or the two words of a
+# samenstelling), other categories it's also in, and the list it comes from (5: groep 5 list
+# of cbs Het Sterrenlicht; 4: groep 4 list of bs Jan Baptist, sorted into Staal categories), and
+# the blokjes when scripts/staal/blokjes.py gets them wrong.
+id	word	category	detail	also	list	blokjes
+2NZKCovI5U	stroop	hakwoord			5
+L03TK2J7Sq	spreuk	hakwoord			5
+2IWJV2lGiH	strop	hakwoord			5
+fjBk0txllj	straft	hakwoord			5
+hXtCcgS8Xw	arts	hakwoord			5
+rqUP6zxUAB	films	hakwoord			5
+XCKQImdoI6	stampt	hakwoord			5
+54OWzmq6Nd	zwerft	hakwoord			5
+z8YQeySEyJ	tjilpt	hakwoord			5
+qp7EwaP5Vu	zwermt	hakwoord			5
+KtPh7VMSAJ	half	speciaal-hakwoord			5
+lVr1u2lZ7N	kalf	speciaal-hakwoord			5
+3LCjv0fCyS	wolf	speciaal-hakwoord			5
+yDcZiq6nj0	berg	speciaal-hakwoord			5
+hDLdQrkgIU	zwerm	speciaal-hakwoord			5
+Dxx33QWYLr	worm	speciaal-hakwoord			5
+pFMSxCm10r	werp	speciaal-hakwoord			5
+I4QeWZvVet	hoorn	speciaal-hakwoord			5
+PFXVSBbDiA	kern	speciaal-hakwoord			5
+AiZZAQi5Qg	hulp	speciaal-hakwoord			5
+aX579SmgIh	brengen	zingwoord			5
+ETP7kaiKbq	wringen	zingwoord			5
+r1MfyQrARQ	zanger	zingwoord			5
+rTajjYnPiU	verrassing	zingwoord			5
+hVDQTN5hd3	uitbreiding	zingwoord			5
+MsFzz8IVxV	tangen	zingwoord			5
+1XMFTRsU2c	triangel	zingwoord			5
+ZH1rOhavda	meng	zingwoord			5
+yZDgzVR7cJ	kringen	zingwoord			5
+RPVqdJcWJU	koning	zingwoord			5
+kZSOmYPwk5	lucht	luchtwoord			5
+jmzOhq5h3Q	nicht	luchtwoord			5
+6c42b8Rtjv	specht	luchtwoord			5
+7SiLFF1K91	tachtig	luchtwoord			5
+UWsMxDXH83	bericht	luchtwoord		voorvoegsel	5
+hLWJPyKSni	verwachten	luchtwoord			5
+LIDfe3Xxbg	kachel	luchtwoord			5
+TY4RqqUXAe	zich	luchtwoord			5
+gXmQsBl0zi	knechten	luchtwoord			5
+VvEhYE4fY7	nachtegaal	luchtwoord			5	n/m|a/k|ch/m|t/m|e/s|g/m|aa/l|l/m
+LFMRaOClIi	bedankt	plankwoord			5
+Sc3J4JVb96	pink	plankwoord			5
+Kgssiwe2R9	danken	plankwoord			5
+uK49ZXFai7	vinken	plankwoord			5
+OMLaKIh7iv	vonk	plankwoord			5
+B945cUu0zG	stinkt	plankwoord			5
+Ms0bn169Fm	bonken	plankwoord			5
+FiwPw8Mgw0	denk	plankwoord			5
+bg04mqqkQY	jonkvrouw	plankwoord			5
+zeyz5pSBRG	klank	plankwoord			5
+JAfx9wKzwO	eb	langermaakwoord			5
+8tx5qxTv2f	heb	langermaakwoord			5
+SdyBreos4s	web	langermaakwoord			5
+Pm4LzW66m5	drab	langermaakwoord			5
+EI9aNqCp1l	krab	langermaakwoord			5
+84XVO6WS5h	slab	langermaakwoord			5
+TjMrYOVPF3	Bob	langermaakwoord			5
+PlyQEsJ9p0	Job	langermaakwoord			5
+cKOgMwNwyx	Rob	langermaakwoord			5
+4XMiatesT8	rib	langermaakwoord			5
+LNiCIIjqOT	beneden	voorvoegsel			5
+0jdt00wXhP	bezocht	voorvoegsel			5
+gThRUL5VeC	gemengd	voorvoegsel			5
+OUWnasCjX6	geschikt	voorvoegsel			5
+ILMSyykjyb	gesteente	voorvoegsel			5
+roX0rAF7on	vereist	voorvoegsel			5
+vZBcnsakBD	verroest	voorvoegsel			5
+6Y3Bmr63L7	verhongeren	voorvoegsel			5
+YjbMbzYx8d	meteen	voorvoegsel			5	m/m|e/s|t/m|ee/l|n/m
+p45uZy3BsK	kabouters	klankgroepenwoord	bou		5
+1umDNwaAmR	kleuren	klankgroepenwoord	kleu		5
+5EMhzl2wM9	getuige	klankgroepenwoord	tui		5
+9w5xh0ChvL	buitenlands	klankgroepenwoord	bui		5	b/m|ui/t|t/m|e/s|n/m|l/m|a/k|n/m|d/m|s/m
+IcS4npwuwh	eenvoudig	klankgroepenwoord	vou		5
+PbxaOHzV42	vernietigen	klankgroepenwoord	nie		5
+9aC1Jafrxk	rijkelijk	klankgroepenwoord	rij		5
+bALoZU3pZF	wijzen	klankgroepenwoord	wij		5
+Yu4uX1IFkZ	stiekem	klankgroepenwoord	stie		5
+NSiM6EpxN9	trouwen	klankgroepenwoord	trou		5
+mkeyPnmRbF	pienter	klankgroepenwoord	pien		5
+D2auwI37pY	bevestigen	klankgroepenwoord	ves		5
+SS7uddRo4L	artikel	klankgroepenwoord	ar	kilowoord	5
+Co7oWDMgYa	asfalt	klankgroepenwoord	as		5
+BdlmW0kv17	uitzondering	klankgroepenwoord	zon		5
+3yx24SEqv4	waarde	klankgroepenwoord	waar		5
+kF7YztNmdP	sponsor	klankgroepenwoord	spon		5
+vg7nclWU0T	optimaal	klankgroepenwoord	op		5
+Lei95WKUZ7	morgen	klankgroepenwoord	mor		5
+6ME2KmtdZ0	dolfijn	klankgroepenwoord	dol		5
+0VUZDLXe2J	amusant	klankgroepenwoord	a		5
+dfYdv3svlb	patat	klankgroepenwoord	pa		5
+X7guqxL8UW	patroon	klankgroepenwoord	pa		5
+1AdDlQxrl5	gazon	klankgroepenwoord	ga		5
+ShblvH7Hph	kaneel	klankgroepenwoord	ka		5
+5O90LT5nA9	matras	klankgroepenwoord	ma		5
+O15SEOcOm9	tapijt	klankgroepenwoord	ta		5
+HlRskJ8cEw	salade	klankgroepenwoord	sa		5
+Pe39XiY7fN	kanon	klankgroepenwoord	ka		5
+e2pnftBKzD	fazant	klankgroepenwoord	fa		5
+0Rnk18wGTG	cello	centwoord			5
+kcqrbm5LVo	cement	centwoord			5	c/m|e/s|m/m|e/k|n/m|t/m
+mn0rrnJaWl	cider	centwoord			5
+7ZDd9qcPZg	cilinder	centwoord			5
+Dkn6FKYBdG	cellulose	centwoord			5
+Valkhdbi57	centrisch	centwoord			5
+7FekQouopW	euro's	komma-s-meervoud			5
+sGLz4xkVsp	motto's	komma-s-meervoud			5
+nFJupqUGSP	gorilla's	komma-s-meervoud			5
+epSiU7YsJw	diploma's	komma-s-meervoud			5
+WJftGiXwpY	piano's	komma-s-meervoud			5
+M2BKu465p4	pagina's	komma-s-meervoud			5
+s73iGf53VO	paprika's	komma-s-meervoud			5
+pEYdJtgBqi	panda's	komma-s-meervoud			5
+MUJXG2oI1p	mamma's	komma-s-meervoud			5
+uyZ3iTQjSi	ara's	komma-s-meervoud			5
+wzYEC3vst4	cello's	komma-s-meervoud			5
+k5lZ4xO92T	mannetje	verkleinwoord			5
+MqbsvN6XnA	snorretje	verkleinwoord			5
+NurslxAQk3	kartonnetje	verkleinwoord			5
+91kdKIAmdR	tonnetje	verkleinwoord			5
+J9NQiSTfvj	brilletjes	verkleinwoord			5
+nITbdb09gU	pennetje	verkleinwoord			5
+frzBUKaJvC	tangetje	verkleinwoord			5
+0w63pq5E2O	spatie	politiewoord			5
+G7JG9pSqz8	vakantie	politiewoord			5
+MxJv05AQQm	presentatie	politiewoord			5
+7I54Mr9sI4	traditie	politiewoord			5
+x56SoeFOyM	operatie	politiewoord			5
+AoGppZY4rO	portie	politiewoord			5
+sizNIIUOzl	traktatie	politiewoord			5
+vo60A5m8Jr	optie	politiewoord			5
+RE8VnbI7NB	compliment	colawoord			5
+ht0gex4N1F	code	colawoord			5
+difS4T3vvG	carnaval	colawoord			5
+zd3K0Zctvg	Canada	colawoord			5
+hIzlHYMon1	coltrui	colawoord			5
+WCY4ncUL3A	camera	colawoord			5	c/m|a/l|m/m|e/s|r/m|a/l
+sOjnk08sGy	categorie	colawoord			5
+X4Ir5PutXv	cola	colawoord			5
+CWyrmzel1b	praktisch	tropisch-woord			5
+kTYrLSOnuU	gigantisch	tropisch-woord			5
+f9SrD7WYx9	kritisch	tropisch-woord			5
+S6Nufr5AtL	toeristisch	tropisch-woord			5
+eMj5vy1GEM	elektrisch	tropisch-woord			5
+X5ib2OWFrY	allergisch	tropisch-woord			5
+sgPj25Qg2J	medisch	tropisch-woord			5
+LpMCXgBfp0	komisch	tropisch-woord			5
+FvwVBbQaMk	aardbei	ei-ij			5
+W5iSWg6v8w	afscheid	ei-ij			5
+xefiYg7DSm	allebei	ei-ij			5	a/k|l/m|l/m|e/s|b/m|ei/t
+Uk6aSwMHMq	arbeid	ei-ij			5
+kOtqI8e8dP	feit	ei-ij			5
+gjvQYX1M6C	fontein	ei-ij			5
+g55ztLMQ2C	weigeren	ei-ij			5
+dltSdSbpKr	scheikunde	ei-ij			5
+LbCDGKlnrL	ravijn	ei-ij			5
+X0UWTJoJty	tijger	ei-ij			5
+6XVIaXn3Wg	tijdens	ei-ij			5
+87fvQvIake	vijl	ei-ij			5
+cwgiVZayWh	wijken	ei-ij			5
+f8No06XQHr	rijpen	ei-ij			5
+9qBanclEOO	schatrijk	ei-ij			5
+RodRc3Pk6j	slijpen	ei-ij			5
+GLYLBDaM6N	droogste	ste-te			5
+sMfdMhawY5	spannendste	ste-te			5
+5EToxGLpUQ	breedte	ste-te			5
+U4cMm367cA	grootte	ste-te			5
+CTdvO2vXki	wijdte	ste-te			5
+xy8OUgPsYY	heerlijkste	ste-te			5
+pLUWNfr8W4	stoutste	ste-te			5
+tkxyL9ZORN	zwaarste	ste-te			5
+OkZlqDKrlA	scherpste	ste-te			5
+x162rfu8zD	bosbouw	samenstelling	bos+bouw		5
+T6vl8V4OdA	kinderboerderij	samenstelling	kinder+boerderij		5	k/m|i/k|n/m|d/m|e/s|r/m|b/m|oe/t|r/m|d/m|e/s|r/m|ij/t
+WsvYhrVozv	handdoek	samenstelling	hand+doek		5
+IjHHYf5SzH	fietsketting	samenstelling	fiets+ketting		5
+bXxxbpwVVF	draaideur	samenstelling	draai+deur		5
+RUhnhTpR9a	colafles	samenstelling	cola+fles		5
+dyApK4ONEI	koperblazers	samenstelling	koper+blazers		5	k/m|o/l|p/m|e/s|r/m|b/m|l/m|a/l|z/m|e/s|r/m|s/m
+IkXEyKJwZv	landbouw	samenstelling	land+bouw		5
+Qh2aRhstPS	achttien	samenstelling	acht+tien		5
+nFDXpIk6GI	eergisteren	eer-oor-eur-woord			5
+B16GoKEKaL	meervoud	eer-oor-eur-woord			5
+uZMnCmNcoL	veertien	eer-oor-eur-woord			5
+YSSxxKzWYX	kantoor	eer-oor-eur-woord			5
+ck29mwFJae	voorwaarde	eer-oor-eur-woord			5
+qj4cI93DHM	kleurt	eer-oor-eur-woord			5
+MpqPqF4LJ1	scheurt	eer-oor-eur-woord			5
+5LVKrRxUYj	deel	eer-oor-eur-woord			5
+RJWfoiC1tX	geel	eer-oor-eur-woord			5
+m7jljWVNM3	momenteel	eer-oor-eur-woord			5
+fFAC1bE0eo	duwt	uw-rijtje			5
+IYzEwC2hHX	sluw	uw-rijtje			5
+0g1ifMBkme	schuw	uw-rijtje			5
+pZJIH7JdyM	uw	uw-rijtje			5
+o7cvmoKsW8	zenuw	uw-rijtje			5
+tPGxV8wov5	waarschuw	uw-rijtje			5
+jn86FukSYq	ruw	uw-rijtje			5
+cFMwqFNFoc	zwaluw	uw-rijtje			5
+ZpefsA4ypx	zenuwachtig	uw-rijtje			5	z/m|e/l|n/m|uw/r|a/k|ch/m|t/m|i/s|g/m
+Q8Ou5LUbtV	afschuw	uw-rijtje			5
+aIt4vPYfqQ	draai	aai-ooi-oei-woord			5
+394Vcu0fxx	fraai	aai-ooi-oei-woord			5
+Ju3O6hlyM6	dooi	aai-ooi-oei-woord			5
+6UHU9FscW9	prooi	aai-ooi-oei-woord			5
+rXEIH9tLUn	loei	aai-ooi-oei-woord			5
+cVztbb3AYP	knoei	aai-ooi-oei-woord			5
+GmYUyWrWvW	ronddraaien	aai-ooi-oei-woord			5
+Ed8P0Sdwx6	vlaaien	aai-ooi-oei-woord			5
+7ZIBDBdds4	gooien	aai-ooi-oei-woord			5
+opJfNhlJFQ	loeien	aai-ooi-oei-woord			5
+0sbZ7dU5r3	geeuw	eeuw-ieuw-woord			5
+pm2DP6aEaw	meeuw	eeuw-ieuw-woord			5
+0so2dWk5R9	kieuw	eeuw-ieuw-woord			5
+AKKeBBvJZk	opnieuw	eeuw-ieuw-woord			5
+YMqI15NAd9	eeuwen	eeuw-ieuw-woord			5
+bDcHKRXGdP	leeuwinnen	eeuw-ieuw-woord			5
+Am5aPkiRaC	Zeeuwen	eeuw-ieuw-woord			5
+Gx6AdNnNKo	meeuwen	eeuw-ieuw-woord			5
+IWW2M5Aqsp	nieuwer	eeuw-ieuw-woord			5
+35gR4kkxTc	sneeuwt	eeuw-ieuw-woord			5
+CZslXmq4No	honderd	langermaakwoord			5
+RSBxXmeiio	kleed	langermaakwoord			5
+T2OFvQexMV	wreed	langermaakwoord			5
+l3YSMtfpL0	tand	langermaakwoord			5
+9zngDQJDJC	uitstekend	langermaakwoord			5
+mAzaHd6o8O	aanwinst	langermaakwoord			5
+XieisvtaNB	barst	langermaakwoord			5
+aSv2hPvzHu	beest	langermaakwoord			5
+4MBeKZxMpr	tekort	langermaakwoord			5	t/m|e/s|k/m|o/k|r/m|t/m
+JZ2Jieqy0N	sprint	langermaakwoord			5
+IMEA2jQxXr	ja	klankgroepenwoord	ja		5
+xLnqrhkVEL	judo	klankgroepenwoord	ju		5
+qC3yYnHHUE	solo	klankgroepenwoord	so		5
+1xfEJztYRL	sta	klankgroepenwoord	sta		5
+V3JVpunYGb	vlo	klankgroepenwoord	vlo		5
+ipaUK2M2NR	zebra	klankgroepenwoord	ze		5
+2Fs8LwmKJM	prima	klankgroepenwoord	ma		5
+Fdnca4yDwM	radio	klankgroepenwoord	ra		5
+fLdEaw6Wc5	schema	klankgroepenwoord	sche		5
+xmkswoyebV	opa	klankgroepenwoord	o		5
+uPoWXMz8eV	buikje	verkleinwoord			5
+gXGl0NkOLw	drankje	verkleinwoord			5
+z1Z2um3E18	schepje	verkleinwoord			5
+SriN49IhLG	snoepje	verkleinwoord			5
+dqtQRuxUbw	deurtje	verkleinwoord			5
+BZknLI4Uwm	heuveltje	verkleinwoord			5
+Ngkayq1Rcj	lachertje	verkleinwoord			5
+ZltDd7b5OS	rommeltje	verkleinwoord			5
+xY6Coobxhl	brilletje	verkleinwoord			5
+jeCq8Kpigb	lolletje	verkleinwoord			5
+X7BUIRFxcQ	bevestig	achtervoegsel			5
+Z0QJgmrL31	lastig	achtervoegsel			5
+lq4O84v7dw	kunstig	achtervoegsel			5
+tDZdOaXzUj	wollig	achtervoegsel			5
+oIVtQLpLMq	zuinig	achtervoegsel			5
+v4UTdy79ue	afgrijselijk	achtervoegsel			5
+oAd3kMwQDU	besmettelijk	achtervoegsel			5
+q6UXR4ckjR	figuurlijk	achtervoegsel			5
+Q6vqR82ibM	jaarlijks	achtervoegsel			5
+pVrjWKjQZN	huwelijk	achtervoegsel			5
+m3BtVT304U	kilometer	kilowoord			5
+74sFHe1SpV	diamant	kilowoord			5
+uA80IeQrzH	etiket	kilowoord			5
+KAPK9T49np	prieel	kilowoord			5	p/m|r/m|i/l|ee/l|l/m
+v2NwKu16YA	ivoor	kilowoord			5
+dicpjJe8Rt	ledikant	kilowoord			5
+yKp3nJjG9V	minimum	kilowoord			5
+ac7imsatDB	januari	kilowoord			5
+H0iGRmbquk	silo	kilowoord			5
+EwRWBxzBCh	's morgens	komma-s-woord			5
+UKMNTpLCNn	's avonds	komma-s-woord			5
+9j8bDy1QGM	's maandags	komma-s-woord			5
+KGuvW8JmzU	's werelds	komma-s-woord			5	'/x|s/m| /x|w/m|e/l|r/m|e/s|l/m|d/m|s/m
+l3M8BiwhQh	's zomers	komma-s-woord			5
+i3tNdOP3j6	's ochtends	komma-s-woord			5
+JUJYIwmSTC	's winters	komma-s-woord			5
+CvGjqfzDnU	's woensdags	komma-s-woord			5
+ttxeHLCJps	's middags	komma-s-woord			5
+xvGw04QL67	's nachts	komma-s-woord			5
+2pHgmfxOVD	astronaut	au-ou			5
+A7khNm6npn	augurk	au-ou			5
+zUCpVsU6vr	automaat	au-ou			5
+cpOdHZWpF6	miauw	au-ou			5
+jc6JeVni8U	nauw	au-ou			5
+wy8u8CaS6T	wenkbrauw	au-ou			5
+XVfb1jmkDM	snauw	au-ou			5
+IHw6aoV9Qm	rauw	au-ou			5
+yzp2EJn1YD	oerwoud	au-ou			5
+ErRqIBZIR5	rouw	au-ou			5
+AjarZHgjm2	toeschouwer	au-ou			5
+MttjJ3fsIz	wantrouwen	au-ou			5
+mCL4M195UW	woud	au-ou			5
+Mcig8QYOzX	veelvoud	au-ou			5
+38ak9aqI7k	mevrouw	au-ou			5	m/m|e/s|v/m|r/m|ou/t|w/m
+L8vBtvXcZZ	gebouw	au-ou			5
+UXL5nWwuT4	schitteren	eren-enen-elen			5
+ht8KKtYDrB	tekenen	eren-enen-elen			5
+oKyspwuIR2	gniffelen	eren-enen-elen			5
+VnoCOHZrV6	scharrelen	eren-enen-elen			5
+NAxCxo5jy5	pingelen	eren-enen-elen			5
+oUJzOMdvPN	twinkelen	eren-enen-elen			5
+GAOMXRdvHU	gisteren	eren-enen-elen			5
+NiKZtIQx1N	zegenen	eren-enen-elen			5
+iMKo5jeTTS	as	hakwoord			4
+Y1V0ADoc16	bak	hakwoord			4
+W1pIBXz0Lo	boom	hakwoord			4
+laibJtry6a	dak	hakwoord			4
+l9WDyasrul	den	hakwoord			4
+7iL5WAnpGc	dit	hakwoord			4
+DFK2yn7Son	dom	hakwoord			4
+Woq2tapNcq	hoog	hakwoord			4
+vgPETJafZt	hut	hakwoord			4
+qVz6UunhaZ	jas	hakwoord			4
+17A7CCJqoO	muur	hakwoord			4
+5AxlbpWDwJ	rook	hakwoord			4
+wtWWiusV3O	toon	hakwoord			4
+54o2CxGlB3	val	hakwoord			4
+mfbP8o2Uhb	zaak	hakwoord			4
+u7heD4Yf2d	beul	hakwoord			4
+5BhGfsJtm5	deuk	hakwoord			4
+HU3lSPRDIF	dief	hakwoord			4
+kGwXSpnf04	doek	hakwoord			4
+Bo26okndhJ	geul	hakwoord			4
+2srEUwvJYr	luik	hakwoord			4
+1HATZW5Yoz	poes	hakwoord			4
+7o3Xfy2pTn	wieg	hakwoord			4
+EbWsq7p3fX	bouw	au-ou			4
+eFYOVsfIOE	hout	au-ou			4
+za17U6szD9	jouw	au-ou			4
+QiPOf6YtS6	kous	au-ou			4
+3d6GUYZABv	mouw	au-ou			4
+UrNf3wakZS	trouwt	au-ou			4
+fjkikQxjTi	zoet	langermaakwoord			4
+RfuBzJB8KS	heer	eer-oor-eur-woord			4
+O2p24rREKF	meer	eer-oor-eur-woord			4
+J9Q0ZMrkY8	peer	eer-oor-eur-woord			4
+fUuYH4HIm4	weer	eer-oor-eur-woord			4
+QHQAffBLvu	zeer	eer-oor-eur-woord			4
+qmWmYQOkp3	boor	eer-oor-eur-woord			4
+7xVteQ3uGt	goor	eer-oor-eur-woord			4
+l0g7xisLvl	hoor	eer-oor-eur-woord			4
+3YDitGUTyF	koor	eer-oor-eur-woord			4
+5G2XxpJ2ES	voor	eer-oor-eur-woord			4
+hDzMhxNlaA	deur	eer-oor-eur-woord			4
+UM26IE0x25	geur	eer-oor-eur-woord			4
+NDxa0EvcKN	keur	eer-oor-eur-woord			4
+3rrRdmpj8F	zeur	eer-oor-eur-woord			4
+8q8OprXMho	koorts	eer-oor-eur-woord			4
+zrqirmDkqD	scheur	eer-oor-eur-woord			4
+QBSF3JeoWN	beurt	eer-oor-eur-woord			4
+fB2LCxh749	bleek	hakwoord			4
+djzG0kOJLa	bruin	hakwoord			4
+mWgIHwrnhe	dwaas	hakwoord			4
+Mx6ytDEukj	klaar	hakwoord			4
+0GgxuitSOt	kluis	hakwoord			4
+JI5IdB34bd	knoop	hakwoord			4
+y9KVbTRpwT	ploeg	hakwoord			4
+sUQnON3rLz	slaap	hakwoord			4
+MlFVxWzh1B	spek	hakwoord			4
+5drwjMQJTu	tram	hakwoord			4
+GH63B5jkXC	fluit	langermaakwoord			4
+E5aV88nh0l	groot	langermaakwoord			4
+eWQw0ZGQGP	kreet	langermaakwoord			4
+hIyoraJ1Cy	vlot	langermaakwoord			4
+k1cb09HP6s	zweet	langermaakwoord			4
+e8QJlfLiP4	baars	hakwoord			4
+acEXeq89rW	geeft	hakwoord			4
+yB8BJd2rkz	gilt	hakwoord			4
+ekMjmpu3Ir	haalt	hakwoord			4
+mGNhH8sPkA	hoest	hakwoord			4
+jZaSLtqPgv	poets	hakwoord			4
+rb53GZQ9BP	soms	hakwoord			4
+Z4kbticc11	wens	hakwoord			4
+iVmYEKvA4V	zoekt	hakwoord			4
+5xPdBfrLWd	buurt	langermaakwoord			4
+xrpStMLG7k	kaft	langermaakwoord			4
+quVWliMKD8	lift	langermaakwoord			4
+BQs4YDY4ld	lint	langermaakwoord			4
+kLIuxINULn	mist	langermaakwoord			4
+VdZBMd86Zk	rijmt	ei-ij			4
+CHyLKgIywW	blaast	hakwoord			4
+vgZvXR9JR0	draagt	hakwoord			4
+1lPaXGyPFn	flits	hakwoord			4
+9nPJSzEggC	glans	hakwoord			4
+IrnE1XIlH6	glimt	hakwoord			4
+FUnRlDx30j	knalt	hakwoord			4
+RAxYj87hrP	plukt	hakwoord			4
+iG97VUvGlf	slikt	hakwoord			4
+IFFm3P1pEO	stomp	hakwoord			4
+QpP0ZEKj6d	stuurt	hakwoord			4
+FIfx59kwg4	trimt	hakwoord			4
+l0LRu1jUxf	zwoegt	hakwoord			4
+EG9jsiYdy7	knoest	langermaakwoord			4
+CooeAifOPV	plant	langermaakwoord			4
+8WRMMQplNY	borst	langermaakwoord			4
+mgBvur50Dn	dorst	langermaakwoord			4
+puRnXntNq3	vorst	langermaakwoord			4
+oJyarWU0k4	winst	langermaakwoord			4
+4XumWZsosi	worst	langermaakwoord			4
+E87odQl5YO	danst	hakwoord			4
+PQQEBfDk9A	diepst	hakwoord			4
+tBYH0sO5gL	fietst	hakwoord			4
+6tF7ws6LVY	laagst	hakwoord			4
+5EPSPhTzWy	leukst	hakwoord			4
+zs22R2nCOO	minst	hakwoord			4
+895V4LM4ut	poetst	hakwoord			4
+qZxWb7DHSi	walst	hakwoord			4
+jbTL1qMOg4	wenst	hakwoord			4
+H2uJzwYCBF	spraak	hakwoord			4
+abYpMZVn6P	spreek	hakwoord			4
+vUGDCgbXfm	straf	hakwoord			4
+krgZzQVNnV	streek	hakwoord			4
+HUyOrA4DxW	streep	hakwoord			4
+mdBYzuOTVE	strek	hakwoord			4
+tSMB4MELuh	striem	hakwoord			4
+s8vAFvvEUB	strip	hakwoord			4
+F8xjaRNq3U	stroef	hakwoord			4
+hKGxiVGyvv	struik	hakwoord			4
+lsXdXa2P30	strook	hakwoord			4
+7WbZPiqq1Y	spriet	langermaakwoord			4
+Mp1CbZMEgx	sproet	langermaakwoord			4
+7eYInVOPA9	spruit	langermaakwoord			4
+cdICNfzjsE	straat	langermaakwoord			4
+LFUIRPxINA	schaaf	hakwoord			4
+we85edVpdq	schaam	hakwoord			4
+dOEilFp7GQ	schaft	hakwoord			4
+hFLozQQvwe	schep	hakwoord			4
+BzFKfvHT0W	schiet	hakwoord			4
+rkQjU6bscX	schim	hakwoord			4
+8YsDNDHFYh	school	hakwoord			4
+KEWnqPow8q	schuim	hakwoord			4
+4EuptNtASF	schuur	hakwoord			4
+mDABes2Qjd	schram	hakwoord			4
+Xj8u1lqYsp	schreef	hakwoord			4
+88pn0bX6Z3	schroef	hakwoord			4
+Xw0D12Rd8f	schroot	langermaakwoord			4
+wOodjdE2Ab	schrijf	ei-ij			4
+rKIUS2ZEX3	eik	ei-ij			4
+FJ22AIu6OQ	gein	ei-ij			4
+4kFPY0815v	klei	ei-ij			4
+wHV2u6vPT0	mei	ei-ij			4
+mR9I9yA4yH	prei	ei-ij			4
+MDF236Ujmr	sein	ei-ij			4
+EeFnZEpxtJ	steil	ei-ij			4
+JZVdU4XbiB	teil	ei-ij			4
+sTO2VGBUd3	trein	ei-ij			4
+MFRKC4DhcT	zeis	ei-ij			4
+l7Wm07ldmV	blauw	au-ou			4
+wWLXmlaBts	dauw	au-ou			4
+kdMvUARbks	klauw	au-ou			4
+3xPTBvUTLi	pauw	au-ou			4
+7yu6WTe4hj	breng	zingwoord			4
+coGwR1QO7g	drang	zingwoord			4
+0yCSFvfclX	kreng	zingwoord			4
+Cp6mHuwb5K	zing	zingwoord			4
+P89RrYJwTv	blank	plankwoord			4
+JpNwT1alxv	bonk	plankwoord			4
+cnS8KoFRUf	drank	plankwoord			4
+HAihGI3K0P	hinkt	plankwoord			4
+ABmr2Tw8HU	klinkt	plankwoord			4
+biVpmO8h6S	pronk	plankwoord			4
+h6Vdl0HGvo	slonk	plankwoord			4
+GdHJcGixUQ	stank	plankwoord			4
+ss0KqlNgpn	stronk	plankwoord			4
+az48SQtYCu	zink	plankwoord			4
+GOw9r2CR0X	zinkt	plankwoord			4
+dZSTZnEqBd	arm	speciaal-hakwoord			4
+oTJvPvzQ72	borg	speciaal-hakwoord			4
+gh1CFiwyTK	dwerg	speciaal-hakwoord			4
+S88jSeaV5b	ernst	speciaal-hakwoord			4
+letfpM9HzU	golf	speciaal-hakwoord			4
+CagXOnmDEq	jurk	speciaal-hakwoord			4
+km7Cn8Fd2o	kalm	speciaal-hakwoord			4
+Qf3FJJtqRb	markt	speciaal-hakwoord			4
+QLb19JjYpa	palm	speciaal-hakwoord			4
+HELzk9UnVV	storm	speciaal-hakwoord			4
+guvdScapRH	twaalf	speciaal-hakwoord			4
+zQP3rvSu4b	warm	speciaal-hakwoord			4
+dutNYuwTkR	zalm	speciaal-hakwoord			4
+wq8h8OUX7U	zulk	speciaal-hakwoord			4
+ByfhGxwXH6	wok	hakwoord			4
+kOu64yD2Zo	acht	luchtwoord			4
+T9LvKNmHdy	dicht	luchtwoord			4
+K8qzlIQ3eX	gracht	luchtwoord			4
+p4Pfj9V3GC	knecht	luchtwoord			4
+8OaEBx1SXe	kracht	luchtwoord			4
+0F0pG3VYIi	licht	luchtwoord			4
+fXPlXMJ5lb	pracht	luchtwoord			4
+qqFLW1CHlR	schacht	luchtwoord			4
+K4KAAKVcyO	vlucht	luchtwoord			4
+yuii0i4DvH	vracht	luchtwoord			4
+umE3BUE1mq	vrucht	luchtwoord			4
+rYSwUHK8we	zocht	luchtwoord			4
+341jQXiUzz	zucht	luchtwoord			4
+20GUq3UUJr	och	luchtwoord			4
+HuwVWCD6Ug	pech	luchtwoord			4
+HfyzQJU4sx	grachten	luchtwoord			4
+HENuURrP0z	vrachten	luchtwoord			4
+LwGzpyLMzH	wachten	luchtwoord			4
+UPrgoIRcFm	achter	luchtwoord			4
+Wp0hQeOuXj	dochter	luchtwoord			4
+SZq2QN7qR8	klacht	luchtwoord			4
+o3VOdBppeJ	macht	luchtwoord			4
+ox34FHM94Z	opdracht	luchtwoord			4
+US3VXhEcb5	wicht	luchtwoord			4
+5kkq6ANagr	eeuw	eeuw-ieuw-woord			4
+Av13TWk8Gd	leeuw	eeuw-ieuw-woord			4
+HO6wrmPU9F	sneeuw	eeuw-ieuw-woord			4
+0Hc3CKC6BZ	spreeuw	eeuw-ieuw-woord			4
+9AyLKgoD3z	nieuw	eeuw-ieuw-woord			4
+lWuf9NGDdf	nieuws	eeuw-ieuw-woord			4
+dF7R4c0eyz	luw	uw-rijtje			4
+kjW9AA0cas	spuw	uw-rijtje			4
+nTjyHvs9xW	stuw	uw-rijtje			4
+vXsP1IXI6Q	schaduw	uw-rijtje			4
+hScbt8fsXR	baai	aai-ooi-oei-woord			4
+8GlJlGL7u5	graai	aai-ooi-oei-woord			4
+HPQFO5n1zz	naai	aai-ooi-oei-woord			4
+toM2SJwSnd	waai	aai-ooi-oei-woord			4
+3oPnHoNbRK	zwaai	aai-ooi-oei-woord			4
+jJ1x4Kn5c9	gooi	aai-ooi-oei-woord			4
+1phi7YRi1e	mooi	aai-ooi-oei-woord			4
+V9GWQwWFab	schooit	aai-ooi-oei-woord			4
+9CL82l9zra	strooi	aai-ooi-oei-woord			4
+mz6IMp02WJ	bloei	aai-ooi-oei-woord			4
+oI6MoLgt2f	foei	aai-ooi-oei-woord			4
+a4TRrAyf9K	groeit	aai-ooi-oei-woord			4
+sYIx9qCVWU	sproei	aai-ooi-oei-woord			4
+IQte6VJ3kr	woei	aai-ooi-oei-woord			4
+rmZZEWx0NQ	zwaaien	aai-ooi-oei-woord			4
+eRkrDWGC2Y	aarde	klankgroepenwoord	aar		4
+ercQPD9gwF	bloemen	klankgroepenwoord	bloe		4
+fGNq5m3026	eenden	klankgroepenwoord	een		4
+QkJ6JwGmcK	fluiten	klankgroepenwoord	flui		4
+k1r1WC9fgR	honden	klankgroepenwoord	hon		4
+U6tYhXKMxE	wespen	klankgroepenwoord	wes		4
+uqDP4Uoyej	drempel	klankgroepenwoord	drem		4
+5QuD65Ql44	kapster	klankgroepenwoord	kap		4
+mrlou1npw6	liever	klankgroepenwoord	lie		4
+qs2mkmcJgF	monster	klankgroepenwoord	mon		4
+49tzeKZuVv	nagel	klankgroepenwoord	na		4
+1SeJE9c8gS	november	klankgroepenwoord	no		4
+yBlqALMeIC	snorkel	klankgroepenwoord	snor		4
+QIAvg57JY5	stempel	klankgroepenwoord	stem		4
+3evm8Otr4O	winter	klankgroepenwoord	win		4
+RRaTxhELTv	berichten	voorvoegsel			4
+6StGlTo9IY	bewoners	voorvoegsel			4
+fnXV9K9RYJ	grauwe	au-ou			4
+dZD9Krifoa	touwen	au-ou			4
+cNcBke9pTN	laatste	ste-te			4
+YEjNzymmUg	engel	zingwoord			4
+LnFzi6Ch3A	vinger	zingwoord			4
+OD0xhryO8q	zwanger	zingwoord			4
+RF8v0WKKaI	aard	langermaakwoord			4
+6LnhXoaplx	afgrond	langermaakwoord			4
+BHxkiUp9Ga	akkoord	langermaakwoord			4
+F1s3t94tAL	baard	langermaakwoord			4
+6AKymGEhQ1	beeld	langermaakwoord			4
+lCtsbs03CP	dood	langermaakwoord			4
+8DlYsQdcLc	eerbied	langermaakwoord			4
+JJUC1qKMRH	iemand	langermaakwoord			4
+XZJhLrCHti	kwaad	langermaakwoord			4
+3OTpu1BpyS	naald	langermaakwoord			4
+5phgGlgkZf	stand	langermaakwoord			4
+eA8jyZRCwq	vreemd	langermaakwoord			4
+LlLinH3JqJ	wild	langermaakwoord			4
+lrxIPnKCJF	zand	langermaakwoord			4
+RRJ6wj7PYj	zwaard	langermaakwoord			4
+VEUdNP2OD4	feest	langermaakwoord			4
+qU3RJSQRO7	groet	langermaakwoord			4
+hc9aQExW0U	naakt	langermaakwoord			4
+XZHgOIimzA	staart	langermaakwoord			4
+GSJMPU4cZ3	aapje	verkleinwoord			4
+OeTmkNnUF6	fietsje	verkleinwoord			4
+18l18VzgYK	krantje	verkleinwoord	krant		4
+6cof1GwQAb	pakje	verkleinwoord			4
+TQthJ5aJnC	werkje	verkleinwoord			4
+lTakFNE2xF	baantje	verkleinwoord			4
+6TDqgCK0IK	klauwtje	verkleinwoord			4
+08UsB8pRpd	meertje	verkleinwoord			4
+8yZ6EKvZqC	schoentje	verkleinwoord			4
+nlZUX1F2d8	vrouwtje	verkleinwoord			4
+1twwUS8zFc	armpje	verkleinwoord			4
+Z2IqEbT59d	duimpje	verkleinwoord			4
+6TmhvqRMib	helmpje	verkleinwoord			4
+k6qDPNAun0	raampje	verkleinwoord			4
+H6MZF3sYCu	wormpje	verkleinwoord			4
+UYtsvVFpng	apen	klankgroepenwoord	a		4
+508NMTLZ2I	avond	klankgroepenwoord	a		4
+LgihXlfw55	deken	klankgroepenwoord	de		4
+WJnTyRmdyW	droge	klankgroepenwoord	dro		4
+0BSDjuUMR3	gratis	klankgroepenwoord	gra		4
+Y3hJluizu7	konijn	klankgroepenwoord	ko		4
+7YTtaANI7t	leraar	klankgroepenwoord	le		4
+HT992DTMsS	moment	klankgroepenwoord	mo		4
+9L0PGMMWGc	motor	klankgroepenwoord	mo		4
+WG4fUne2CZ	muziek	klankgroepenwoord	mu		4
+bU54qrrxe9	paling	klankgroepenwoord	pa		4
+B4kcUqN8Wa	student	klankgroepenwoord	stu		4
+pvtmsiq8i6	zoveel	klankgroepenwoord	zo		4
+h3yeXlk59J	brede	klankgroepenwoord	bre		4
+JvYjuSJI7i	kleding	klankgroepenwoord	kle		4
+fmOtdcnfwa	dode	klankgroepenwoord	do		4
+5dX2eJGfIa	draden	klankgroepenwoord	dra		4
+DLHTfccT8s	enorm	klankgroepenwoord	e		4
+yJxEJd5KiK	leden	klankgroepenwoord	le		4
+WMmNkMNyV7	meren	klankgroepenwoord	me		4
+A39xRHka4s	oma	klankgroepenwoord	o		4
+nwhWDfmuDW	poging	klankgroepenwoord	po		4
+88NengecgK	regen	klankgroepenwoord	re		4
+QtuQPLVngH	schepen	klankgroepenwoord	sche		4
+gwWRVJ7Hex	woning	klankgroepenwoord	wo		4

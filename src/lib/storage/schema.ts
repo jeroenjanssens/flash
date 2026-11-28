@@ -26,14 +26,17 @@ export interface DeckProgress {
   templates?: string[]
   /** A test date, `YYYY-MM-DD`. */
   testDate?: string
-  /** When `templates` or `testDate` last changed, for merging. */
+  /** Template ids whose words are shown in coloured sound blocks ("taal in blokjes"). */
+  blocks?: string[]
+  /** When `templates`, `testDate` or `blocks` last changed, for merging. */
   updatedAt: number
   /** card id → template id → record */
   items: Record<string, Record<string, ItemRecord>>
 }
 
 /** `extra`: "one more round" of Learn; like `learn`, it changes the schedule. */
-export type Mode = 'learn' | 'extra' | 'type' | 'choose' | 'listen' | 'flip' | 'sprint' | 'race'
+export type Mode =
+  'learn' | 'extra' | 'type' | 'choose' | 'listen' | 'blocks' | 'flip' | 'sprint' | 'race'
 
 export interface ReviewEntry {
   t: number

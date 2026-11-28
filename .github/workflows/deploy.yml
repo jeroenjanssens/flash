@@ -33,7 +33,7 @@ jobs:
       - run: npm run check
       - run: npm test
       - uses: astral-sh/setup-uv@v6
-      - run: uv run scripts/check_deck.py public/decks/colours
+      - run: uv run scripts/check_deck.py public/decks/*/
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e

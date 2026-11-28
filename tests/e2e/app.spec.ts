@@ -56,7 +56,7 @@ async function finishSession(page: Page) {
 
 test('a first visit creates a profile and shows the decks', async ({ page }) => {
   await createProfile(page)
-  await expect(page.getByText('Er wachten 20 kaarten op je.')).toBeVisible()
+  await expect(page.getByText('Er wachten 40 kaarten op je.')).toBeVisible()
   await expect(page.getByRole('link', { name: /Stepping Stones Jr\. Thema 1/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /Kleuren/ })).toBeVisible()
 })
@@ -358,7 +358,10 @@ test('My Home is built in, with its pictures and both voices', async ({ page }) 
 test('one more round, a few hours later, with more new words and a nudge before a test', async ({
   page,
 }) => {
-  await page.clock.install()
+  // In the afternoon, so "a few hours later" is still the same day.
+  const afternoon = new Date()
+  afternoon.setHours(16, 0, 0, 0)
+  await page.clock.install({ time: afternoon })
   await createProfile(page)
   await page.goto(`/#/deck/${deck.id}/learn`)
   await finishSession(page)
@@ -387,4 +390,91 @@ test('one more round, a few hours later, with more new words and a nudge before 
       }),
     )
     .toEqual(['learn', 'extra'])
+})
+
+test('Staal: categories as practice sets, strict dictation and the rule', async ({ page }) => {
+  const staal = JSON.parse(readFileSync('public/decks/staal-groep-5/deck.json', 'utf8'))
+  const stroop = staal.cards.find(
+    (c: { fields: { word: { text: string } } }) => c.fields.word.text === 'stroop',
+  )
+  await createProfile(page)
+  await page.goto(`/#/deck/${staal.id}/practice/type`)
+  await expect(page.getByRole('button', { name: /8 · Langermaakwoord \d+/ })).toBeVisible()
+  // One wrong letter is wrong, not "almost": in spelling, that letter is the point.
+  await page.goto(`/#/deck/${staal.id}`)
+  await page.goto(`/#/deck/${staal.id}/practice/type?cards=${stroop.id}`)
+  await page.getByRole('button', { name: /Start met 1 kaart/ }).click()
+  await page.getByPlaceholder('Typ het woord').fill('stroob')
+  await page.getByRole('button', { name: /Kijk na/ }).click()
+  await expect(page.getByText('Bijna!')).toHaveCount(0)
+  await expect(page.getByText('Het antwoord is')).toBeVisible()
+  await expect(page.getByText('Hakwoord. Ik schrijf het woord zoals ik het hoor.')).toBeVisible()
+})
+
+test('Staal: colour a word in sound blocks, and show blocks while reading', async ({ page }) => {
+  const staal = JSON.parse(readFileSync('public/decks/staal-groep-5/deck.json', 'utf8'))
+  const byWord = (w: string) =>
+    staal.cards.find((c: { fields: { word: { text: string } } }) => c.fields.word.text === w)
+  await createProfile(page)
+  // sneeuwt: s | n | eeuw | t
+  await page.goto(`/#/deck/${staal.id}`)
+  await page.goto(`/#/deck/${staal.id}/practice/blocks?cards=${byWord('sneeuwt').id}`)
+  await page.getByRole('button', { name: /Start met 1 kaart/ }).click()
+  for (const gap of [2, 3, 4]) await page.locator('.join').nth(gap).click()
+  // Tapping again splits; undo joins it again.
+  await page.locator('.join').nth(4).click()
+  await expect(page.locator('.join').nth(4)).toHaveAttribute('aria-pressed', 'false')
+  await page.getByRole('button', { name: 'Ongedaan maken' }).click()
+  await expect(page.locator('.join').nth(4)).toHaveAttribute('aria-pressed', 'true')
+  await page.locator('.swatch', { hasText: 'medeklinker' }).click()
+  for (const letter of [0, 1, 6]) await page.locator('.letter').nth(letter).click()
+  await page.locator('.swatch', { hasText: 'rest klinker' }).click()
+  await page.locator('.letter').nth(2).click()
+  await page.getByRole('button', { name: /Kijk na/ }).click()
+  await expect(page.getByText('Goed zo!')).toBeVisible()
+  // Two separate a's, both long vowels, are the block aa.
+  await page.goto(`/#/deck/${staal.id}`)
+  await page.goto(`/#/deck/${staal.id}/practice/blocks?cards=${byWord('aanwinst').id}`)
+  await page.getByRole('button', { name: /Start met 1 kaart/ }).click()
+  await page.locator('.swatch', { hasText: 'lange klinker' }).click()
+  for (const letter of [0, 1]) await page.locator('.letter').nth(letter).click()
+  await page.locator('.swatch', { hasText: 'korte klinker' }).click()
+  await page.locator('.letter').nth(4).click()
+  await page.locator('.swatch', { hasText: 'medeklinker' }).click()
+  for (const letter of [2, 3, 5, 6, 7]) await page.locator('.letter').nth(letter).click()
+  await page.getByRole('button', { name: /Kijk na/ }).click()
+  await expect(page.getByText('Goed zo!')).toBeVisible()
+  // The corner button shows the word being read in blocks, and remembers it.
+  await page.goto(`/#/deck/${staal.id}/learn`)
+  await page.getByRole('button', { name: /Begrepen/ }).click()
+  await expect(page.locator('.prompt .blocks')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Blokjes' }).click()
+  await expect(page.locator('.prompt .blocks .block').first()).toBeVisible()
+  await page.goto(`/#/deck/${staal.id}/settings`)
+  await expect(page.getByRole('checkbox').nth(4)).toBeChecked()
+})
+
+test("a big deck's pronunciation is kept once played, not downloaded up front", async ({
+  page,
+}) => {
+  const big = JSON.parse(readFileSync('public/decks/staal-groep-4/deck.json', 'utf8'))
+  const clip = `/decks/staal-groep-4/${big.cards[0].fields.word.audio.male}`
+  await page.goto('/')
+  await page.evaluate(() => navigator.serviceWorker.ready)
+  await page.reload()
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true)
+  const cached = (url: string) =>
+    page.evaluate(
+      // Downloaded files are stored with their revision in the URL.
+      async (u) => !!(await caches.match(u, { ignoreSearch: true })),
+      new URL(url, page.url()).href,
+    )
+  expect(await cached(clip)).toBe(false)
+  // A small deck's pronunciation is part of the download.
+  const small = JSON.parse(readFileSync('public/decks/staal-groep-5/deck.json', 'utf8'))
+  await expect
+    .poll(() => cached(`/decks/staal-groep-5/${small.cards[0].fields.word.audio.male}`))
+    .toBe(true)
+  await page.evaluate((u) => fetch(u).then((r) => r.arrayBuffer()), clip)
+  await expect.poll(() => cached(clip)).toBe(true)
 })

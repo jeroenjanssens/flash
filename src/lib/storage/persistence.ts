@@ -36,6 +36,7 @@ export function migrate(raw: unknown, profileId: string): ProfileSave {
         updatedAt: typeof d.updatedAt === 'number' ? d.updatedAt : 0,
         items: d.items as ProfileSave['decks'][string]['items'],
         ...(Array.isArray(d.templates) ? { templates: d.templates.map(String) } : {}),
+        ...(Array.isArray(d.blocks) ? { blocks: d.blocks.map(String) } : {}),
         ...(typeof d.testDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.testDate)
           ? { testDate: d.testDate }
           : {}),

@@ -84,6 +84,16 @@
     "tags": {
       "$ref": "#/$defs/tags"
     },
+    "tagNames": {
+      "description": "Names for the cards' tags, shown in the app (e.g. as practice sets), in this order. Tags without a name are shown as they are, after these.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/localized"
+      }
+    },
     "source": {
       "description": "Where the content comes from.",
       "type": "object",
@@ -233,7 +243,7 @@
           }
         },
         "answer": {
-          "description": "The field that has to be given: typed or chosen (text), or chosen (image).",
+          "description": "The field that has to be given: typed or chosen (text), or chosen (image). For `blocks`, a text with `blocks`.",
           "type": "string"
         },
         "reveal": {
@@ -249,13 +259,18 @@
           "minItems": 1,
           "uniqueItems": true,
           "items": {
-            "enum": ["type", "choose", "flip"]
+            "enum": ["type", "choose", "flip", "blocks"]
           }
         },
         "enabled": {
           "description": "Studied with spaced repetition by default. Learners can change this.",
           "type": "boolean",
           "default": true
+        },
+        "strict": {
+          "description": "Typing: a small mistake counts as wrong instead of \"almost\" (for spelling, where the mistake is the point).",
+          "type": "boolean",
+          "default": false
         }
       },
       "additionalProperties": false
@@ -328,6 +343,11 @@
         },
         "hint": {
           "type": "string"
+        },
+        "blocks": {
+          "description": "The text in sound blocks, as in \"taal in blokjes\": `letters/type` separated by `|`, e.g. \"b/m|o/l|m/m|e/s|n/m\". Types: k korte klinker, l lange klinker, t 2-teken klinker, s stomme klinker, m medeklinker, d 3-teken klinker, r rest klinker, x not a block (space, apostrophe).",
+          "type": "string",
+          "pattern": "^[^|/]+/[kltsmdrx](\\|[^|/]+/[kltsmdrx])*$"
         },
         "audio": {
           "description": "Pronunciation per voice id (see `voices`).",

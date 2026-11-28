@@ -13,8 +13,16 @@
     loaded,
     card,
     voice,
+    blocks = false,
     ondone,
-  }: { loaded: LoadedDeck; card: Card; voice?: Voice; ondone: () => void } = $props()
+  }: {
+    loaded: LoadedDeck
+    card: Card
+    voice?: Voice
+    /** Show the word in coloured sound blocks. */
+    blocks?: boolean
+    ondone: () => void
+  } = $props()
 
   const image = $derived(imageField(loaded.deck))
   const main = $derived(mainTextField(loaded.deck))
@@ -42,7 +50,16 @@
     <FieldView {loaded} {card} field={image} size="big" />
   {/if}
   {#if main}
-    <FieldView bind:this={word} {loaded} {card} field={main} {voice} size="big" withAudio />
+    <FieldView
+      bind:this={word}
+      {loaded}
+      {card}
+      field={main}
+      {voice}
+      size="big"
+      withAudio
+      {blocks}
+    />
   {/if}
   {#if translation && card.fields[translation]}
     <div class="translation"><FieldView {loaded} {card} field={translation} size="medium" /></div>

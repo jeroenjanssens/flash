@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte'
+  import { formatBlocks, joinLikeExpected, parseBlocks, sameBlocks } from '../lib/deck/blocks'
   import { fieldOf, isPictureAnswer, langOf, textOf } from '../lib/deck/items'
   import { promptField } from '../lib/deck/parse'
   import type { Card, Method, Template, Voice } from '../lib/deck/types'
@@ -7,10 +8,11 @@
   import type { Answer } from '../lib/study/grade'
   import { chooseOptions } from '../lib/study/options'
   import type { Grade } from '../lib/storage/schema'
-  import { audio, settings } from '../state/app.svelte'
+  import { audio, blocksOn, setBlocks, settings } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { t } from '../state/i18n.svelte'
   import { preload } from '../state/speak'
+  import BlockPainter from './BlockPainter.svelte'
   import FieldView from './FieldView.svelte'
   import Icon from './Icon.svelte'
 
@@ -68,6 +70,19 @@
     return ids.find((id) => id && fieldOf(deck, id)?.type === 'text' && textOf(card, id))
   })
 
+  /** The answer is shown as the prompt (read aloud): after answering it gets its audio button there. */
+  const answerInPrompt = $derived(template.prompt.indexOf(answerField))
+
+  /** The answer in sound blocks, for colouring. */
+  const expectedBlocks = $derived(parseBlocks(answerValue?.blocks, answerValue?.text))
+  /** Whether this card has words in sound blocks, and whether to show them (per template). */
+  const hasBlocks = $derived(Object.values(card.fields).some((v) => 'blocks' in v && !!v.blocks))
+  const showBlocks = $derived(blocksOn(deck.id, template.id))
+  let painter = $state<BlockPainter>()
+  /** Colouring: the learner's blocks that were wrong, and a message while it isn't finished. */
+  let wrongBlocks = $state<number[]>([])
+  let notDone = $state(false)
+
   type Phase = 'ask' | 'close' | 'shown' | 'done'
   let phase = $state<Phase>('ask')
   let typed = $state('')
@@ -104,7 +119,8 @@
       setTimeout(onnext, isCorrect ? 350 : 1300)
       return
     }
-    if (settings()?.autoplay && sayField) void tick().then(() => sayButton?.play())
+    if (settings()?.autoplay && sayField)
+      void tick().then(() => (sayButton ?? promptViews[answerInPrompt])?.play())
   }
 
   function check() {
@@ -113,7 +129,7 @@
     const result = checkTyped(typed, answerValue)
     if (result.verdict === 'correct') {
       finish(true, phase === 'close' ? { corrected: true } : {})
-    } else if (result.verdict === 'close' && phase === 'ask' && !quick) {
+    } else if (result.verdict === 'close' && phase === 'ask' && !quick && !template.strict) {
       phase = 'close'
       closeDiff = result.diff
       audio.sfx('close')
@@ -139,6 +155,43 @@
     }
   }
 
+  function checkBlocks() {
+    if (phase !== 'ask' || !expectedBlocks || !painter) return
+    const given = painter.result()
+    if (!given) {
+      notDone = true
+      audio.sfx('close')
+      return
+    }
+    notDone = false
+    // a|a, both long vowels, is the block aa.
+    const answer = joinLikeExpected(given, expectedBlocks)
+    painter.show(answer)
+    const right = sameBlocks(answer, expectedBlocks)
+    if (!right) {
+      // Mark the blocks that aren't in the answer as they are.
+      const want = new Set(
+        expectedBlocks.map((b, i) => `${offset(expectedBlocks, i)}:${b.text}/${b.type}`),
+      )
+      wrongBlocks = answer.flatMap((b, i) =>
+        b.type !== 'x' && !want.has(`${offset(answer, i)}:${b.text}/${b.type}`) ? [i] : [],
+      )
+    }
+    finish(right, right ? {} : { answered: formatBlocks(answer) })
+  }
+
+  /** Where a block starts in the word. */
+  function offset(blocks: { text: string }[], i: number): number {
+    return blocks.slice(0, i).reduce((n, b) => n + b.text.length, 0)
+  }
+
+  function blocksHint() {
+    if (hints > 0) return
+    hints = 1
+    painter?.showSplit()
+    audio.sfx('tap')
+  }
+
   function hint() {
     if (hints < MAX_HINT) hints++
     audio.sfx('tap')
@@ -148,7 +201,8 @@
   function show() {
     phase = 'shown'
     audio.sfx('flip')
-    if (settings()?.autoplay && sayField) void tick().then(() => sayButton?.play())
+    if (settings()?.autoplay && sayField)
+      void tick().then(() => (sayButton ?? promptViews[answerInPrompt])?.play())
   }
 
   function selfGrade(grade: Grade) {
@@ -168,6 +222,9 @@
     if (phase === 'done' && !quick && (e.key === 'Enter' || (e.key === ' ' && !typing))) {
       e.preventDefault()
       onnext()
+    } else if (method === 'blocks' && phase === 'ask' && e.key === 'Enter') {
+      e.preventDefault()
+      checkBlocks()
     } else if (method === 'choose' && phase === 'ask' && /^[1-4]$/.test(e.key)) {
       const o = options[Number(e.key) - 1]
       if (o) choose(o)
@@ -184,10 +241,21 @@
 
 <div
   class="question"
+  class:with-toggle={hasBlocks && method !== 'blocks'}
   class:done={phase === 'done'}
   class:right={phase === 'done' && correct}
   class:wrong={phase === 'done' && !correct}
 >
+  {#if hasBlocks && method !== 'blocks'}
+    <button
+      type="button"
+      class="blocks-toggle"
+      aria-pressed={showBlocks}
+      title={t('blocks.toggle')}
+      onclick={() => setBlocks(deck.id, template.id, !showBlocks)}
+      ><Icon name="blocks" /><span>{t('blocks.toggle')}</span></button
+    >
+  {/if}
   <div class="prompt">
     {#each template.prompt as item, i (i)}
       <FieldView
@@ -198,6 +266,8 @@
         as={typeof item === 'string' ? 'text' : (item.as ?? 'text')}
         {voice}
         size="big"
+        withAudio={i === answerInPrompt && phase !== 'ask' && phase !== 'close' && !quick}
+        blocks={showBlocks}
       />
     {/each}
   </div>
@@ -257,6 +327,29 @@
         </div>
       {/if}
     </form>
+  {:else if method === 'blocks' && expectedBlocks}
+    <BlockPainter
+      bind:this={painter}
+      expected={expectedBlocks}
+      lang={langOf(deck, answerField, answerValue)}
+      disabled={phase === 'done'}
+      wrong={wrongBlocks}
+    />
+    {#if notDone && phase === 'ask'}
+      <p class="close-msg" aria-live="polite">{t('blocks.notDone')}</p>
+    {/if}
+    {#if phase === 'ask'}
+      <div class="row helpers">
+        <button class="btn primary" type="button" onclick={checkBlocks}>
+          <Icon name="check" />{t('question.check')}
+        </button>
+        {#if !quick}
+          <button type="button" class="btn ghost" onclick={blocksHint} disabled={hints > 0}>
+            <Icon name="bulb" />{t('question.hint')}
+          </button>
+        {/if}
+      </div>
+    {/if}
   {:else if method === 'choose'}
     <div
       class="options"
@@ -274,7 +367,7 @@
           disabled={phase === 'done'}
           onclick={() => choose(option)}
         >
-          <FieldView {loaded} card={option} field={answerField} size="medium" />
+          <FieldView {loaded} card={option} field={answerField} size="medium" blocks={showBlocks} />
           {#if captionField && phase === 'done' && (option.id === card.id || option.id === chosen)}
             <span
               class="caption word"
@@ -311,7 +404,9 @@
             )}{/if}
         </p>
       {/if}
-      {#if !(method === 'choose' && pictureAnswer)}
+      {#if answerInPrompt >= 0}
+        <!-- The answer is the prompt, which is still shown. -->
+      {:else if !(method === 'choose' && pictureAnswer)}
         <FieldView
           bind:this={sayButton}
           {loaded}
@@ -320,6 +415,7 @@
           {voice}
           size={pictureAnswer ? 'medium' : 'big'}
           withAudio={!quick}
+          blocks={showBlocks || method === 'blocks'}
         />
       {:else if sayField && !quick}
         <FieldView
@@ -330,13 +426,21 @@
           {voice}
           size="medium"
           withAudio
+          blocks={showBlocks}
         />
       {/if}
       {#if !quick}
         <div class="extra">
           {#each template.reveal ?? [] as item (promptField(item))}
             {#if promptField(item) !== sayField || !(method === 'choose' && pictureAnswer)}
-              <FieldView {loaded} {card} field={promptField(item)} size="small" {voice} />
+              <FieldView
+                {loaded}
+                {card}
+                field={promptField(item)}
+                size="small"
+                {voice}
+                blocks={showBlocks}
+              />
             {/if}
           {/each}
         </div>
@@ -365,7 +469,32 @@
 </div>
 
 <style>
+  .blocks-toggle {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--ink-2);
+    background: var(--surface-2);
+    cursor: pointer;
+  }
+  .question.with-toggle {
+    padding-top: 52px;
+  }
+  .blocks-toggle[aria-pressed='true'] {
+    color: var(--primary-ink);
+    background: var(--primary);
+  }
   .question {
+    position: relative;
     background: var(--surface);
     border-radius: 28px;
     box-shadow: var(--shadow-lg);
@@ -538,10 +667,10 @@
   }
   .extra {
     display: flex;
-    gap: 16px;
+    flex-direction: column;
+    gap: 8px;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
     color: var(--ink-2);
   }
   .next {

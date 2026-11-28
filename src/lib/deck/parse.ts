@@ -1,3 +1,4 @@
+import { parseBlocks } from './blocks'
 import { METHODS, type Deck, type PromptItem } from './types'
 
 /** The newest deck format this app can read. */
@@ -27,6 +28,7 @@ const KNOWN_DECK_KEYS = new Set([
   'collection',
   'language',
   'tags',
+  'tagNames',
   'source',
   'voices',
   'fields',
@@ -72,6 +74,11 @@ export function parseDeck(json: unknown): { deck: Deck; warnings: string[] } {
   for (const key of Object.keys(d))
     if (!KNOWN_DECK_KEYS.has(key) && !key.startsWith('x-')) warnings.push(`ignored property ${key}`)
 
+  if (d.tagNames !== undefined && !isObject(d.tagNames)) {
+    warnings.push('ignored tagNames')
+    delete d.tagNames
+  }
+
   const deck = d as unknown as Deck
   const fields = new Map<string, Deck['fields'][number]>()
   for (const f of deck.fields) {
@@ -94,7 +101,7 @@ export function parseDeck(json: unknown): { deck: Deck; warnings: string[] } {
     if (answer!.type !== 'text' && answer!.type !== 'image')
       fail(`template ${t.id}: the answer must be text or a picture`)
     const methods = (t.methods ?? ['type', 'choose', 'flip']).filter(
-      (m) => METHODS.includes(m) && !(answer!.type === 'image' && m === 'type'),
+      (m) => METHODS.includes(m) && !(answer!.type === 'image' && (m === 'type' || m === 'blocks')),
     )
     if (!methods.length) fail(`template ${t.id}: no usable answer method`)
     t.methods = methods
@@ -116,6 +123,11 @@ export function parseDeck(json: unknown): { deck: Deck; warnings: string[] } {
         fail(`card ${c.id}: ${fid} should be text`)
       if (f.type !== 'text' && (!isObject(v) || typeof v.src !== 'string' || !isMediaPath(v.src)))
         fail(`card ${c.id}: ${fid} needs a src inside media/`)
+      const blocks = (v as { blocks?: unknown }).blocks
+      if (blocks !== undefined && !parseBlocks(String(blocks), (v as { text: string }).text)) {
+        warnings.push(`card ${c.id}: ignored blocks of ${fid}`)
+        delete (v as { blocks?: unknown }).blocks
+      }
       const audio = (v as { audio?: Record<string, string> }).audio
       if (audio)
         for (const [voice, src] of Object.entries(audio))

@@ -7,6 +7,7 @@
     activeTemplates,
     applies,
     deckTags,
+    tagName,
     imageField,
     mainTextField,
     translationField,
@@ -17,7 +18,7 @@
   import { cardLevel, levelOf, misspellings, type Level } from '../lib/study/stats'
   import { save } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
-  import { formatDate, loc, t } from '../state/i18n.svelte'
+  import { formatDate, lang, loc, t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
   import { dayKey } from '../lib/time'
 
@@ -91,7 +92,7 @@
       <button
         class="chip"
         aria-pressed={filter === `tag:${tag}`}
-        onclick={() => (filter = `tag:${tag}`)}>#{tag}</button
+        onclick={() => (filter = `tag:${tag}`)}>{tagName(deck, tag, lang())}</button
       >
     {/each}
   </div>

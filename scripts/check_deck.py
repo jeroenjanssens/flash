@@ -8,8 +8,10 @@
 - card ids are unique; `confusable` refers to cards in the deck
 - every required field is present; every media file exists and nothing in media/ is unused
 - every text field marked `speak` has audio for every voice
-- text is lowercase (a warning: names and "I" are allowed to have capitals)
-- no duplicate answers within a template (two cards with the same word can't be told apart)
+- sound blocks spell their text
+- spoken text is lowercase (a warning: names and "I" are allowed to have capitals)
+- no duplicate answers within a template (two cards with the same word can't be told apart),
+  unless most cards share their answer (a category)
 
 Usage: uv run scripts/check_deck.py <deck dir> [<deck dir> ...]
 Exits with 1 if there are errors. Warnings don't fail the check.
@@ -88,8 +90,10 @@ def check(deck_dir: Path) -> tuple[list[str], list[str]]:
                 if "text" not in v:
                     errors.append(f"{where}: {fid} should be text")
                     continue
-                if v["text"] != v["text"].lower():
+                if f.get("speak") and v["text"] != v["text"].lower():
                     warnings.append(f"{where}: capitals in “{v['text']}” (fine for names and I)")
+                if "blocks" in v and "".join(b.split("/")[0] for b in v["blocks"].split("|")) != v["text"]:
+                    errors.append(f"{where}: the blocks of {fid} don't spell “{v['text']}”")
                 if v["text"] != v["text"].strip() or "  " in v["text"]:
                     errors.append(f"{where}: extra spaces in “{v['text']}”")
                 for src in v.get("audio", {}).values():
@@ -113,6 +117,9 @@ def check(deck_dir: Path) -> tuple[list[str], list[str]]:
         if fields.get(t["answer"], {}).get("type") != "text":
             continue
         answers = Counter(c["fields"][t["answer"]]["text"] for c in deck["cards"] if t["answer"] in c["fields"])
+        # Most cards share their answer: it's a category (hakwoord, …), so that's the point.
+        if len(answers) <= sum(answers.values()) / 2:
+            continue
         for a, n in answers.items():
             if n > 1:
                 warnings.append(f"template {t['id']}: {n} cards have the answer “{a}”")

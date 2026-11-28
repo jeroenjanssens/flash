@@ -99,6 +99,12 @@ is complete, …). The ideas come from Anki:
 - Text: `{ "text": "fridge" }`, plus optionally `lang` (overrides the field's, e.g. a French word
   in an English deck), `accept` (other answers that count as correct when typing, e.g.
   `"drawbridge"` for `"draw bridge"`), `hint`, and `audio` (a path per voice id).
+  Dutch words can have **`blocks`**: the word in sound blocks, as in "taal in blokjes" (the F&L
+  methode), written `letters/type` and separated by `|`: `"b/m|o/l|m/m|e/s|n/m"` for *bomen*.
+  Types: `k` korte klinker (green), `l` lange klinker (yellow), `t` 2-teken klinker (red), `s`
+  stomme klinker (orange), `m` medeklinker (blue), `d` 3-teken klinker (*aai*, double
+  underline), `r` rest klinker (*eeuw*, dotted underline), `x` not a block (a space or an
+  apostrophe). The blocks must spell the text. Learners can show words in blocks per template.
 - Media: `{ "src": "media/…" }`, plus optionally `type` (MIME type), `width` and `height` (so the
   app can reserve space), `alt`, `credit`, `license` and `source`.
 
@@ -109,8 +115,34 @@ is complete, …). The ideas come from Anki:
 | `prompt` | What's shown as the question: field ids, or `{ "field": "word", "as": "audio" }` to play a text field's audio instead of showing it. |
 | `answer` | The field that has to be given. Text can be typed or chosen; a picture can only be chosen. |
 | `reveal` | Extra fields shown after answering, next to the answer. |
-| `methods` | The answer methods that make sense: `type`, `choose`, `flip`. |
+| `methods` | The answer methods that make sense: `type`, `choose`, `flip`, and `blocks` (split the answer into sound blocks and colour them; only cards whose answer has `blocks`). |
 | `enabled` | Studied with spaced repetition by default (`true` if left out). Each learner can switch templates on and off per deck. |
+| `strict` | Typing: a small mistake is wrong instead of "almost" (another try). For spelling, where that one letter is the point (`hont` for `hond`). |
+
+A template whose prompt shows the answer field itself (`"prompt": ["word"], "answer": "word"`,
+`"methods": ["flip"]`) is a **read-aloud** card: the word is shown, the learner reads it aloud,
+and after turning the card the word gets its audio button and the reveal fields are shown.
+
+## Tags
+
+Cards can have `tags` (lowercase, with hyphens). The app offers them as **practice sets** and
+filters on the cards page. Give them names with the deck-level **`tagNames`**, in the order to
+show them; tags without a name are shown as `#tag`, after the named ones:
+
+```jsonc
+"tagNames": {
+  "hakwoord": { "nl": "1 · Hakwoord", "en": "1 · Hakwoord" },
+  "zingwoord": { "nl": "2 · Zingwoord", "en": "2 · Zingwoord" }
+}
+```
+
+**Categories** (the Staal deck: every word is a *hakwoord*, a *zingwoord*, …) are a text field
+that many cards share, plus a tag per category for the practice sets. A template can ask for the
+category with `choose`: the options are different categories. A card in two categories lists
+the other one in its `accept`, so it's never offered as a wrong option.
+
+Voices are made with `engine` `kokoro` (English) or `piper` (other languages, e.g. Dutch:
+`"voice": "nl_NL-alex-medium"`); `just audio <deck>` makes the clips for both.
 
 A template applies to a card only if the card has every field the template uses. Spoken
 prompts also need audio, or the app falls back to the device's speech synthesis.

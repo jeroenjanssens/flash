@@ -27,8 +27,9 @@ export interface Field {
 
 export type PromptItem = string | { field: string; as?: 'text' | 'audio' }
 
-export type Method = 'type' | 'choose' | 'flip'
-export const METHODS: readonly Method[] = ['type', 'choose', 'flip']
+/** `blocks`: split the word into sound blocks and colour them ("taal in blokjes"). */
+export type Method = 'type' | 'choose' | 'flip' | 'blocks'
+export const METHODS: readonly Method[] = ['type', 'choose', 'flip', 'blocks']
 
 export interface Template {
   id: string
@@ -39,6 +40,8 @@ export interface Template {
   reveal?: PromptItem[]
   methods?: Method[]
   enabled?: boolean
+  /** Typing: a small mistake is wrong, not "almost" (spelling). */
+  strict?: boolean
 }
 
 export interface TextValue {
@@ -46,6 +49,8 @@ export interface TextValue {
   lang?: string
   accept?: string[]
   hint?: string
+  /** Sound blocks, `letters/type|…` (see lib/deck/blocks.ts). */
+  blocks?: string
   audio?: Record<string, string>
 }
 
@@ -101,6 +106,8 @@ export interface Deck {
   collection?: Collection
   language: string
   tags?: string[]
+  /** Names for the cards' tags, in the order to show them. */
+  tagNames?: Record<string, Localized>
   source?: Source
   voices?: Voice[]
   fields: Field[]

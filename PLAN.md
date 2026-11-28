@@ -48,7 +48,33 @@ sync and merge, FSRS scheduler, sprint and race, i18n, audio engine, charts).
 >   write it back), and the note kept to sync the removal no longer has the name, animal or colour.
 > - **Turning a card sounds like paper:** three recorded page flips from Kenney's RPG Audio
 >   (CC0, see `public/sfx/sources.json`), at random but never the same one twice in a row.
-> - **Tests:** 65 unit tests and 19 end-to-end tests, each on laptop, iPhone and iPad sizes.
+> - **Staal spelling groep 5** (27 November), for Olivier: 613 Dutch words in Staal's
+>   categories, from the groep 5 list of cbs Het Sterrenlicht (summer to Christmas) and the
+>   groep 4 list of bs Jan Baptist (sorted into Staal categories, not that list's own), built by
+>   `scripts/make_staal_deck.py` from `scripts/staal/woorden.tsv`. Three ways: *Lezen* (read
+>   aloud, a parent or the child taps how it went), *Dictee* (strict: one wrong letter is wrong)
+>   and *Welke categorie?*, with the word's rule from the regelkaart (the klankgroep, grondwoord or
+>   the parts of a samenstelling filled in). Staal's pictograms for categories 1–19 on the intro and the back of the
+>   card; all 34 are cut out of the category cards by `scripts/staal/extract_icons.sh` into
+>   `scripts/staal/icons/` (20–34 for groep 6 and up, later). Dutch audio with Piper `nl_NL-alex-medium`, picked
+>   by ear. New in the format: `tagNames` and a template's `strict`.
+> - **More categories at once** (27 November): the tag chips in practice, Sprint and Race toggle,
+>   so a set can be several tags (cards with any of them), with best scores per combination.
+> - **Taal in blokjes** (27 November): every Staal word has its sound blocks (the F&L colour key:
+>   green korte, yellow lange, red 2-teken, orange stomme klinker, blue medeklinker; 3-teken
+>   double and rest klinkers dotted underlined; a single vowel at the end of a klankgroep is
+>   yellow), worked out by `scripts/staal/blokjes.py`, with 13 corrected by hand in woorden.tsv.
+>   *Blokjes* can be switched on per template (deck settings) or with the button in the corner of
+>   the card, and synced. *Kleuren* (method `blocks`): hear the word, split it into blocks by
+>   tapping between letters, colour them; the hint shows the split.
+> - **Staal spelling groep 4** (28 November): Staal's Woordenlijst groep 4 (4,014 words), from 8 photos
+>   of the booklet, transcribed and checked against the photos and the OpenTaal word list, in
+>   `scripts/staal/woorden-groep-4.tsv`; the same builder (`make_staal_deck.py groep-4`) works out the
+>   klankgroep per part of the list, the two words of a samenstelling, and a samenstelling's blokjes
+>   per word. New words come in turns from every part of the list. The "twee/drie categorieën" words
+>   got their categories by hand (my reading). Its 32 MB of audio isn't part of the offline
+>   download: decks with more than 10 MB of audio keep each clip once it's played (`vite.config.ts`).
+> - **Tests:** 79 unit tests and 23 end-to-end tests, each on laptop, iPhone and iPad sizes.
 
 Each decision lists a **default** (what I'll build unless you say otherwise) and the
 **alternatives**, with pros and cons. Open questions are numbered **Q1…** and collected at the end.

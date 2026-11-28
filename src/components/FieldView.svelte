@@ -1,8 +1,10 @@
 <script lang="ts">
+  import { parseBlocks } from '../lib/deck/blocks'
   import { fieldOf, langOf } from '../lib/deck/items'
   import { isMedia, isText, type Card, type Voice } from '../lib/deck/types'
   import { mediaUrl, type LoadedDeck } from '../state/decks.svelte'
   import AudioButton from './AudioButton.svelte'
+  import Blocks from './Blocks.svelte'
 
   /** One field of a card: a picture, a word, or (spoken) a play button. */
   let {
@@ -13,6 +15,7 @@
     voice,
     size = 'big',
     withAudio = false,
+    blocks = false,
   }: {
     loaded: LoadedDeck
     card: Card
@@ -21,10 +24,15 @@
     voice?: Voice
     size?: 'big' | 'medium' | 'small'
     withAudio?: boolean
+    /** Show text in coloured sound blocks, if it has them. */
+    blocks?: boolean
   } = $props()
 
   const def = $derived(fieldOf(loaded.deck, field))
   const value = $derived(card.fields[field])
+  const soundBlocks = $derived(
+    blocks && isText(value) ? parseBlocks(value.blocks, value.text) : undefined,
+  )
   let button = $state<AudioButton>()
 
   export function play() {
@@ -46,7 +54,11 @@
     />
   {:else if isText(value)}
     <div class="text {size}">
-      <span class="word" lang={langOf(loaded.deck, field, value)}>{value.text}</span>
+      {#if soundBlocks}
+        <Blocks blocks={soundBlocks} lang={langOf(loaded.deck, field, value)} />
+      {:else}
+        <span class="word" lang={langOf(loaded.deck, field, value)}>{value.text}</span>
+      {/if}
       {#if withAudio && def.speak}
         <AudioButton bind:this={button} {loaded} {field} {value} {voice} size="small" />
       {/if}
@@ -91,14 +103,14 @@
     flex-wrap: wrap;
     text-align: center;
   }
-  .text.big .word {
+  .text.big :global(.word) {
     font-size: clamp(2.2rem, 8vw, 3.4rem);
     line-height: 1.1;
   }
-  .text.medium .word {
+  .text.medium :global(.word) {
     font-size: 1.6rem;
   }
-  .text.small .word {
+  .text.small :global(.word) {
     font-size: 1.1rem;
   }
 </style>

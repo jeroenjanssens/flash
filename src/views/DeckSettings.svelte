@@ -5,7 +5,7 @@
   import { promptField } from '../lib/deck/parse'
   import type { Template } from '../lib/deck/types'
   import { addDays, dayKey } from '../lib/time'
-  import { save } from '../state/app.svelte'
+  import { blocksOn, save, setBlocks } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { formatDate, loc, t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
@@ -37,6 +37,13 @@
     delete p.templates
     p.updatedAt = Date.now()
   }
+
+  /** Templates whose words can be shown in sound blocks (not colouring itself). */
+  const blockTemplates = $derived(
+    deck.cards.some((c) => Object.values(c.fields).some((v) => 'blocks' in v && !!v.blocks))
+      ? deck.templates.filter((x) => !x.methods?.every((m) => m === 'blocks'))
+      : [],
+  )
 
   const testDate = $derived(s.decks[deck.id]?.testDate ?? '')
   function setTest(value: string) {
@@ -86,6 +93,25 @@
         <button class="btn ghost" onclick={resetTemplates}>{t('templates.reset')}</button>
       {/if}
     </section>
+
+    {#if blockTemplates.length}
+      <section class="panel stack">
+        <div>
+          <h2>{t('blocks.title')}</h2>
+          <p class="muted">{t('blocks.text')}</p>
+        </div>
+        {#each blockTemplates as tpl (tpl.id)}
+          <label class="switch">
+            <span><strong>{loc(tpl.name) || tpl.id}</strong></span>
+            <input
+              type="checkbox"
+              checked={blocksOn(deck.id, tpl.id)}
+              onchange={(e) => setBlocks(deck.id, tpl.id, e.currentTarget.checked)}
+            />
+          </label>
+        {/each}
+      </section>
+    {/if}
 
     <section class="panel stack">
       <div>

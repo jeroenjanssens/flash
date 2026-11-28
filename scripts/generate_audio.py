@@ -1,17 +1,18 @@
 # /// script
 # requires-python = ">=3.10,<3.13"
-# dependencies = ["kokoro>=0.9.4", "soundfile", "pip"]
+# dependencies = ["kokoro>=0.9.4", "piper-tts>=1.5", "soundfile", "pip"]
 # ///
-"""Generate pronunciation audio for a deck with Kokoro (https://huggingface.co/hexgrad/Kokoro-82M).
+"""Generate pronunciation audio for a deck with Kokoro (https://huggingface.co/hexgrad/Kokoro-82M)
+or Piper (https://github.com/OHF-Voice/piper1-gpl, for languages Kokoro doesn't have, like Dutch).
 
 For every text field marked `"speak": true` and every voice in the deck's `voices` (with
-`"engine": "kokoro"`), this writes `media/audio/<voice>/<card id>-<field>.mp3` and adds the paths
+`"engine": "kokoro"` or `"engine": "piper"`), this writes `media/audio/<voice>/<card id>-<field>.mp3` and adds the paths
 to the text values in deck.json. Clips are trimmed, loudness-normalised and encoded as MP3
 (mono, 64 kbps). A clip is only made again when its text or voice changed (see
 media/audio/sources.json), unless --force is given.
 
-Needs espeak-ng (`brew install espeak-ng`) and ffmpeg. The model (~330 MB) is downloaded on the
-first run.
+Needs espeak-ng (`brew install espeak-ng`) and ffmpeg. The models (Kokoro ~330 MB, a Piper voice
+~60 MB, in ~/.cache/flash/piper) are downloaded on the first run.
 
 Usage:
   uv run scripts/generate_audio.py <deck dir>                 # all voices
@@ -32,6 +33,7 @@ import numpy as np
 import soundfile as sf
 
 SAMPLE_RATE = 24000
+PIPER_MODELS = Path.home() / ".cache" / "flash" / "piper"
 # Candidate voices for the preview page: Kokoro's best British and American voices.
 CANDIDATES = [
     "bf_emma", "bf_isabella", "bf_alice", "bf_lily",
@@ -103,11 +105,49 @@ def synthesize_carrier(text: str, voice: str, lang: str) -> np.ndarray:
     return plain
 
 
-def encode(samples: np.ndarray, out: Path) -> None:
+_piper_voices: dict[str, object] = {}
+
+
+def synthesize_piper(text: str, voice: str) -> tuple[np.ndarray, int]:
+    """The text, said by a Piper voice (e.g. nl_NL-alex-medium), with a full stop like Kokoro's
+    plain method. Returns the samples and their sample rate."""
+    import wave
+
+    from piper import PiperVoice
+    from piper.download_voices import download_voice
+
+    if voice not in _piper_voices:
+        model = PIPER_MODELS / f"{voice}.onnx"
+        if not model.exists():
+            PIPER_MODELS.mkdir(parents=True, exist_ok=True)
+            download_voice(voice, PIPER_MODELS)
+        _piper_voices[voice] = PiperVoice.load(model)
+    with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+        with wave.open(tmp.name, "wb") as f:
+            _piper_voices[voice].synthesize_wav(text + "." if text[-1:].isalnum() else text, f)
+        samples, rate = sf.read(tmp.name, dtype="float32")
+    return samples, rate
+
+
+def is_piper(voice: str) -> bool:
+    """Piper voices are named like nl_NL-alex-medium, Kokoro voices like af_heart."""
+    return "-" in voice
+
+
+def clip(text: str, voice: dict | str, lang: str) -> tuple[np.ndarray, int]:
+    """A clip of the text in a deck voice (or a voice name, for the preview)."""
+    name = voice if isinstance(voice, str) else voice["voice"]
+    engine = ("piper" if is_piper(name) else "kokoro") if isinstance(voice, str) else voice["engine"]
+    if engine == "piper":
+        return synthesize_piper(text, name)
+    return synthesize(text, name, lang), SAMPLE_RATE
+
+
+def encode(samples: np.ndarray, out: Path, rate: int = SAMPLE_RATE) -> None:
     """Trim the silence, normalise the loudness and write a mono 64 kbps MP3."""
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
-        sf.write(wav.name, samples, SAMPLE_RATE)
+        sf.write(wav.name, samples, rate)
         trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05"
         chain = f"{trim},areverse,{trim},areverse,loudnorm=I=-16:TP=-1.5:LRA=11,adelay=40"
         subprocess.run(
@@ -120,11 +160,11 @@ def encode(samples: np.ndarray, out: Path) -> None:
 def generate(deck_dir: Path, only_voice: str | None, force: bool) -> None:
     deck_path = deck_dir / "deck.json"
     deck = json.loads(deck_path.read_text())
-    voices = [v for v in deck.get("voices", []) if v.get("engine") == "kokoro"]
+    voices = [v for v in deck.get("voices", []) if v.get("engine") in ("kokoro", "piper")]
     if only_voice:
         voices = [v for v in voices if v["id"] == only_voice]
     if not voices:
-        sys.exit("no Kokoro voices to generate (see the deck's `voices`)")
+        sys.exit("no Kokoro or Piper voices to generate (see the deck's `voices`)")
     fields = {f["id"]: f for f in deck["fields"] if f["type"] == "text" and f.get("speak")}
     sources_path = deck_dir / "media" / "audio" / "sources.json"
     sources = json.loads(sources_path.read_text()) if sources_path.exists() else {}
@@ -138,9 +178,11 @@ def generate(deck_dir: Path, only_voice: str | None, force: bool) -> None:
             audio = value.setdefault("audio", {})
             for voice in voices:
                 src = f"media/audio/{voice['id']}/{card['id']}-{field_id}.mp3"
-                wanted = {"text": value["text"], "voice": voice["voice"], "lang": lang, "method": f"{METHOD}-1"}
+                method = "piper-1" if voice["engine"] == "piper" else f"{METHOD}-1"
+                wanted = {"text": value["text"], "voice": voice["voice"], "lang": lang, "method": method}
                 if force or sources.get(src) != wanted or not (deck_dir / src).exists():
-                    encode(synthesize(value["text"], voice["voice"], lang), deck_dir / src)
+                    samples, rate = clip(value["text"], voice, lang)
+                    encode(samples, deck_dir / src, rate)
                     sources[src] = wanted
                     made += 1
                     print(f"  {voice['id']:6} {value['text']}")
@@ -163,11 +205,12 @@ def preview(deck_dir: Path, out: Path, voices: list[str] | None = None, count: i
     rows = []
     out.mkdir(parents=True, exist_ok=True)
     for voice in voices or CANDIDATES:
-        lang = "en-GB" if voice[0] == "b" else "en-US"
+        lang = voice[:5].replace("_", "-") if is_piper(voice) else "en-GB" if voice[0] == "b" else "en-US"
         cells = []
         for i, word in enumerate(words):
             name = f"{voice}-{i}.mp3"
-            encode(synthesize(word, voice, lang), out / name)
+            samples, rate = clip(word, voice, lang)
+            encode(samples, out / name, rate)
             cells.append(f'<button onclick="new Audio(\'{name}\').play()">{html.escape(word)}</button>')
         print(f"  {voice}")
         rows.append(f"<tr><th>{voice}</th><td>{lang}</td><td>{''.join(cells)}</td></tr>")
@@ -175,8 +218,8 @@ def preview(deck_dir: Path, out: Path, voices: list[str] | None = None, count: i
         "<!doctype html><meta charset=utf-8><title>Voice preview</title>"
         "<style>body{font:16px system-ui;margin:2rem}td,th{padding:.4rem;text-align:left}"
         "button{margin:.15rem;padding:.3rem .7rem;border-radius:99px;border:1px solid #ccc;"
-        "background:#fff;cursor:pointer}</style><h1>Kokoro voices</h1>"
-        "<p>b = British, a = American; f = female, m = male. Put the ones you like in the deck's "
+        "background:#fff;cursor:pointer}</style><h1>Voices</h1>"
+        "<p>Kokoro: b = British, a = American; f = female, m = male. Piper: language_REGION-name-quality. Put the ones you like in the deck's "
         "<code>voices</code> and run <code>just audio</code>.</p><table>" + "".join(rows) + "</table>"
     )
     print(f"open {out / 'index.html'}")
@@ -188,7 +231,7 @@ def main() -> None:
     parser.add_argument("--voice")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--preview", type=Path, metavar="DIR")
-    parser.add_argument("--voices", help="comma-separated Kokoro voices for --preview, e.g. bf_lily,af_heart")
+    parser.add_argument("--voices", help="comma-separated voices for --preview: Kokoro (bf_lily,af_heart) or Piper (nl_NL-alex-medium)")
     parser.add_argument("--method", choices=METHODS, default="plain", help="how clips are made (see METHODS)")
     args = parser.parse_args()
     global METHOD

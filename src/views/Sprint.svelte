@@ -25,13 +25,17 @@
   const deck = $derived(loaded.deck)
   const s = save()
   const PENALTY = 2000
-  const templates = $derived(deck.templates.filter((x) => x.methods?.some((m) => m !== 'flip')))
+  const templates = $derived(
+    deck.templates.filter((x) => x.methods?.some((m) => m !== 'flip' && m !== 'blocks')),
+  )
   let template = $state((() => templates[0]?.id ?? '')())
   let set = $state<CardSet>((() => defaultSet(deck, s))())
   let minutes = $state(1)
   let method = $state<Method>('choose')
   const tpl = $derived(deck.templates.find((x) => x.id === template))
-  const methods = $derived<Method[]>((tpl?.methods ?? []).filter((m) => m !== 'flip'))
+  const methods = $derived<Method[]>(
+    (tpl?.methods ?? []).filter((m) => m !== 'flip' && m !== 'blocks'),
+  )
   const effective = $derived<Method>(methods.includes(method) ? method : (methods[0] ?? 'choose'))
   const pool = $derived(tpl ? cardsInSet(deck, tpl, set, s) : [])
   const best = $derived(

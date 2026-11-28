@@ -11,7 +11,7 @@
   import { applyAnswer } from '../lib/study/apply'
   import { shuffle } from '../lib/study/options'
   import { cardsInSet, defaultSet, type CardSet } from '../lib/study/sets'
-  import { audio, save, settings } from '../state/app.svelte'
+  import { audio, blocksOn, save, setBlocks, settings } from '../state/app.svelte'
   import type { LoadedDeck } from '../state/decks.svelte'
   import { t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
@@ -22,12 +22,16 @@
   let { loaded }: { loaded: LoadedDeck } = $props()
   const deck = $derived(loaded.deck)
   const s = save()
-  const templates = $derived(deck.templates)
-  let template = $state((() => deck.templates[0]?.id ?? '')())
+  const templates = $derived(deck.templates.filter((x) => !x.methods?.every((m) => m === 'blocks')))
+  let template = $state((() => templates[0]?.id ?? '')())
   let set = $state<CardSet>((() => defaultSet(deck, s))())
   const tpl = $derived(deck.templates.find((x) => x.id === template))
   const pool = $derived(tpl ? cardsInSet(deck, tpl, set, s) : [])
   const voice = $derived(pickVoice(deck.voices, s.settings.voice))
+  const showBlocks = $derived(tpl ? blocksOn(deck.id, tpl.id) : false)
+  const hasBlocks = $derived(
+    deck.cards.some((c) => Object.values(c.fields).some((v) => 'blocks' in v && !!v.blocks)),
+  )
 
   let phase = $state<'setup' | 'run' | 'done'>('setup')
   let queue = $state<Card[]>([])
@@ -122,6 +126,7 @@
                 field={promptField(item)}
                 as={typeof item === 'string' ? 'text' : (item.as ?? 'text')}
                 {voice}
+                blocks={showBlocks}
               />
             {/each}
             <span class="tap muted small">{t('flip.tap')}</span>
@@ -134,13 +139,31 @@
               field={tpl.answer}
               {voice}
               withAudio
+              blocks={showBlocks}
             />
             {#each tpl.reveal ?? [] as item (promptField(item))}
-              <FieldView {loaded} {card} field={promptField(item)} size="small" />
+              <FieldView
+                {loaded}
+                {card}
+                field={promptField(item)}
+                size="small"
+                blocks={showBlocks}
+              />
             {/each}
           </div>
         </button>
       {/key}
+      {#if hasBlocks}
+        <div class="row blocks-row">
+          <button
+            type="button"
+            class="chip"
+            aria-pressed={showBlocks}
+            onclick={() => setBlocks(deck.id, tpl.id, !showBlocks)}
+            ><Icon name="blocks" />{t('blocks.toggle')}</button
+          >
+        </div>
+      {/if}
       <div class="row marks" class:hidden={!flipped}>
         <button class="btn big notyet" onclick={() => mark(false)} disabled={!flipped}
           >{t('question.notYet')} <kbd>1</kbd></button
@@ -173,6 +196,10 @@
 {/if}
 
 <style>
+  .blocks-row {
+    justify-content: flex-end;
+    margin-bottom: 8px;
+  }
   .session {
     min-height: 100dvh;
     display: grid;

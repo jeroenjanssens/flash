@@ -4,10 +4,28 @@ import type { ProfileSave } from '../storage/schema'
 import { cardLevel } from './stats'
 
 /**
- * Which cards to practise: all, the ones seen so far, the ones seen but not mastered yet, a tag,
- * or a given list.
+ * Which cards to practise: all, the ones seen so far, the ones seen but not mastered yet, one or
+ * more tags (`tag:hakwoord+zingwoord`: cards with any of them), or a given list.
  */
 export type CardSet = 'all' | 'seen' | 'learning' | `tag:${string}` | 'list'
+
+/** The tags of a tag set (none for other sets). */
+export function setTags(set: CardSet): string[] {
+  return set.startsWith('tag:') ? set.slice(4).split('+').filter(Boolean) : []
+}
+
+/**
+ * Add a tag to a tag set or take it out (another kind of set becomes just that tag). The tags
+ * keep the deck's order, so the same choice is always the same set (and keeps its records).
+ * Taking out the last tag gives all cards.
+ */
+export function toggleTag(deck: Deck, set: CardSet, tag: string): CardSet {
+  const chosen = new Set(setTags(set))
+  if (chosen.has(tag)) chosen.delete(tag)
+  else chosen.add(tag)
+  const tags = deckTags(deck).filter((t) => chosen.has(t))
+  return tags.length ? `tag:${tags.join('+')}` : 'all'
+}
 
 export function setOptions(deck: Deck): CardSet[] {
   return ['all', 'seen', 'learning', ...deckTags(deck).map((t) => `tag:${t}` as const)]
@@ -47,6 +65,7 @@ export function cardsInSet(
     if (set === 'seen') return seen!.has(card.id)
     if (set === 'learning')
       return seen!.has(card.id) && cardLevel(card, templates, progress) !== 'mastered'
-    return (card.tags ?? []).includes(set.slice(4))
+    const tags = setTags(set)
+    return (card.tags ?? []).some((t) => tags.includes(t))
   })
 }

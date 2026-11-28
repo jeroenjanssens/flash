@@ -39,10 +39,10 @@ e2e:
 ci: lint check test build e2e
 
 # Check decks: schema, files, audio, ids (default: the built-in decks)
-check-deck +decks="public/decks/colours":
+check-deck +decks="public/decks/*/":
     uv run scripts/check_deck.py {{decks}}
 
-# Generate pronunciation for a deck with Kokoro (needs espeak-ng and ffmpeg)
+# Generate pronunciation for a deck with Kokoro or Piper (needs espeak-ng and ffmpeg)
 audio deck *args:
     uv run scripts/generate_audio.py {{deck}} {{args}}
 
@@ -61,6 +61,10 @@ extract pdf out *args:
 # Turn extracted cards into a deck.json to curate (see docs/making-decks.md)
 new-deck extracted out *args:
     uv run scripts/new_deck.py {{extracted}} {{out}} {{args}}
+
+# Rebuild the built-in Staal decks from scripts/staal/woorden*.tsv (then: just audio public/decks/<deck>)
+staal-deck *decks:
+    uv run scripts/make_staal_deck.py {{decks}}
 
 # Rebuild the built-in Colours deck
 demo-deck:

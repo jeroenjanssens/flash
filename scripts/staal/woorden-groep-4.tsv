@@ -1,0 +1,4020 @@
+# Words for the Staal groep 4 deck (see make_staal_deck.py), from photos of Staal's Woordenlijst
+# groep 4 (Malmberg), in turns from each part of the list. Columns: card id (filled in by the
+# script), word, Staal category, detail (klankgroep, `=kind` to find it, or the two words of a
+# samenstelling), other categories it's also in, the part of the list, and the blokjes when
+# scripts/staal/blokjes.py gets them wrong.
+id	word	category	detail	also	list	blokjes
+Z45XPtdU2q	baan	hakwoord			hakwoord-mkm
+CPIgudoo4o	geloof	voorvoegsel
+bttSPMsllu	adder	klankgroepenwoord	=kort		korte-klank
+lk8H6SRM1V	aten	klankgroepenwoord	=lang		lange-klank
+UvBUOzGQ0O	beide	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+fXy1To7fat	blaar	hakwoord			hakwoord-mmkm
+nABwLjZS3N	erg	hakwoord			hakwoord-overig
+oDMpVZ4VaL	baars	hakwoord			hakwoord-mkmm
+yUZVVluywi	golf	speciaal-hakwoord			hakwoord-mkmm
+GOOUyJnyJi	spleet	hakwoord			hakwoord-mmmkm
+QhkHXpf0kc	blaast	hakwoord			hakwoord-mmkmm
+oMYrwST6xz	dwerg	speciaal-hakwoord			hakwoord-mmkmm
+L89jfjpjdf	barst	hakwoord		langermaakwoord	hakwoord-mkmmm
+WoI5M3bWWV	durft	speciaal-hakwoord			hakwoord-mkmmm
+X7mmZKSD8s	splits	hakwoord			hakwoord-mmmkmm
+9Vuzl3ipfh	bruinst	hakwoord			hakwoord-mmkmmm
+lZwTSlncVp	angst	zingwoord
+YirzZc4MDl	aandacht	luchtwoord
+YX0F42R3aU	uw	uw-rijtje
+Jtu7YkCxcy	bank	plankwoord
+X4m6W9hkz3	afkeer	eer-oor-eur-woord
+wL9StC76Tk	aai	aai-ooi-oei-woord
+GyQS3Y7VrM	eeuw	eeuw-ieuw-woord
+Azu9tVPOkW	avond	langermaakwoord		klankgroepenwoord
+MtTSWMn2ay	achtbaan	samenstelling	acht+baan
+2MClk5LOZO	aardbei	ei-ij
+jgl6z3yPsZ	au	au-ou
+7HsjfXvQ1d	bananen	klankgroepenwoord			twee-klankgroepen
+j0SBGVAuHm	aanwijzing	zingwoord		ei-ij	meer-categorieen
+VsRDTNaIbC	artiest	klankgroepenwoord		langermaakwoord	meer-categorieen
+46YdnvRF9O	binnenkomen	samenstelling	binnen+komen	klankgroepenwoord	meer-categorieen
+gbuEMONDYp	bezoeker	voorvoegsel		klankgroepenwoord	meer-categorieen
+lmteBpSLnN	donkerst	plankwoord		klankgroepenwoord	meer-categorieen
+PvnzrptnTU	draaiend	aai-ooi-oei-woord		langermaakwoord	meer-categorieen
+heKGVMC8nM	eekhoorntje	eer-oor-eur-woord		verkleinwoord	meer-categorieen
+M6Icedtjkx	eenvoudig	achtervoegsel		au-ou	meer-categorieen
+kX7hTsws52	elastiekje	verkleinwoord		klankgroepenwoord	meer-categorieen
+JdA6t0cnNQ	evenwicht	luchtwoord		klankgroepenwoord	meer-categorieen
+NWmiE7GmNB	schouwburg	au-ou	schouw+burg	samenstelling	meer-categorieen
+bNW9Uty9zU	presenteren	eren-enen-elen		klankgroepenwoord	meer-categorieen
+xjMjLAZ5N2	baasje	verkleinwoord
+chH0zePe27	aardig	achtervoegsel
+G1Udmb7XJf	aantal	klankgroepenwoord	=mede		medeklinker
+GqqhPZO707	adres	klankgroepenwoord	=lang		a-lijst
+Ndn42jDmip	drama	klankgroepenwoord	=lang		eind-lange-klank
+5xh6QdrR76	bulderen	eren-enen-elen
+WVL8RX5q7k	baas	hakwoord			hakwoord-mkm
+YJQx170EVS	geloven	voorvoegsel
+xeHqkjPWNI	akker	klankgroepenwoord	=kort		korte-klank
+n1YA0IEHEu	basis	klankgroepenwoord	=lang		lange-klank
+ItDarxzipm	bieden	klankgroepenwoord	=twee		tweetekenklank
+RcYKDAXiU6	blaas	hakwoord			hakwoord-mmkm
+zyMBBPFZJC	arm	hakwoord			hakwoord-overig
+9XyLfdTLCM	beeft	hakwoord			hakwoord-mkmm
+V4cRxhFnDs	half	speciaal-hakwoord			hakwoord-mkmm
+n7getsmLxb	spraak	hakwoord			hakwoord-mmmkm
+C46iz2mqQa	blijft	hakwoord		ei-ij	hakwoord-mmkmm
+5onXV8LUdk	sjerp	speciaal-hakwoord			hakwoord-mmkmm
+CLqc3u441C	botst	hakwoord			hakwoord-mkmmm
+KbgXClv1kF	films	speciaal-hakwoord			hakwoord-mkmmm
+lalZCxbToS	spreekt	hakwoord			hakwoord-mmmkmm
+XBbuUPwqWD	droogst	hakwoord			hakwoord-mmkmmm
+6EYGkoHmDK	bang	zingwoord
+WFetc8k0WJ	acht	luchtwoord
+OWTICeK4kf	duw	uw-rijtje
+lfHGN309J3	bankier	plankwoord
+PLgo7kbfu6	beer	eer-oor-eur-woord
+sJz9fWAYzA	aait	aai-ooi-oei-woord
+CnIBl7QTwZ	geeuw	eeuw-ieuw-woord
+EJ4vU84lIQ	baard	langermaakwoord
+Jr6s4frTAK	achterbank	samenstelling	achter+bank
+z3KNDBA4Dj	afscheid	ei-ij
+LToQjIfyBU	applaus	au-ou
+3Y6xPemNJK	boetseren	klankgroepenwoord			twee-klankgroepen
+YwcDSbOUyW	botsing	zingwoord		klankgroepenwoord	meer-categorieen
+hBgefEwWCr	duisternis	klankgroepenwoord			meer-categorieen
+WWNMYA7hyY	binnenvallen	samenstelling	binnen+vallen	klankgroepenwoord	meer-categorieen
+GiBaFiqbXq	gebracht	voorvoegsel		luchtwoord	meer-categorieen
+Ru9tSGevGT	papegaai	aai-ooi-oei-woord		klankgroepenwoord	meer-categorieen
+oEF7rTEns1	humeur	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+GRjUjQSjdq	eindelijk	achtervoegsel		ei-ij	meer-categorieen
+7rcG7kOPmO	madeliefje	verkleinwoord		klankgroepenwoord	meer-categorieen
+Mb20wJobUw	hechtingen	luchtwoord		zingwoord	meer-categorieen
+Uiqit2aGzj	repareren	eren-enen-elen		klankgroepenwoord	meer-categorieen
+v3kOCawA46	bankjes	verkleinwoord
+q3xcxy54Gp	angstig	achtervoegsel
+YPJuRmFyYE	aarde	klankgroepenwoord	=mede		medeklinker
+RcrRefirNc	agent	klankgroepenwoord	=lang		a-lijst
+fZ9NiI0fK9	euro	klankgroepenwoord	=lang		eind-lange-klank
+YFIsSu7kTH	donderen	eren-enen-elen
+pnLbKr6GKS	bak	hakwoord			hakwoord-mkm
+Jvu6Bj6vFm	geluid	voorvoegsel		langermaakwoord
+fBxXMzmcpH	alleen	klankgroepenwoord	=kort		korte-klank
+IkFH72hrqn	bedelaar	klankgroepenwoord	=lang		lange-klank
+E39NjMG0xZ	bieten	klankgroepenwoord	=twee		tweetekenklank
+EGBj5lQWz2	blaat	hakwoord			hakwoord-mmkm
+ZSXq0HwXJi	elk	hakwoord			hakwoord-overig
+Fyw8juYTxv	bots	hakwoord			hakwoord-mkmm
+kyfwnOVVbI	kalf	speciaal-hakwoord			hakwoord-mkmm
+u6YTSEf4td	spreek	hakwoord			hakwoord-mmmkm
+BMOnLPjown	brons	hakwoord			hakwoord-mmkmm
+EqvY0eQD65	slurf	speciaal-hakwoord			hakwoord-mmkmm
+Ah2YncvQTO	dampt	hakwoord			hakwoord-mkmmm
+j4BgyQavR3	filmt	speciaal-hakwoord			hakwoord-mkmmm
+u6oYrJnnKp	sprint	hakwoord			hakwoord-mmmkmm
+yX17qCxbyL	fronst	hakwoord			hakwoord-mmkmmm
+J8Gw9OdBYT	bangerik	zingwoord
+q7PwHHvnfs	bocht	luchtwoord
+durj0kmuuC	duwt	uw-rijtje
+KiWhix3s7K	bink	plankwoord
+ID2FXwiyyB	eer	eer-oor-eur-woord
+9ZPSq0LTFt	baai	aai-ooi-oei-woord
+mLLhPVTDAq	geeuwt	eeuw-ieuw-woord
+H3aIvP2iru	bad	langermaakwoord
+fPnQUT2LPI	achterkant	samenstelling	achter+kant
+XoQNnknGtt	allebei	ei-ij
+wM1BMVtEfW	astronaut	au-ou
+V1xiEUHk2c	demonstreren	klankgroepenwoord			twee-klankgroepen
+YcpPlI9K4A	buigingen	zingwoord		klankgroepenwoord	meer-categorieen
+pjAMUmuIzY	ergernis	klankgroepenwoord			meer-categorieen
+DjWvFnYPYW	buitensluiten	samenstelling	buiten+sluiten	klankgroepenwoord	meer-categorieen
+7kvMYMfcTb	gedraaid	voorvoegsel		aai-ooi-oei-woord	meer-categorieen
+j2mETC93ku	roeibootje	aai-ooi-oei-woord		verkleinwoord	meer-categorieen
+Tm0ek5uefB	kasteel	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+YudoD8sHZx	haastig	achtervoegsel		klankgroepenwoord	meer-categorieen
+2HgfgOneSQ	inrichting	luchtwoord		zingwoord	meer-categorieen
+4ymT9oGzJU	transporteren	eren-enen-elen		klankgroepenwoord	meer-categorieen
+GpCQPOJEyn	bedankje	verkleinwoord
+0qYgDWw8cP	bazig	achtervoegsel
+AtirxK5EtS	ander	klankgroepenwoord	=mede		medeklinker
+gKyZ6PchuM	alarm	klankgroepenwoord	=lang		a-lijst
+2IFubIPFRF	firma	klankgroepenwoord	=lang		eind-lange-klank
+p654j48buD	ergeren	eren-enen-elen
+AJyzVmTEE2	bal	hakwoord			hakwoord-mkm
+ph8VFirdvg	geluiden	voorvoegsel
+hNUCl4KsOC	allemaal	klankgroepenwoord	=kort		korte-klank
+CUjbDaWngB	beken	klankgroepenwoord	=lang		lange-klank
+cTFFI5de53	bijten	klankgroepenwoord	=twee		tweetekenklank
+cJn9f9jcKT	blauw	hakwoord		au-ou	hakwoord-mmkm
+rUwWRKNS7B	erf	hakwoord			hakwoord-overig
+iUrtQPnr9v	bouwt	hakwoord			hakwoord-mkmm
+BnO1TPhKqk	wolf	speciaal-hakwoord			hakwoord-mkmm
+RbEDxygwaU	spreuk	hakwoord			hakwoord-mmmkm
+JvgWDpmXUb	dreigt	hakwoord		ei-ij	hakwoord-mmkmm
+dbPfQSFlpt	slurp	speciaal-hakwoord			hakwoord-mmkmm
+t5Zsxlf2E1	danst	hakwoord			hakwoord-mkmmm
+dLjdnDSBhv	galmt	speciaal-hakwoord			hakwoord-mkmmm
+SU4E0DXGuz	straalt	hakwoord			hakwoord-mmmkmm
+igD129gc0F	glanst	hakwoord			hakwoord-mmkmmm
+E7KbT188mS	breng	zingwoord
+Sgct7LILhp	bracht	luchtwoord
+4HQexAjox8	ruw	uw-rijtje
+LO67OuDAUa	blank	plankwoord
+L7gN7vSV1X	heer	eer-oor-eur-woord
+2kXfozbRGE	draai	aai-ooi-oei-woord
+30gC5zC41P	leeuw	eeuw-ieuw-woord
+t4O58j4RAM	band	langermaakwoord
+1CIcfHH4z7	appelflappen	samenstelling	appel+flappen
+WA9m1aNlcg	allerlei	ei-ij
+5ozgLTpM3I	augurk	au-ou
+ZQtpQ0PIss	elastiek	klankgroepenwoord			twee-klankgroepen
+1kmESrLYqt	dropping	zingwoord		klankgroepenwoord	meer-categorieen
+vc1ZhmQW9q	hindernis	klankgroepenwoord			meer-categorieen
+7gAYnFhzJi	daarvoor	samenstelling	daar+voor	eer-oor-eur-woord	meer-categorieen
+HlFCiPbcYI	gevangen	voorvoegsel		zingwoord	meer-categorieen
+MyON70yqbA	rotzooi	aai-ooi-oei-woord	rot+zooi	samenstelling	meer-categorieen
+vEKhz2Vm1s	leerlingen	eer-oor-eur-woord		zingwoord	meer-categorieen
+VMNqcaJD0J	makkelijk	achtervoegsel		klankgroepenwoord	meer-categorieen
+dejgLTRAle	ochtend	luchtwoord		langermaakwoord	meer-categorieen
+ilkaEQw7Zy	waarderen	eren-enen-elen		klankgroepenwoord	meer-categorieen
+W3hkj4hg9o	beestje	verkleinwoord
+7VcP6332Du	beeldig	achtervoegsel
+sxf5ZQ8Y6X	armen	klankgroepenwoord	=mede		medeklinker
+HFQwbutqd1	apart	klankgroepenwoord	=lang		a-lijst
+52W6jc2rUQ	flora	klankgroepenwoord	=lang		eind-lange-klank
+hXmafIZnES	filteren	eren-enen-elen
+XZuw6VGSo7	bar	hakwoord			hakwoord-mkm
+85gwXRNUXA	geluidloos	voorvoegsel
+KHt4ZyzC7G	appel	klankgroepenwoord	=kort		korte-klank
+5qSHOpwSTo	beker	klankgroepenwoord	=lang		lange-klank
+m2fWAcolb1	blauwe	klankgroepenwoord	=twee		tweetekenklank
+x2TJ7yxcOd	bleek	hakwoord			hakwoord-mmkm
+dk63EX1xWQ	arts	hakwoord			hakwoord-overig
+HCDkp4ZQJT	damp	hakwoord			hakwoord-mkmm
+5uTpxGIN3e	zalf	speciaal-hakwoord			hakwoord-mkmm
+TPSXPGsdOZ	spriet	hakwoord		langermaakwoord	hakwoord-mmmkm
+8ugi9SbEDp	drijft	hakwoord			hakwoord-mmkmm
+VKXDpnBU7g	snurk	speciaal-hakwoord			hakwoord-mmkmm
+A9UDzftOWs	diepst	hakwoord			hakwoord-mkmmm
+nI4yIdq1ui	straft	hakwoord			hakwoord-mmmkmm
+iQriS8FEII	graagst	hakwoord			hakwoord-mmkmmm
+V3iL4DC4lx	brengt	zingwoord
+hoNMbdaEv2	burcht	luchtwoord
+Bhqxh5gF5e	schuw	uw-rijtje
+xb70ZOYHRB	bonk	plankwoord
+8dLRHxaaWm	heerser	eer-oor-eur-woord
+exZnvvDp7l	fraai	aai-ooi-oei-woord
+IsrezLtilB	meeuw	eeuw-ieuw-woord
+Pfgh8gzmwU	bed	langermaakwoord
+iSH5xInWFX	appeltaart	samenstelling	appel+taart
+zy0oxajfBC	arbeid	ei-ij
+WwdajXFuxS	augurken	au-ou
+zYrN51fAOM	ellende	klankgroepenwoord			twee-klankgroepen
+TRY9qNWuWX	handeling	zingwoord		klankgroepenwoord	meer-categorieen
+ulUJ2GHYNe	loket	klankgroepenwoord		langermaakwoord	meer-categorieen
+M02BI8QfT7	dolgraag	samenstelling	dol+graag	klankgroepenwoord	meer-categorieen
+CQvsT58nf4	gevochten	voorvoegsel		luchtwoord	meer-categorieen
+y6DeAqy50x	toernooitje	aai-ooi-oei-woord		verkleinwoord	meer-categorieen
+pO4SZXHXBg	monteur	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+PpcKkoDpaW	menselijk	achtervoegsel		klankgroepenwoord	meer-categorieen
+Godpsmni9n	opluchting	luchtwoord		zingwoord	meer-categorieen
+AAF0QBhz6B	blaadje	verkleinwoord
+uNy6ksQ3Yz	bezig	achtervoegsel
+MfEhySnZAC	atlas	klankgroepenwoord	=mede		medeklinker
+GrWTPnA8dk	april	klankgroepenwoord	=lang		a-lijst
+40bohEWP43	foto	klankgroepenwoord	=lang		eind-lange-klank
+9sjAw7ZNEb	fladderen	eren-enen-elen
+iG5JYBHTp9	bas	hakwoord			hakwoord-mkm
+3ycH909iIG	geluk	voorvoegsel
+Y2KKHrM6KI	appels	klankgroepenwoord	=kort		korte-klank
+FY2eD0GS8W	bekers	klankgroepenwoord	=lang		lange-klank
+NuftuooXHE	blauwer	klankgroepenwoord	=twee		tweetekenklank
+WpFKINopbl	blijf	hakwoord			hakwoord-mmkm
+MN5piU73hl	trui	hakwoord			hakwoord-overig
+0TTjbGDE0i	dons	hakwoord			hakwoord-mkmm
+0eiebnCuYu	velg	speciaal-hakwoord			hakwoord-mkmm
+CaClwO5Hhz	sproet	hakwoord		langermaakwoord	hakwoord-mmmkm
+7szdzzSfoL	droomt	hakwoord			hakwoord-mmkmm
+gCifXvr3If	sterk	speciaal-hakwoord			hakwoord-mmkmm
+72InnY2QVE	dikst	hakwoord			hakwoord-mkmmm
+et91lhh3aw	straks	hakwoord			hakwoord-mmmkmm
+0ZNBYCKREE	grenst	hakwoord			hakwoord-mmkmmm
+MHbqqVfz0O	ding	zingwoord
+6GHw7pqpFb	dicht	luchtwoord
+kAmriS58V9	sluw	uw-rijtje
+ZtcT2qQXLc	bonkt	plankwoord
+Mt82Wu9dqf	keer	eer-oor-eur-woord
+rQJA6SH4cu	fraaist	aai-ooi-oei-woord		langermaakwoord
+LzhQ1j1Jd5	schreeuw	eeuw-ieuw-woord
+1Yxg8vUFRL	beeld	langermaakwoord
+H6EgY8SxlS	armband	samenstelling	arm+band
+LfCS28GV66	beitel	ei-ij
+1yniKrGpC3	augustus	au-ou
+diGFFTtkzt	enorme	klankgroepenwoord			twee-klankgroepen
+G06JmrenET	haringen	zingwoord		klankgroepenwoord	meer-categorieen
+KwFGXxzDit	magneet	klankgroepenwoord		langermaakwoord	meer-categorieen
+qlkFUySjCe	doorlopen	samenstelling	door+lopen	eer-oor-eur-woord	meer-categorieen
+xmpTvRXmrr	gezichten	voorvoegsel		luchtwoord	meer-categorieen
+ix7WsoS4DA	papegaaitje	aai-ooi-oei-woord		verkleinwoord	meer-categorieen
+XH5fRjs1O8	oordeel	eer-oor-eur-woord	oor+deel	samenstelling	meer-categorieen
+qc0DMofis7	mogelijk	achtervoegsel		klankgroepenwoord	meer-categorieen
+I1vXqhgf4o	rechtdoor	luchtwoord	recht+door	samenstelling	meer-categorieen
+5jOmdqrmjP	blikje	verkleinwoord
+1xFT1FGRLl	bochtig	achtervoegsel
+AE2Wo3Bv1S	balken	klankgroepenwoord	=mede		medeklinker
+9xZEbg01iC	avontuur	klankgroepenwoord	=lang		a-lijst
+2O7ZnuhnIr	ga	klankgroepenwoord	=lang		eind-lange-klank
+KXouKUpaca	fluisteren	eren-enen-elen
+FrTYMW0ZQQ	beek	hakwoord			hakwoord-mkm
+I1uAf1XyWA	gelukkig	voorvoegsel		achtervoegsel
+vogJ0NBntP	babbelen	klankgroepenwoord	=kort		korte-klank
+hEnox2EpyZ	beter	klankgroepenwoord	=lang		lange-klank
+lPn0vY9rGH	blijven	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+l4b82SiWuY	blik	hakwoord			hakwoord-mmkm
+w456xAfdI9	slee	hakwoord			hakwoord-overig
+lLBIoNKD8z	duikt	hakwoord			hakwoord-mkmm
+RpLASNV37a	balk	speciaal-hakwoord			hakwoord-mkmm
+vqnuz8x3UR	spruit	hakwoord		langermaakwoord	hakwoord-mmmkm
+FRzkBTbdcf	drukt	hakwoord			hakwoord-mmkmm
+jyRW58o3u4	storm	speciaal-hakwoord			hakwoord-mmkmm
+fE0VNjBABr	dorst	hakwoord		langermaakwoord	hakwoord-mkmmm
+ARTuukMQii	streept	hakwoord			hakwoord-mmmkmm
+10aBQpvro4	groenst	hakwoord			hakwoord-mmkmmm
+HCE44FZlbG	dong	zingwoord
+8uQ1qySfUi	echt	luchtwoord
+jL8XC7bv95	schaduw	uw-rijtje
+G651XOWlNP	dank	plankwoord
+CrbikQlTcU	keert	eer-oor-eur-woord
+efUpSyvwNw	haai	aai-ooi-oei-woord
+4BBtM9dF36	schreeuwt	eeuw-ieuw-woord
+5pvMwfkbei	bid	langermaakwoord
+EXP7g5W8cw	badmat	samenstelling	bad+mat
+eawFhOzhkn	breit	ei-ij
+hAKLjQ1OPj	auteur	au-ou
+pjfldumrzV	fabrieken	klankgroepenwoord			twee-klankgroepen
+EupK8GfwWM	lading	zingwoord		klankgroepenwoord	meer-categorieen
+AsHPP3Upov	paren	klankgroepenwoord			meer-categorieen
+r3Es6l38mk	doorzetters	samenstelling	door+zetters	eer-oor-eur-woord	meer-categorieen
+uk7oqfiwm0	opgelucht	voorvoegsel		luchtwoord	meer-categorieen
+qqied1rvJF	donateur	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+Lpid30EFlx	schuldig	achtervoegsel			meer-categorieen
+rcdYJX5kdH	slachtoffer	luchtwoord		klankgroepenwoord	meer-categorieen
+bWNDKtGj9k	boekje	verkleinwoord
+pmhZ0GPyWc	bondig	achtervoegsel
+AZIlW3vhI3	balkon	klankgroepenwoord	=mede		medeklinker
+Vg8JVNUqlM	asiel	klankgroepenwoord	=lang		a-lijst
+lOHebuQ5UX	hobo	klankgroepenwoord	=lang		eind-lange-klank
+WfzKwvDhlT	gisteren	eren-enen-elen
+xeMXQXh09s	been	hakwoord			hakwoord-mkm
+5oXNhgwzzd	gelukwensen	voorvoegsel
+kDD7pOJI8W	bakken	klankgroepenwoord	=kort		korte-klank
+nXJZ6Nv7rF	beven	klankgroepenwoord	=lang		lange-klank
+pe5R3Vio6M	boete	klankgroepenwoord	=twee		tweetekenklank
+71lM9pyfcY	bloem	hakwoord			hakwoord-mmkm
+YHAwtZyp74	vrij	hakwoord		ei-ij	hakwoord-overig
+jmQRsUWenZ	duurt	hakwoord			hakwoord-mkmm
+cjJfUR6wM2	kolk	speciaal-hakwoord			hakwoord-mkmm
+vvHoSYOn3R	straal	hakwoord			hakwoord-mmmkm
+diPuzFGuhz	dwars	hakwoord			hakwoord-mmkmm
+HnB85wWQCw	twaalf	speciaal-hakwoord			hakwoord-mmkmm
+5pzjpGXkQZ	dunst	hakwoord			hakwoord-mkmmm
+Zw1z8qEjrk	strekt	hakwoord			hakwoord-mmmkmm
+pbjTvkwK8M	grootst	hakwoord			hakwoord-mmkmmm
+LDPRAjT9Gw	dwang	zingwoord
+E51gSag8Ac	gracht	luchtwoord
+HI70NGSQ5Q	waarschuw	uw-rijtje
+4PionOIWvO	dankbaar	plankwoord
+puHZrOW6Lu	leer	eer-oor-eur-woord
+jZ4gff6s9h	kraai	aai-ooi-oei-woord
+YaPjQg6Wj4	sneeuw	eeuw-ieuw-woord
+YxGMFWqhsK	blad	langermaakwoord
+y1ElufP5V7	berggeit	samenstelling	berg+geit
+njhU3hsRhp	ei	ei-ij
+6AwoqKKaLG	auto	au-ou
+8hWt7Z6VPN	fanfare	klankgroepenwoord			twee-klankgroepen
+jJhG0qeGo6	landing	zingwoord		klankgroepenwoord	meer-categorieen
+QhQnxZQm2B	parkiet	klankgroepenwoord		langermaakwoord	meer-categorieen
+aGzde45kmD	glansrijk	samenstelling	glans+rijk	ei-ij	meer-categorieen
+YSXW7zoGYe	geheimzinnig	voorvoegsel		achtervoegsel	meer-categorieen
+tOFktyQIpb	eerlijkst	eer-oor-eur-woord		achtervoegsel	meer-categorieen
+0xEP3OqldI	uiterlijk	achtervoegsel		klankgroepenwoord	meer-categorieen
+Js8tuBihSh	dichtbevolkt	luchtwoord		voorvoegsel	meer-categorieen
+YRQQQCi0oF	bootje	verkleinwoord
+PHxGGlX40i	deftig	achtervoegsel
+Kjy5Q2zfiG	bamboe	klankgroepenwoord	=mede		medeklinker
+MUERnrsjWR	balans	klankgroepenwoord	=lang		a-lijst
+beABpdAPlA	hoera	klankgroepenwoord	=lang		eind-lange-klank
+0ieS0B6BNc	glinsteren	eren-enen-elen
+RiFZ6LMKkn	bek	hakwoord			hakwoord-mkm
+FKgCVlvHcV	gemak	voorvoegsel
+fqfVA9vCB6	bakker	klankgroepenwoord	=kort		korte-klank
+UlArcke7kj	bezem	klankgroepenwoord	=lang		lange-klank
+DhebqfmoBU	bouwen	klankgroepenwoord	=twee	au-ou	tweetekenklank
+5gWs4zXKXc	bloes	hakwoord			hakwoord-mmkm
+Ho9IYDwq8C	kalmst	hakwoord			hakwoord-overig
+jzabMh2x4J	feest	hakwoord		langermaakwoord	hakwoord-mkmm
+6X5lQ506qN	melk	speciaal-hakwoord			hakwoord-mkmm
+Cyhf4SHJ7a	straat	hakwoord			hakwoord-mmmkm
+4sCWYukEoo	dweilt	hakwoord		ei-ij	hakwoord-mmkmm
+0dCcujAe0A	zwerm	speciaal-hakwoord			hakwoord-mmkmm
+X2SK0Rxods	duurst	hakwoord			hakwoord-mkmmm
+ED6bifU35a	strijkt	hakwoord			hakwoord-mmmkmm
+T2iArAsZJV	kleinst	hakwoord		langermaakwoord	hakwoord-mmkmmm
+QRI851t24W	dwingt	zingwoord
+oIozHHHlQY	hecht	luchtwoord
+h5voRwtfVm	waarschuwt	uw-rijtje
+Qs09R93e1y	denkt	plankwoord
+mBKwIERZy3	leerzaam	eer-oor-eur-woord
+Z693Pa4m7g	kraait	aai-ooi-oei-woord
+FZrF5WbVu2	sneeuwt	eeuw-ieuw-woord
+iz2n8FFnKB	blind	langermaakwoord
+lKKnsWGEue	beschuitbus	samenstelling	beschuit+bus
+yB1yKs0fBV	eik	ei-ij
+4IlwTeRW5J	automaat	au-ou
+6YvQ6OrLey	fantaseren	klankgroepenwoord			twee-klankgroepen
+J8yFHZHAqw	mislukking	zingwoord		klankgroepenwoord	meer-categorieen
+ZTSGNTGaDU	portemonnee	klankgroepenwoord			meer-categorieen
+OICPu8SGAK	grindpad	samenstelling	grind+pad	langermaakwoord	meer-categorieen
+cl4z3bgAnE	gelovig	voorvoegsel		achtervoegsel	meer-categorieen
+UigsaALwFA	personeel	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+Rx8d8Li0tQ	merkwaardig	achtervoegsel	merk+waardig	samenstelling	meer-categorieen
+ElMS3ZILR5	kinderachtig	luchtwoord		achtervoegsel	meer-categorieen
+CmdpULLrD1	bosje	verkleinwoord
+x5bZnpPoRf	dertig	achtervoegsel
+PHC7VHZYxA	bergen	klankgroepenwoord	=mede		medeklinker
+BrlBQdzYj0	banaan	klankgroepenwoord	=lang		a-lijst
+r25AxKGSoR	ja	klankgroepenwoord	=lang		eind-lange-klank
+8oe6beetuh	glunderen	eren-enen-elen
+yqjA9dXwHE	bel	hakwoord			hakwoord-mkm
+kC73WXwnTT	gemakkelijk	voorvoegsel		achtervoegsel
+m04ESCmPGK	bakkerij	klankgroepenwoord	=kort	ei-ij	korte-klank
+FOplXthhEk	blaren	klankgroepenwoord	=lang		lange-klank
+YSijeVBW3g	bouwer	klankgroepenwoord	=twee		tweetekenklank
+Rq6YfReerS	braaf	hakwoord			hakwoord-mmkm
+pkiSVjKtvY	sterkst	hakwoord			hakwoord-overig
+V1TUTqOjmf	fiets	hakwoord			hakwoord-mkmm
+VFeBpJiwq1	tolk	speciaal-hakwoord			hakwoord-mkmm
+6YayEfsDgP	straf	hakwoord			hakwoord-mmmkm
+nT1T3RKW00	frons	hakwoord			hakwoord-mmkmm
+MItR9U23iy	fietst	hakwoord			hakwoord-mkmmm
+8Hfl0kvhd9	strikt	hakwoord			hakwoord-mmmkmm
+fAQ4dOoDWw	kletst	hakwoord			hakwoord-mmkmmm
+AbXZJR30Ch	eng	zingwoord
+AQvspsJbDV	jacht	luchtwoord
+mHdp9T5PZP	zenuw	uw-rijtje
+7aM6ewzslv	drank	plankwoord
+CLesoQRiip	meer	eer-oor-eur-woord
+c2WpEQaxTG	maai	aai-ooi-oei-woord
+9ziJk4Hyhn	spreeuw	eeuw-ieuw-woord
+J4JnoNBOIf	bloed	langermaakwoord
+vPRtEnTbvH	bloedneus	samenstelling	bloed+neus
+PP5fSDYzOc	eiland	ei-ij
+b1mzuP2Iep	fauna	au-ou
+sO2E4wpWOE	formeren	klankgroepenwoord			twee-klankgroepen
+QQxlP9UR0O	oefening	zingwoord		klankgroepenwoord	meer-categorieen
+38myrAund9	schitterend	klankgroepenwoord		langermaakwoord	meer-categorieen
+AWPIulbrd4	helderziend	samenstelling	helder+ziend	langermaakwoord	meer-categorieen
+gJufHAOblW	verdeel	voorvoegsel		eer-oor-eur-woord	meer-categorieen
+l821AbuAs0	voorbeeld	eer-oor-eur-woord		langermaakwoord	meer-categorieen
+4VeXjjRAaY	overnachting	luchtwoord		zingwoord	meer-categorieen
+0YrbHqs0Hv	brandje	verkleinwoord
+JUHfLfc8K3	drassig	achtervoegsel
+wD4kR0vpIS	binden	klankgroepenwoord	=mede		medeklinker
+ZIQJ0yS48X	fabriek	klankgroepenwoord	=lang		a-lijst
+0EoVIinvaN	jojo	klankgroepenwoord	=lang		eind-lange-klank
+rfj3wA4oXa	hamsteren	eren-enen-elen
+4yOZMDa83S	bes	hakwoord			hakwoord-mkm
+SWeY7YGDvu	gemeen	voorvoegsel
+pUmtqV66x2	ballon	klankgroepenwoord	=kort		korte-klank
+UqPF5qdUHb	blazen	klankgroepenwoord	=lang		lange-klank
+4AwoH2RIo8	brieven	klankgroepenwoord	=twee		tweetekenklank
+1SqjBTM4yV	braak	hakwoord			hakwoord-mmkm
+Bj9baM6daL	scherpst	hakwoord			hakwoord-overig
+YddqLYCrvO	fokt	hakwoord			hakwoord-mkmm
+NtmfVUjo3q	volk	speciaal-hakwoord			hakwoord-mkmm
+CLAtV5PElp	strak	hakwoord			hakwoord-mmmkm
+VUEuMexEoO	glans	hakwoord			hakwoord-mmkmm
+wD6G1rwOeh	fijnst	hakwoord			hakwoord-mkmmm
+TMC10vKAnC	stroomt	hakwoord			hakwoord-mmmkmm
+6pvTmPpYey	klotst	hakwoord			hakwoord-mmkmmm
+rTB2rOAoEE	gang	zingwoord
+MIgx8clR4P	klacht	luchtwoord
+TbqhojpALG	zenuwachtig	uw-rijtje		achtervoegsel
+souieJGSJP	drink	plankwoord
+34q0sRdRZN	meert	eer-oor-eur-woord
+gkA5G8wDUY	naai	aai-ooi-oei-woord
+EM0RmddnLR	kieuw	eeuw-ieuw-woord
+xyDhjI1X8w	blond	langermaakwoord
+Rxg4SgAWbW	boomstam	samenstelling	boom+stam
+NVx8zA0ysp	eist	ei-ij
+4NfZnVz62R	klauwen	au-ou
+s6AqdpaDTq	frustrerend	klankgroepenwoord			twee-klankgroepen
+wB70F54Lsi	pingpongen	zingwoord	ping+pongen	samenstelling	meer-categorieen
+e2JOFrojoG	spannend	klankgroepenwoord		langermaakwoord	meer-categorieen
+e0mhfXMeTG	kansarm	samenstelling	kans+arm	speciaal-hakwoord	meer-categorieen
+uKfMwNpjIS	vervangen	voorvoegsel		zingwoord	meer-categorieen
+n9l5Sgpu2s	voordeel	eer-oor-eur-woord	voor+deel	samenstelling	meer-categorieen
+uP2dVck39g	reusachtig	luchtwoord		achtervoegsel	meer-categorieen
+e4YMqgKoGx	briefje	verkleinwoord
+Y4Pm6X2yol	driftig	achtervoegsel
+uQvwBr0kbV	bliksem	klankgroepenwoord	=mede		medeklinker
+wpBH2TGe7U	fazant	klankgroepenwoord	=lang		a-lijst
+xuEbaxGfN9	judo	klankgroepenwoord	=lang		eind-lange-klank
+J3B46ROSNK	huiveren	eren-enen-elen
+jGjoVimdwj	beuk	hakwoord			hakwoord-mkm
+LZdOkVUQKY	gemerkt	voorvoegsel
+OfS8qg4Ba7	batterij	klankgroepenwoord	=kort	ei-ij	korte-klank
+1ITdbD8ovq	blozen	klankgroepenwoord	=lang		lange-klank
+YIcAYLpBM2	broeken	klankgroepenwoord	=twee		tweetekenklank
+a4ltJPXPQ7	braam	hakwoord			hakwoord-mmkm
+srqTBQumVq	splitst	hakwoord			hakwoord-overig
+xmGiqEnNHz	gaapt	hakwoord			hakwoord-mkmm
+c470mS6oHl	wolk	speciaal-hakwoord			hakwoord-mkmm
+w36aFQm1H3	streek	hakwoord			hakwoord-mmmkm
+LG3hMrgGvd	gluurt	hakwoord			hakwoord-mmkmm
+ovkAE68kMY	hipst	hakwoord			hakwoord-mkmmm
+JJcp77ulIJ	sprits	hakwoord			hakwoord-mmmkmm
+tun2FHvLPu	knapst	hakwoord			hakwoord-mmkmmm
+8zUtuLX9Bs	ging	zingwoord
+0X715U2Mhn	knecht	luchtwoord
+0s9oMAPLIR	zwaluw	uw-rijtje
+wTb5tl7yhd	drinkt	plankwoord
+RKFC6NKgW3	neer	eer-oor-eur-woord
+p1VZawecsj	naait	aai-ooi-oei-woord
+YCsp7xDSGd	nieuw	eeuw-ieuw-woord
+JnY83A6wkb	bord	langermaakwoord
+RLrRphjssg	boomstronken	samenstelling	boom+stronken
+IGNBMjz111	feit	ei-ij
+yrehjQ3xmG	klauteren	au-ou		eren-enen-elen
+ywVRodOjJX	garneren	klankgroepenwoord			twee-klankgroepen
+QJ2bLntIOO	samenstelling	zingwoord	samen+stelling	samenstelling	meer-categorieen
+AxMMxCMNNT	uiterste	klankgroepenwoord		ste-te	meer-categorieen
+xcA5JUt6qF	klappertanden	samenstelling	klapper+tanden	klankgroepenwoord	meer-categorieen
+uony3FwYks	voordeur	eer-oor-eur-woord	voor+deur	samenstelling	meer-categorieen
+2r8M8SdGrD	vrachtwagentje	luchtwoord	vracht+wagentje	samenstelling,verkleinwoord	meer-categorieen
+3rcCM7pT8l	briesje	verkleinwoord
+9pL1tFfG3W	droevig	achtervoegsel
+WNhO22lCG3	blunder	klankgroepenwoord	=mede		medeklinker
+90Gg0o4nzJ	gazon	klankgroepenwoord	=lang		a-lijst
+RgRciClWd6	kano	klankgroepenwoord	=lang		eind-lange-klank
+J0JShKuCSn	kinderen	eren-enen-elen
+N5h00aaoNj	bier	hakwoord			hakwoord-mkm
+y28XoyIJ8d	genees	voorvoegsel
+A1ucQB0LOO	bellen	klankgroepenwoord	=kort		korte-klank
+aQUbVU4ALM	bomen	klankgroepenwoord	=lang		lange-klank
+3GWR0sT7YP	bruine	klankgroepenwoord	=twee		tweetekenklank
+ZrqT8P1vJ5	breek	hakwoord			hakwoord-mmkm
+P3IEz59T1f	gans	hakwoord			hakwoord-mkmm
+ZzJVrORLBl	film	speciaal-hakwoord			hakwoord-mkmm
+wJerHziE3g	streep	hakwoord			hakwoord-mmmkm
+gLTWcYp6vK	graaft	hakwoord			hakwoord-mmkmm
+cMOk64J8i8	hoogst	hakwoord			hakwoord-mkmmm
+T74ZAAhpCx	krimpt	hakwoord			hakwoord-mmkmmm
+TyWw9kkHoq	gong	zingwoord
+jQU7THIdGA	kocht	luchtwoord
+e6iISVOhrr	flink	plankwoord
+YY44k7QuNX	onweer	eer-oor-eur-woord
+w2FynBJwtd	saai	aai-ooi-oei-woord
+XFjQAmckt1	nieuws	eeuw-ieuw-woord
+dy9QUQCBXQ	brand	langermaakwoord
+uvnMT0ODva	boottochten	samenstelling	boot+tochten
+FtdfJ5aoZ9	fontein	ei-ij
+Vpy1WrmIiV	Laura	au-ou
+Fr6ExkoMb0	gordijnen	klankgroepenwoord			twee-klankgroepen
+tzNy7ekhsD	schittering	zingwoord		klankgroepenwoord	meer-categorieen
+DJ6YCjufrV	permanent	klankgroepenwoord		langermaakwoord	meer-categorieen
+JddmXukkjp	kristalhelder	samenstelling	kristal+helder	klankgroepenwoord	meer-categorieen
+Epgsi6I0Z6	voorkant	eer-oor-eur-woord		langermaakwoord	meer-categorieen
+GoynMLFPBF	allemachtig	luchtwoord		achtervoegsel,klankgroepenwoord	meer-categorieen
+pa9NXytNky	broodje	verkleinwoord
+7WACSRxCBp	dromerig	achtervoegsel
+KUzL02gS1e	bokser	klankgroepenwoord	=mede		medeklinker
+G8nn2fHoMt	jaloers	klankgroepenwoord	=lang		a-lijst
+InVRB4vWJs	kassa	klankgroepenwoord	=lang		eind-lange-klank
+qswXlmni5j	klapperen	eren-enen-elen
+O3LJxLZc5f	bijl	hakwoord		ei-ij	hakwoord-mkm
+fpbuJgieMW	genezen	voorvoegsel
+kimgUP525p	bessen	klankgroepenwoord	=kort		korte-klank
+fPrHWDky5d	boren	klankgroepenwoord	=lang		lange-klank
+7SMBDeDroW	bruiner	klankgroepenwoord	=twee		tweetekenklank
+uKmaLu549A	breuk	hakwoord			hakwoord-mmkm
+Y9hMCUck75	geeft	hakwoord			hakwoord-mkmm
+2lfFyjnFrv	helm	speciaal-hakwoord			hakwoord-mkmm
+HmVAzRh1TR	strek	hakwoord			hakwoord-mmmkm
+wOBVA0ntOV	grijpt	hakwoord		ei-ij	hakwoord-mmkmm
+cKsUwUCTh2	kerst	hakwoord			hakwoord-mkmmm
+NFX7Uunx2u	plaatst	hakwoord			hakwoord-mmkmmm
+VL4lyEMQwv	hang	zingwoord
+apeYyfWgWD	kracht	luchtwoord
+GQpU3BqXju	Frank	plankwoord
+tAMkcNwyrO	peer	eer-oor-eur-woord
+iQGfV09oWZ	taai	aai-ooi-oei-woord
+ScOY3qYSIc	opnieuw	eeuw-ieuw-woord
+LB1PwkQ7VN	breed	langermaakwoord
+1z02gGObjF	bouwwerk	samenstelling	bouw+werk
+SS9nCxB3f9	gein	ei-ij
+5aiYjot1oB	nauwelijks	au-ou		achtervoegsel
+4IVVnusxwJ	instrumentaal	klankgroepenwoord			twee-klankgroepen
+6x5WPKOR66	schuttingen	zingwoord		klankgroepenwoord	meer-categorieen
+l3xAVizz1J	vriendinnen	klankgroepenwoord			meer-categorieen
+byIwLGg1L1	muilezel	samenstelling	muil+ezel	klankgroepenwoord	meer-categorieen
+k34zsMbjkW	voorkeur	eer-oor-eur-woord	voor+keur	samenstelling	meer-categorieen
+oSxm0aYGUr	bruidje	verkleinwoord
+OIHIyCOwZ0	duizelig	achtervoegsel
+Ignl0s8lls	bonbon	klankgroepenwoord	=mede		medeklinker
+4mnk1E7aT8	japon	klankgroepenwoord	=lang		a-lijst
+HVhdyUqhzm	komma	klankgroepenwoord	=lang		eind-lange-klank
+SbxkAb8bww	kliederen	eren-enen-elen
+XpVl97suQH	boef	hakwoord			hakwoord-mkm
+nxKZbe0nTM	genoeg	voorvoegsel
+C59EeYehX0	bidden	klankgroepenwoord	=kort		korte-klank
+GgW9Yjbn3d	boten	klankgroepenwoord	=lang		lange-klank
+mImZgzm0qJ	bruisen	klankgroepenwoord	=twee		tweetekenklank
+EtD8p0qJDF	brief	hakwoord			hakwoord-mmkm
+2uav9AN5ph	gips	hakwoord			hakwoord-mkmm
+zkVXgPAASf	kalm	speciaal-hakwoord			hakwoord-mkmm
+YMUxLOWHkY	striem	hakwoord			hakwoord-mmmkm
+N5URQp430B	klimt	hakwoord			hakwoord-mmkmm
+nDdYDyvG7E	korst	hakwoord		langermaakwoord	hakwoord-mkmmm
+s5dxQVYUFz	plenst	hakwoord			hakwoord-mmkmmm
+DZHXjqIbBL	hengst	zingwoord
+VG81ZuBKMW	kucht	luchtwoord
+ioaoh4emVG	Henk	plankwoord
+LBZ2U9qzBB	scheer	eer-oor-eur-woord
+vzxA8yTEJn	vlaai	aai-ooi-oei-woord
+HvdA073ezC	eeuwen	eeuw-ieuw-woord
+khAxZjTqnK	brood	langermaakwoord
+jBWCOViNhF	brandalarm	samenstelling	brand+alarm
+0gHydzRDIT	hei	ei-ij
+hu1rqjKUNy	nauwkeurig	au-ou		achtervoegsel
+j2w2u5KZZE	instuderen	klankgroepenwoord			twee-klankgroepen
+9Ss1kog3m5	spanning	zingwoord		klankgroepenwoord	meer-categorieen
+Cex9lQS7UQ	zeventien	klankgroepenwoord	zeven+tien	samenstelling	meer-categorieen
+zY9KfrhtjJ	muizenhapjes	samenstelling	muizen+hapjes	verkleinwoord	meer-categorieen
+7SbsLUsvb1	voorlezen	eer-oor-eur-woord		klankgroepenwoord	meer-categorieen
+4PBgpzgPC5	buikje	verkleinwoord
+bplzis8WtE	eeuwig	achtervoegsel
+4xYmOyDFGE	bonzen	klankgroepenwoord	=mede		medeklinker
+Xq19lcrT60	kabaal	klankgroepenwoord	=lang		a-lijst
+CZoMECShH9	lama	klankgroepenwoord	=lang		eind-lange-klank
+rxTwqlD7SB	kletteren	eren-enen-elen
+DjI5b89ITt	boeg	hakwoord			hakwoord-mkm
+I09L5lU1c7	gepraat	voorvoegsel
+hKeJcIv1SE	bitter	klankgroepenwoord	=kort		korte-klank
+ydKCJf2Cu3	boter	klankgroepenwoord	=lang		lange-klank
+KGkh8doHXS	buidel	klankgroepenwoord	=twee		tweetekenklank
+0n7gf4z9V6	bril	hakwoord			hakwoord-mmkm
+6LLaSntFd1	gokt	hakwoord			hakwoord-mkmm
+c0YlDUHebm	palm	speciaal-hakwoord			hakwoord-mkmm
+DfIOvxAlOy	strijk	hakwoord			hakwoord-mmmkm
+4cV3aB1RJe	klomp	hakwoord			hakwoord-mmkmm
+eZJdDiUbVn	kunst	hakwoord		langermaakwoord	hakwoord-mkmmm
+C6Yhg8e3sS	plonst	hakwoord			hakwoord-mmkmmm
+aF8qcgW7Qm	ingang	zingwoord
+yRUfA8NIEX	lacht	luchtwoord
+DAwTtSYb74	hink	plankwoord
+19Mvo6DGZr	sfeer	eer-oor-eur-woord
+fm7w1vd2Th	waait	aai-ooi-oei-woord
+J5acif4Mo6	geeuwen	eeuw-ieuw-woord
+RWSlwObi6Q	bruid	langermaakwoord
+GIr063Ehnk	brandweerman	samenstelling	brandweer+man
+FsikBal1Cj	heilig	ei-ij		achtervoegsel
+m5tSdrAai7	Paul	au-ou
+pUs2B3BX1v	kamelen	klankgroepenwoord			twee-klankgroepen
+fTgS9V5ocE	tekeningen	zingwoord		klankgroepenwoord	meer-categorieen
+griQi0wzkX	agenda	klankgroepenwoord			meer-categorieen
+epiJgH1eUZ	nakijken	samenstelling	na+kijken	ei-ij	meer-categorieen
+sjoEdf3R2K	voorgelezen	eer-oor-eur-woord		voorvoegsel	meer-categorieen
+Q3yLEu9J4p	drankje	verkleinwoord
+2BrJEFJxNu	enig	achtervoegsel
+vXVh9GIQE0	borden	klankgroepenwoord	=mede		medeklinker
+17Ycl7P7rG	kabouter	klankgroepenwoord	=lang		a-lijst
+piGgEC7WTr	ma	klankgroepenwoord	=lang		eind-lange-klank
+all1fHA9sK	knikkeren	eren-enen-elen
+hnpUMFJjzG	boek	hakwoord			hakwoord-mkm
+Ms3Vl494Ky	gerecht	voorvoegsel
+Gacr0aFZfC	blaffen	klankgroepenwoord	=kort		korte-klank
+NS9EIKP9yG	boze	klankgroepenwoord	=lang		lange-klank
+DNXmZrhtJS	buigen	klankgroepenwoord	=twee		tweetekenklank
+vPqS0d6G1h	broer	hakwoord			hakwoord-mmkm
+epNCm2URAQ	haakt	hakwoord			hakwoord-mkmm
+4M2IciYQNi	walm	speciaal-hakwoord			hakwoord-mkmm
+ksQeTfzVIN	strik	hakwoord			hakwoord-mmmkm
+poWfcIlafn	knaagt	hakwoord			hakwoord-mmkmm
+f4R18KBcvu	laagst	hakwoord			hakwoord-mkmmm
+lZNnsGEUGR	slapst	hakwoord			hakwoord-mmkmmm
+gpHJYF9Bct	Inge	zingwoord
+j4qUDYxf6i	licht	luchtwoord
+85NvfQsILc	hinkt	plankwoord
+F7Vh8tuCKA	speer	eer-oor-eur-woord
+YSjCXgnGRk	zaai	aai-ooi-oei-woord
+Qfk3YYkSCL	kieuwen	eeuw-ieuw-woord
+mAEw28xjA4	dood	langermaakwoord
+1Qg8gaKnXX	broodjeszaak	samenstelling	broodjes+zaak
+j8HlHCMtJu	heimwee	ei-ij
+bZCacYScsu	restaurant	au-ou
+TtnNaXYcva	kamperen	klankgroepenwoord			twee-klankgroepen
+QSoUNmkrc3	garnering	zingwoord		klankgroepenwoord	meer-categorieen
+BwtMh4LIbC	ondernemen	samenstelling	onder+nemen	klankgroepenwoord	meer-categorieen
+cccq6IkWt6	vooroordeel	eer-oor-eur-woord	voor+oordeel	samenstelling	meer-categorieen
+gCm0fHIUqX	dropje	verkleinwoord
+tGDV3Yzdx6	geduldig	achtervoegsel
+GCMNJKK3rk	borstel	klankgroepenwoord	=mede		medeklinker
+RZYeZPiHgn	kadet	klankgroepenwoord	=lang		a-lijst
+MdBTz4vj6k	motto	klankgroepenwoord	=lang		eind-lange-klank
+HcuDCh2oAc	luisteren	eren-enen-elen
+SmpffA6YWI	boem	hakwoord			hakwoord-mkm
+wa0VyrpNXo	gerechten	voorvoegsel
+0J4VBQUuqO	blikken	klankgroepenwoord	=kort		korte-klank
+YK2PnxY88T	bramen	klankgroepenwoord	=lang		lange-klank
+WdNKGhgLoj	buiten	klankgroepenwoord	=twee		tweetekenklank
+oXAFdpizpf	brok	hakwoord			hakwoord-mmkm
+VUv56ofVsh	hakt	hakwoord			hakwoord-mkmm
+o2ha2DfgiA	zalm	speciaal-hakwoord			hakwoord-mkmm
+OlEd4nfnyf	strip	hakwoord			hakwoord-mmmkm
+tn0yXJWjON	kraakt	hakwoord			hakwoord-mmkmm
+nbX3B83NrD	laatst	hakwoord		langermaakwoord	hakwoord-mkmmm
+FFDSQ8WE3i	slimst	hakwoord			hakwoord-mmkmmm
+ZrN6rmMPCJ	jong	zingwoord
+Ip7pSTD319	lucht	luchtwoord
+DMo5U6uHCJ	inkt	plankwoord
+47HhLlD5Xv	teer	eer-oor-eur-woord
+ZjRMKEPtgK	zwaai	aai-ooi-oei-woord
+5Q0KAJW9zs	leeuwen	eeuw-ieuw-woord
+Gu5EZ8civT	draad	langermaakwoord
+OhIYcf02Wi	broodmes	samenstelling	brood+mes
+b6mExywWHU	Hein	ei-ij
+Ow5ettTcb9	wenkbrauw	au-ou
+Dvxv3sujFi	installeren	klankgroepenwoord			twee-klankgroepen
+LqvCF4tNwQ	ijzingwekkend	zingwoord		langermaakwoord	meer-categorieen
+9ucCg8BRte	ondersteboven	samenstelling	onderste+boven	klankgroepenwoord	meer-categorieen
+6oJLzBz5qI	voorspelling	eer-oor-eur-woord		zingwoord	meer-categorieen
+mulJWKEEiv	dutje	verkleinwoord
+spYm0FBXTz	geestig	achtervoegsel
+qVJfJ7agEi	botsen	klankgroepenwoord	=mede		medeklinker
+ZolqAzMjer	kalender	klankgroepenwoord	=lang		a-lijst
+ABpb9vyajF	nu	klankgroepenwoord	=lang		eind-lange-klank
+prLt9IAC1F	mopperen	eren-enen-elen
+Sls4uzlCpM	boen	hakwoord			hakwoord-mkm
+5dwHQLyKql	gerekend	voorvoegsel
+L0odLdUzPJ	blokken	klankgroepenwoord	=kort		korte-klank
+jaayQw561O	braver	klankgroepenwoord	=lang		lange-klank
+XQfOS3WRbc	deuken	klankgroepenwoord	=twee		tweetekenklank
+9JzO1MTHYi	bron	hakwoord			hakwoord-mmkm
+Vn0gYGDsyT	heeft	hakwoord			hakwoord-mkmm
+9GMT268flt	help	speciaal-hakwoord			hakwoord-mkmm
+Li6TJSnFSC	stroef	hakwoord			hakwoord-mmmkm
+rlRZPhHuwB	kramp	hakwoord			hakwoord-mmkmm
+1TYTwYVtlx	leukst	hakwoord			hakwoord-mkmmm
+jtGmljylMI	slurpt	hakwoord			hakwoord-mmkmmm
+rTHTM0qS6c	jongleur	zingwoord
+XFZymnqxkq	macht	luchtwoord
+XS7nEmsGFA	jankt	plankwoord
+g7xjMPs3Uq	veer	eer-oor-eur-woord
+Xhpoyd8ORP	paaien	aai-ooi-oei-woord
+T7hFzHBSNy	leeuwin	eeuw-ieuw-woord
+OBh6o3qm7q	eind	langermaakwoord		ei-ij
+ZHxU4RgcU2	broodtrommel	samenstelling	brood+trommel
+LBbYnEjaZm	karwei	ei-ij
+zT3VvH9g3c	jou	au-ou
+RJoNA56Gke	kartonnen	klankgroepenwoord			twee-klankgroepen
+fr8PEl70pG	medewerking	zingwoord	mede+werking	samenstelling	meer-categorieen
+6hvfbBy6uy	ondervragen	samenstelling	onder+vragen	klankgroepenwoord	meer-categorieen
+rE91gIQCwD	voorstelling	eer-oor-eur-woord		zingwoord	meer-categorieen
+XqcHbtKB0g	eendjes	verkleinwoord
+TRURR2orCC	geldig	achtervoegsel
+ChvCpVQimo	branden	klankgroepenwoord	=mede		medeklinker
+QmwBymjsiE	kameel	klankgroepenwoord	=lang		a-lijst
+CGbFJwxQc7	oma	klankgroepenwoord	=lang		eind-lange-klank
+I69zv9x4O7	naderen	eren-enen-elen
+tEiGrr0LFW	boer	hakwoord			hakwoord-mkm
+BfChAvwXQc	geroei	voorvoegsel
+igg2Nqa89z	blubber	klankgroepenwoord	=kort		korte-klank
+FQhTJZxWuB	breken	klankgroepenwoord	=lang		lange-klank
+PIMxAfo2TD	dienaar	klankgroepenwoord	=twee		tweetekenklank
+5lsPIWHUbd	broos	hakwoord			hakwoord-mmkm
+vjkJd39J96	heks	hakwoord			hakwoord-mkmm
+DzX0OieJZk	hulp	speciaal-hakwoord			hakwoord-mkmm
+CtbopnvYIb	strook	hakwoord			hakwoord-mmmkm
+5J34mu8zcS	krent	hakwoord			hakwoord-mmkmm
+um7ote75Ol	liefst	hakwoord		langermaakwoord	hakwoord-mkmmm
+fvGArGMuQQ	smalst	hakwoord			hakwoord-mmkmmm
+assprI03ol	jongst	zingwoord
+blRSiMTJKk	mocht	luchtwoord
+U9HU25bnQc	klank	plankwoord
+GH7S02yH2B	veertien	eer-oor-eur-woord
+lxhS2G5d5z	ronddraaien	aai-ooi-oei-woord
+V5lZmrkf6L	leeuwinnen	eeuw-ieuw-woord
+kOxpEVHrk3	glad	langermaakwoord
+ikv5zdJldi	buurthuizen	samenstelling	buurt+huizen
+2fLmjAGg8J	kei	ei-ij
+DsqW9Bhs9K	kou	au-ou
+ak1IkdmmkK	komkommer	klankgroepenwoord			twee-klankgroepen
+1jgMKKkV0k	overhoring	zingwoord		klankgroepenwoord	meer-categorieen
+Bt0BrwhvSM	onderwijzeres	samenstelling	onder+wijzeres	ei-ij	meer-categorieen
+B0SH5zfb6X	voorzichtig	eer-oor-eur-woord		luchtwoord	meer-categorieen
+I6tNKIDCwP	feestje	verkleinwoord
+UmNlFWJSvc	gewichtig	achtervoegsel
+wMtyt22LPo	burger	klankgroepenwoord	=mede		medeklinker
+PZsKamX9bV	kanaal	klankgroepenwoord	=lang		a-lijst
+dwXm54hbzj	opa	klankgroepenwoord	=lang		eind-lange-klank
+fihkcZtmDf	piekeren	eren-enen-elen
+UlPUImKuYW	bof	hakwoord			hakwoord-mkm
+e10U3sUnH3	gerust	voorvoegsel
+cBZMr3sAPJ	bobbel	klankgroepenwoord	=kort		korte-klank
+uedIdPS0mY	broden	klankgroepenwoord	=lang		lange-klank
+mRxwTMTwax	dienen	klankgroepenwoord	=twee		tweetekenklank
+iZhjBXL6j2	bros	hakwoord			hakwoord-mmkm
+MiQBGlu97k	hikt	hakwoord			hakwoord-mkmm
+Ji2JAMcTAI	schelp	speciaal-hakwoord			hakwoord-mkmm
+pwcuXeZGS7	stroom	hakwoord			hakwoord-mmmkm
+4KjeWOl447	kreukt	hakwoord			hakwoord-mmkmm
+g24thAF4SH	morst	hakwoord			hakwoord-mkmmm
+U4NoZpOZR9	snelst	hakwoord		langermaakwoord	hakwoord-mmkmmm
+I7Hs5BZyNV	kring	zingwoord
+GrImSk4104	nacht	luchtwoord
+nziqqFSiVB	klink	plankwoord
+AjrJKkXPtk	weer	eer-oor-eur-woord
+oJwCVooWaD	saaie	aai-ooi-oei-woord
+brCyTVNQcA	meeuwen	eeuw-ieuw-woord
+cGSOygMRe9	goed	langermaakwoord
+l97eg7qSRK	dansvloer	samenstelling	dans+vloer
+moQgZpkgLm	klei	ei-ij
+GuqMVI9ikO	sjouwt	au-ou
+Pr8ZRCXcCO	krokodil	klankgroepenwoord			twee-klankgroepen
+OVhsUVPNEM	overstroming	zingwoord		klankgroepenwoord	meer-categorieen
+DiijpA8Rwv	opensperren	samenstelling	open+sperren	klankgroepenwoord	meer-categorieen
+RtbrE338D3	frietje	verkleinwoord
+aNC5BT97fz	gierig	achtervoegsel
+qSlsFvSpYC	dansen	klankgroepenwoord	=mede		medeklinker
+MLLTdM8Z38	kaneel	klankgroepenwoord	=lang		a-lijst
+PvFN7UHfyi	orka	klankgroepenwoord	=lang		eind-lange-klank
+SB5pNf8H4j	poederen	eren-enen-elen
+HHfyzojLnP	bok	hakwoord			hakwoord-mkm
+9MQAh8o8Ae	geschenk	voorvoegsel
+4GN4JpPa8O	bokken	klankgroepenwoord	=kort		korte-klank
+QnrHxecTzU	buren	klankgroepenwoord	=lang		lange-klank
+99xRCexWaD	diepe	klankgroepenwoord	=twee		tweetekenklank
+SFNV47YZwi	brug	hakwoord			hakwoord-mmkm
+NPsEdQh3FI	hint	hakwoord			hakwoord-mkmm
+O2IOYHWhCr	tulp	speciaal-hakwoord			hakwoord-mkmm
+9I4C9RSxM3	stroop	hakwoord			hakwoord-mmmkm
+oeTahHwtD4	krijgt	hakwoord		ei-ij	hakwoord-mmkmm
+BLMkAl9nVc	netst	hakwoord			hakwoord-mkmmm
+gs4p7u5Hmt	snurkt	hakwoord			hakwoord-mmkmmm
+EX94VeVBoe	lang	zingwoord
+sOYygcnH73	nicht	luchtwoord
+NmGZXSTLFC	klinkt	plankwoord
+R8RyY81gEq	zeer	eer-oor-eur-woord
+I6AaY9eAL4	saaier	aai-ooi-oei-woord
+caS5E8gC2u	nieuwe	eeuw-ieuw-woord
+DGbWQkvQwm	goud	langermaakwoord
+ZCaT1FIvpF	deurknoppen	samenstelling	deur+knoppen
+zLb49t0qC4	leider	ei-ij
+XXt3dJF2L8	legenda	klankgroepenwoord			twee-klankgroepen
+dklT42ld79	overtreding	zingwoord		klankgroepenwoord	meer-categorieen
+qECjJXuxSx	overbruggen	samenstelling	over+bruggen	klankgroepenwoord	meer-categorieen
+6ZBTBdM6WO	geitje	verkleinwoord
+8vkJNpSM1j	giftig	achtervoegsel
+Gaa9NEIMR8	danseres	klankgroepenwoord	=mede		medeklinker
+S0j2ooQ2uy	kapot	klankgroepenwoord	=lang		a-lijst
+gMzGFcPTYz	pa	klankgroepenwoord	=lang		eind-lange-klank
+BAu0mCAkQL	roosteren	eren-enen-elen
+C8nN1x7ebM	bom	hakwoord			hakwoord-mkm
+IsD7a0PPgC	geschenken	voorvoegsel
+V2BhMWMtEc	brillen	klankgroepenwoord	=kort		korte-klank
+2udhqF4dGf	daken	klankgroepenwoord	=lang		lange-klank
+Z4RZt6gqUG	dieren	klankgroepenwoord	=twee		tweetekenklank
+umPExsovsP	draak	hakwoord			hakwoord-mmkm
+bMwNBRrGrU	hoest	hakwoord			hakwoord-mkmm
+jV5pz8TW1P	welp	speciaal-hakwoord			hakwoord-mkmm
+8Tr3FNu7YF	strop	hakwoord			hakwoord-mmmkm
+oq5vjgrSB3	krijst	hakwoord		ei-ij	hakwoord-mmkmm
+nnuWUfx51s	perst	hakwoord			hakwoord-mkmmm
+LKIfI56ADt	stampt	hakwoord			hakwoord-mmkmmm
+qusorO7dgc	langs	zingwoord
+WVhGuCffYc	opdracht	luchtwoord
+APeUt0CgmG	links	plankwoord
+FCQtU5XkNM	zweer	eer-oor-eur-woord
+05SWCIsXkb	taaie	aai-ooi-oei-woord
+tNT2HssCAW	nieuwer	eeuw-ieuw-woord
+SpSMwGTxWD	grind	langermaakwoord
+l2q0HKoSBd	dichtritsen	samenstelling	dicht+ritsen
+jDMd3DWVqT	leiding	ei-ij
+axBX3ELErG	Marieke	klankgroepenwoord			twee-klankgroepen
+3NYJTWfiJq	overtuiging	zingwoord		klankgroepenwoord	meer-categorieen
+ecbhaiRBrs	overgeven	samenstelling	over+geven	klankgroepenwoord	meer-categorieen
+TraLqrpvpt	gebakje	verkleinwoord
+IIzmAq3owP	glibberig	achtervoegsel
+9ZZt6WfeyA	deksel	klankgroepenwoord	=mede		medeklinker
+AlZJDfX8eu	kanarie	klankgroepenwoord	=lang		a-lijst
+goIiHzbHfL	panda	klankgroepenwoord	=lang		eind-lange-klank
+k1xVOqrd4w	schateren	eren-enen-elen
+0E3cKCejM4	bon	hakwoord			hakwoord-mkm
+aurezD9epJ	geslacht	voorvoegsel
+DdoDKqu5fP	brommen	klankgroepenwoord	=kort		korte-klank
+V11VP0MOr7	dalen	klankgroepenwoord	=lang		lange-klank
+XlW9p0Ii3Z	drijven	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+G95pqHRbun	draf	hakwoord			hakwoord-mmkm
+lUWXkqJgk3	huilt	hakwoord			hakwoord-mkmm
+oe8lA5UZYj	verf	speciaal-hakwoord			hakwoord-mkmm
+rH95VzKjgR	struik	hakwoord			hakwoord-mmmkm
+kE9z9CeYxp	kwart	hakwoord			hakwoord-mmkmm
+18UmY5RyPY	poetst	hakwoord			hakwoord-mkmmm
+uOsLKnZStt	stompt	hakwoord			hakwoord-mmkmmm
+C3BqRmcHFr	langst	zingwoord
+XWiNHoGmwW	optocht	luchtwoord
+yZC5s3wb0P	linksaf	plankwoord
+BOmTaBCSlQ	boor	eer-oor-eur-woord
+Q7yA9ohlBi	vlaaien	aai-ooi-oei-woord
+1EV1l9qeTt	schreeuwen	eeuw-ieuw-woord
+OYO1nfwL7I	grond	langermaakwoord
+WxFqEOuu4L	dienblad	samenstelling	dien+blad
+3uxF2vHklb	marsepein	ei-ij
+zvSjyZ4ETe	markeren	klankgroepenwoord			twee-klankgroepen
+5ma6nNtpBx	volgeling	zingwoord		klankgroepenwoord	meer-categorieen
+rZNdE3psnC	overleggen	samenstelling	over+leggen	klankgroepenwoord	meer-categorieen
+N6e6kFkFpN	gedichtje	verkleinwoord
+0HNmVEOf9Z	grappig	achtervoegsel
+ByCCADBtVk	dempen	klankgroepenwoord	=mede		medeklinker
+Db4tp6GX7p	kanon	klankgroepenwoord	=lang		a-lijst
+EUesqWIKeU	pasta	klankgroepenwoord	=lang		eind-lange-klank
+hUXSeguYLX	schilderen	eren-enen-elen
+4vwR8rfArb	boog	hakwoord			hakwoord-mkm
+HSn1Dppgtj	gesneden	voorvoegsel
+3h0SPBJuOs	brommer	klankgroepenwoord	=kort		korte-klank
+J65JnqGuO5	dame	klankgroepenwoord	=lang		lange-klank
+aAIsq0bRZj	druipen	klankgroepenwoord	=twee		tweetekenklank
+Vh6MXY8fJ9	dreun	hakwoord			hakwoord-mmkm
+Xv4MpznrsD	huurt	hakwoord			hakwoord-mkmm
+2aWizGO2oj	durf	speciaal-hakwoord			hakwoord-mkmm
+iY0po2LWhJ	plaats	hakwoord			hakwoord-mmkmm
+bQzLYG96gJ	pompt	hakwoord			hakwoord-mkmmm
+vTcbYWD6UR	tjilpt	hakwoord			hakwoord-mmkmmm
+ZdNgR2cOZQ	langzaam	zingwoord
+YdX0P3SRlE	plicht	luchtwoord
+DqoX3P1tEv	mank	plankwoord
+oIpWFm0OcB	door	eer-oor-eur-woord
+jzxNVm2NRm	waaien	aai-ooi-oei-woord
+5G0UEEQFsu	sneeuwen	eeuw-ieuw-woord
+Eda6dWiODv	hard	langermaakwoord
+iIe7VSwoq5	dierenarts	samenstelling	dieren+arts
+O2wU1npv8e	mei	ei-ij
+4J1uPFRiuG	melodie	klankgroepenwoord			twee-klankgroepen
+O78nnM0uil	waardering	zingwoord		klankgroepenwoord	meer-categorieen
+tKUo6kRIiK	overmorgen	samenstelling	over+morgen	klankgroepenwoord	meer-categorieen
+Yjg45qqxWn	gerechtje	verkleinwoord
+7AM2CEIH0i	griezelig	achtervoegsel
+xzN9MganuR	diepte	klankgroepenwoord	=mede		medeklinker
+M2t311OHTV	kapel	klankgroepenwoord	=lang		a-lijst
+RKrKzIWT4O	pinda	klankgroepenwoord	=lang		eind-lange-klank
+L7BwiT2S9W	schitteren	eren-enen-elen
+3O71sDbJtK	boom	hakwoord			hakwoord-mkm
+pVXEdKzLli	gesprek	voorvoegsel
+WARmkqTxv0	bruggen	klankgroepenwoord	=kort		korte-klank
+mTowb91TiF	degen	klankgroepenwoord	=lang		lange-klank
+sZiRVTkq5g	druiven	klankgroepenwoord	=twee		tweetekenklank
+Kmyugobquz	drijf	hakwoord			hakwoord-mmkm
+RTmmNnaBYa	kaars	hakwoord			hakwoord-mkmm
+wpB2FKTLb8	scherf	speciaal-hakwoord			hakwoord-mkmm
+xjXxCw2hS9	plons	hakwoord			hakwoord-mmkmm
+zDahmg8gm6	raspt	hakwoord			hakwoord-mkmmm
+2xwzSvJdGc	vlugst	hakwoord			hakwoord-mmkmmm
+W0GCs6yHHm	meng	zingwoord
+ylnXGTw7Kv	pracht	luchtwoord
+tSnIhso3Du	pink	plankwoord
+haqH0vipbv	goor	eer-oor-eur-woord
+z4eRpzSry2	waaier	aai-ooi-oei-woord
+HYiOfivbOB	spreeuwen	eeuw-ieuw-woord
+qTBTuR3nhH	held	langermaakwoord
+fZE6cw6thR	dierenpark	samenstelling	dieren+park
+hORhNYEKIm	meid	ei-ij
+ttijyENGIM	metropool	klankgroepenwoord			twee-klankgroepen
+TsdDphzy5U	overschrijven	samenstelling	over+schrijven	ei-ij	meer-categorieen
+SZTSaRmwQy	grapje	verkleinwoord
+wjgkIxz7uG	grillig	achtervoegsel
+j2ANTGcZyc	dierbaar	klankgroepenwoord	=mede		medeklinker
+gcF95eMBkS	karate	klankgroepenwoord	=lang		a-lijst
+7KSl4m1GnZ	salto	klankgroepenwoord	=lang		eind-lange-klank
+iq1MTmd5fM	sidderen	eren-enen-elen
+BXncjkMbXl	boon	hakwoord			hakwoord-mkm
+FwSHpS26Th	gesprongen	voorvoegsel
+tBCwwgcftj	brullen	klankgroepenwoord	=kort		korte-klank
+ln6WdVUJeO	deken	klankgroepenwoord	=lang		lange-klank
+d4Ijp16UZE	duiken	klankgroepenwoord	=twee		tweetekenklank
+yIKFYtmXfX	droeg	hakwoord			hakwoord-mmkm
+bwrUu2ZjTm	kaats	hakwoord			hakwoord-mkmm
+EYanv1ktN8	berg	speciaal-hakwoord			hakwoord-mkmm
+pX79Lp7kqe	prikt	hakwoord			hakwoord-mmkmm
+PJK5JAE71Y	schampt	hakwoord			hakwoord-mkmmm
+zk86FpOg90	vroegst	hakwoord			hakwoord-mmkmmm
+tCo9BNwkLC	mengt	zingwoord
+kFVRmZrC6v	recht	luchtwoord
+m6Y4ygGmQp	plank	plankwoord
+DoMVJRgxAs	hoor	eer-oor-eur-woord
+yT96beYvdY	zaaien	aai-ooi-oei-woord
+A37rWUjWxj	hemd	langermaakwoord
+Pa9mgFKRyp	dierenwinkel	samenstelling	dieren+winkel
+95KWgekitI	meisje	ei-ij		verkleinwoord
+gi0FTKR4N1	negatief	klankgroepenwoord			twee-klankgroepen
+fh2wLSbgBD	oversteken	samenstelling	over+steken	klankgroepenwoord	meer-categorieen
+tbokJUpl1V	groepje	verkleinwoord
+AtwWmKUYbS	grondig	achtervoegsel
+3oGRi2QtRL	dokter	klankgroepenwoord	=mede		medeklinker
+bILkyyXqTD	karavaan	klankgroepenwoord	=lang		a-lijst
+XuWjOK8ru6	schema	klankgroepenwoord	=lang		eind-lange-klank
+aTLq8bqsQM	slingeren	eren-enen-elen
+KwlYYImfBe	boos	hakwoord			hakwoord-mkm
+rpEvtMjvIR	gesteun	voorvoegsel
+EUk0HOfefU	bukken	klankgroepenwoord	=kort		korte-klank
+cuC3KvHAAb	delen	klankgroepenwoord	=lang		lange-klank
+VmcJkw6rRD	duiker	klankgroepenwoord	=twee		tweetekenklank
+x0yaodUtDn	droog	hakwoord			hakwoord-mmkm
+lDy6ZE7cxA	kamp	hakwoord			hakwoord-mkmm
+x0e6o9S4cP	zorg	speciaal-hakwoord			hakwoord-mkmm
+UFOtM6E4XQ	prins	hakwoord			hakwoord-mmkmm
+BEXKcUE5PY	schoonst	hakwoord			hakwoord-mkmmm
+4794u37Vko	zwaarst	hakwoord			hakwoord-mmkmmm
+mt3WaXJlFO	ping	zingwoord
+G15mtnGVvS	rechtop	luchtwoord
+KHwTfHdydp	rank	plankwoord
+0le7UHBqpR	hoort	eer-oor-eur-woord
+NQV8KWb3an	zwaaien	aai-ooi-oei-woord
+SGQixwuiDY	hoed	langermaakwoord
+vjRQ5S3gRd	dijkdoorbraken	samenstelling	dijk+doorbraken
+2U8ztYhel3	neiging	ei-ij
+hceNuRcbw9	nomaden	klankgroepenwoord			twee-klankgroepen
+ryF6qKknyK	overtrekken	samenstelling	over+trekken	klankgroepenwoord	meer-categorieen
+THFzDmQtla	handje	verkleinwoord
+T18jfJdTrw	handig	achtervoegsel
+qyldYq6wnK	dolfijn	klankgroepenwoord	=mede		medeklinker
+JqgYSNd5Mz	katoen	klankgroepenwoord	=lang		a-lijst
+EUKtpzM6B1	sla	klankgroepenwoord	=lang		eind-lange-klank
+CDbBx8JMdJ	slenteren	eren-enen-elen
+8aquTwSKTR	bos	hakwoord			hakwoord-mkm
+cCTzSxWsrG	gestoei	voorvoegsel
+1tnm11WO7V	bussen	klankgroepenwoord	=kort		korte-klank
+ErjHTb5otV	doden	klankgroepenwoord	=lang		lange-klank
+IO21ktZV1W	duimen	klankgroepenwoord	=twee		tweetekenklank
+moc4KrUhpl	droom	hakwoord			hakwoord-mmkm
+PFRY2h0mgs	kans	hakwoord			hakwoord-mkmm
+J32siWIMuW	berk	speciaal-hakwoord			hakwoord-mkmm
+LGkl9hP4MK	proeft	hakwoord			hakwoord-mmkmm
+siBRfQHms1	sipst	hakwoord			hakwoord-mkmmm
+LlAyO6yNQ8	zwerft	hakwoord			hakwoord-mmkmmm
+uRb9mHKffB	pong	zingwoord
+RV32v2JvhZ	rechts	luchtwoord
+cVPi6Y6iRN	schenk	plankwoord
+X7750SDabT	koor	eer-oor-eur-woord
+tIw60R1a3P	aaien	aai-ooi-oei-woord
+8MLhDBiF5X	hond	langermaakwoord
+lkStLTWVLd	doelpunt	samenstelling	doel+punt
+FFpIaX0YDh	overeind	ei-ij
+ot2zVtJ2Dy	notaris	klankgroepenwoord			twee-klankgroepen
+U9qzpJQdQk	randstad	samenstelling	rand+stad	langermaakwoord	meer-categorieen
+dxIlnHthIu	harkje	verkleinwoord
+qnURLHxspT	harig	achtervoegsel
+H7sgURrrAE	dolken	klankgroepenwoord	=mede		medeklinker
+dZt6qdHsgs	kazerne	klankgroepenwoord	=lang		a-lijst
+TeTR3QSOIn	sta	klankgroepenwoord	=lang		eind-lange-klank
+efFPYRZ8Uq	snotteren	eren-enen-elen
+O9oCRD4jVf	bouw	hakwoord			hakwoord-mkm
+vgRzwXE4V2	getallen	voorvoegsel
+keiQksqWGn	dapper	klankgroepenwoord	=kort		korte-klank
+7isMvW39Em	draden	klankgroepenwoord	=lang		lange-klank
+rMuJoKQfU2	duiven	klankgroepenwoord	=twee		tweetekenklank
+IsF3wl73Z2	drop	hakwoord			hakwoord-mmkm
+Mk07ZAp4PZ	kast	hakwoord			hakwoord-mkmm
+jFrhbBNqqP	hark	speciaal-hakwoord			hakwoord-mkmm
+rhclubdk4o	schraapt	hakwoord			hakwoord-mmkmm
+VdIA6x34tt	tekst	hakwoord		langermaakwoord	hakwoord-mkmmm
+VlY3vGVIAe	zwermt	hakwoord			hakwoord-mmkmmm
+CDeD0P1E2k	rang	zingwoord
+P4dlmWI712	rechtsaf	luchtwoord
+zdxzUYeWWS	schenkt	plankwoord
+dPEnhEO5Hl	koorts	eer-oor-eur-woord
+43Gh5OWd1d	baaien	aai-ooi-oei-woord
+qmJidCsNyM	jeugd	langermaakwoord
+xMY53WhYNs	donkergroen	samenstelling	donker+groen
+PQ78aQny9q	paleis	ei-ij		klankgroepenwoord
+WN54pcl1qE	noteren	klankgroepenwoord			twee-klankgroepen
+eOqKy1SsNZ	rondvaart	samenstelling	rond+vaart	langermaakwoord	meer-categorieen
+C1NZWcVI8B	harnasje	verkleinwoord
+GKY8w7ITot	heftig	achtervoegsel
+6xTja19rf7	dorpen	klankgroepenwoord	=mede		medeklinker
+q7VWpWnKKl	lakei	klankgroepenwoord	=lang		a-lijst
+q7turnpKi6	stro	klankgroepenwoord	=lang		eind-lange-klank
+pilNgtHFFM	spetteren	eren-enen-elen
+E4uoWA94p8	buik	hakwoord			hakwoord-mkm
+pCEmvHdv84	gevaarlijk	voorvoegsel		achtervoegsel
+PQugQM4dQf	dekken	klankgroepenwoord	=kort		korte-klank
+pKB7ic3YIs	dragen	klankgroepenwoord	=lang		lange-klank
+T6b5PicfPB	eieren	klankgroepenwoord	=twee	eren-enen-elen	tweetekenklank
+iIU8nQAHui	druif	hakwoord			hakwoord-mmkm
+lgrvs1Zyv9	kauwt	hakwoord			hakwoord-mkmm
+4iAr0tHy7U	hurk	speciaal-hakwoord			hakwoord-mkmm
+kkgDDOwsgK	schrikt	hakwoord			hakwoord-mmkmm
+PnvKvlL3rn	vaakst	hakwoord		langermaakwoord	hakwoord-mkmmm
+fAuzG7TOHG	ring	zingwoord
+wd2fnShSU1	slecht	luchtwoord
+mhmFdGG9Pn	schonk	plankwoord
+lDpMCMLdyD	oor	eer-oor-eur-woord
+IUIwLhhQSP	draaien	aai-ooi-oei-woord
+XMSu39btW4	jood	langermaakwoord
+OXyUpW0Udo	doolhof	samenstelling	dool+hof
+zeXQ5tHV65	peinzen	ei-ij		klankgroepenwoord
+h3JmWH1pLU	november	klankgroepenwoord			twee-klankgroepen
+yfVUpebazv	rustgevend	samenstelling	rust+gevend	langermaakwoord	meer-categorieen
+nMa2AiQHBc	hartje	verkleinwoord
+fmKN3mKRwq	hevig	achtervoegsel
+eC8j5VustN	drempel	klankgroepenwoord	=mede		medeklinker
+3aXAAAQwnI	lawaai	klankgroepenwoord	=lang		a-lijst
+JrwqJyJ2FL	tempo	klankgroepenwoord	=lang		eind-lange-klank
+F21vSgDVxH	steigeren	eren-enen-elen
+xwI3UqM6ik	buil	hakwoord			hakwoord-mkm
+XTga8j1iiH	geval	voorvoegsel
+BdtgVLxzUO	dobber	klankgroepenwoord	=kort		korte-klank
+DHQnPl7IXz	drogen	klankgroepenwoord	=lang		lange-klank
+bgsAmaZGJs	eigen	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+lI1PQZmP37	druk	hakwoord			hakwoord-mmkm
+XZpC3nVsvc	kers	hakwoord			hakwoord-mkmm
+lnpTxsO6wq	jurk	speciaal-hakwoord			hakwoord-mkmm
+tk1aEpT4qz	schrijft	hakwoord		ei-ij	hakwoord-mmkmm
+hTzoJ91KKX	verst	hakwoord		langermaakwoord	hakwoord-mkmmm
+siORQpTn06	slang	zingwoord
+s6UM2u0aCS	specht	luchtwoord
+cqfQy5VlYb	slank	plankwoord
+OTgrTfdJzy	oorzaak	eer-oor-eur-woord
+cRNUXOuKBX	fraaie	aai-ooi-oei-woord
+IKNSiqBZFs	kind	langermaakwoord
+B4dLGOEfZ2	draaideur	samenstelling	draai+deur
+lc2qxfURO1	pleister	ei-ij		klankgroepenwoord
+oOCuU6y2CA	ontsteking	klankgroepenwoord			twee-klankgroepen
+nKBW7ddPaE	springtouwtje	samenstelling	spring+touwtje	verkleinwoord	meer-categorieen
+xkifv8GpBt	hoedje	verkleinwoord
+oiO5AilK2M	hongerig	achtervoegsel
+NzlWrJO0JH	drukte	klankgroepenwoord	=mede		medeklinker
+MFCo2tdOxg	mama	klankgroepenwoord	=lang		a-lijst
+pzxuOlmHmT	vla	klankgroepenwoord	=lang		eind-lange-klank
+XCrLZFB8C4	stotteren	eren-enen-elen
+O0dx0I52uD	buis	hakwoord			hakwoord-mkm
+zWRHwcWsn6	gevallen	voorvoegsel
+ccTBLC4ndf	drukken	klankgroepenwoord	=kort		korte-klank
+Ybg37UVU8d	dromen	klankgroepenwoord	=lang		lange-klank
+ifC3wM3MO1	eikel	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+c6O0SyHUGx	drum	hakwoord			hakwoord-mmkm
+C24YG4lU9A	koets	hakwoord			hakwoord-mkmm
+n1hKe7hozk	kerk	speciaal-hakwoord			hakwoord-mkmm
+pCzBnVtNX8	slaapt	hakwoord			hakwoord-mmkmm
+bKQfp3BstC	vorst	hakwoord			hakwoord-mkmmm
+xCZtomElD2	spring	zingwoord
+7o1bqdjrLT	sticht	luchtwoord
+MUxlO51DjV	stank	plankwoord
+Lquh2FidJf	poort	eer-oor-eur-woord		langermaakwoord
+fYEkWjIAV1	haaien	aai-ooi-oei-woord
+Pbwi5wIcD2	koord	langermaakwoord
+60EVpTLfGc	drijfnat	samenstelling	drijf+nat
+ytICyZkTUp	pleiten	ei-ij
+Qqb8fWX3UP	opereren	klankgroepenwoord			twee-klankgroepen
+Ngt5ej6tkt	stoeptegel	samenstelling	stoep+tegel	klankgroepenwoord	meer-categorieen
+8jrB5NoYat	hokje	verkleinwoord
+YQFjPxnPUo	humeurig	achtervoegsel
+2PmLOgP52O	duister	klankgroepenwoord	=mede		medeklinker
+yeVAtdwS0w	manier	klankgroepenwoord	=lang		a-lijst
+nM0GwZJces	vlo	klankgroepenwoord	=lang		eind-lange-klank
+5UBhTWajLL	timmeren	eren-enen-elen
+XoBClT4wBV	buk	hakwoord			hakwoord-mkm
+J4tyZIsz6l	gevat	voorvoegsel
+YJZrvEJRu2	drummen	klankgroepenwoord	=kort		korte-klank
+qNMdrMQYlq	duren	klankgroepenwoord	=lang		lange-klank
+AvQB8ZOYiy	eikels	klankgroepenwoord	=twee		tweetekenklank
+vY64RCk0jJ	drup	hakwoord			hakwoord-mmkm
+fJqv4pL2eM	kust	hakwoord			hakwoord-mkmm
+CLp5o6GtEP	kurk	speciaal-hakwoord			hakwoord-mkmm
+JPiVTDnUyu	smaakt	hakwoord			hakwoord-mmkmm
+FLTnhA6ylc	wenst	hakwoord			hakwoord-mkmmm
+tMwqakdiin	springt	zingwoord
+YWCpy9bh5S	tocht	luchtwoord
+Sm79Iyf3Hj	stink	plankwoord
+Tg1psASP3Z	schoor	eer-oor-eur-woord
+0iPzBCx7so	kraaien	aai-ooi-oei-woord
+FxER2QRdlQ	koud	langermaakwoord
+7TjbgFsnKZ	drinkfles	samenstelling	drink+fles
+BOfvWQknDm	prei	ei-ij
+lz3uCdJOZ1	oranje	klankgroepenwoord			twee-klankgroepen
+WxHfltQ8Oc	supermodern	samenstelling	super+modern	klankgroepenwoord	meer-categorieen
+9nL2cuxUQN	huisje	verkleinwoord
+7D757cNN5Y	ijverig	achtervoegsel
+GolHZHCeDZ	dumpen	klankgroepenwoord	=mede		medeklinker
+qYJekoVVuu	matras	klankgroepenwoord	=lang		a-lijst
+PcFuIIiKsx	zebra	klankgroepenwoord	=lang		eind-lange-klank
+0WgXClGfON	toeteren	eren-enen-elen
+vcNBSlRD4a	bus	hakwoord			hakwoord-mkm
+IhwhZgTqlx	gevecht	voorvoegsel
+jjO4V202Ns	drummer	klankgroepenwoord	=kort		korte-klank
+pyYHej1WeV	egaal	klankgroepenwoord	=lang		lange-klank
+jcFYdLYjyY	fluiten	klankgroepenwoord	=twee		tweetekenklank
+7Ol05uruO4	dweil	hakwoord			hakwoord-mmkm
+iMqEOo6waw	laars	hakwoord			hakwoord-mkmm
+BDolonxlFe	merk	speciaal-hakwoord			hakwoord-mkmm
+vh6qq3QHV7	snapt	hakwoord			hakwoord-mmkmm
+qz857mu9qF	winst	hakwoord			hakwoord-mkmmm
+3vrOiWEu8V	sprong	zingwoord
+4JQZ2VG0Kf	uitzicht	luchtwoord
+g8xvY4h8I0	stinkt	plankwoord
+4nJaWpDV41	smoor	eer-oor-eur-woord
+8InjIYHfSG	maaier	aai-ooi-oei-woord
+thWh5XVg1k	kwaad	langermaakwoord
+rKkb3YQunY	dromenland	samenstelling	dromen+land
+AqKB6144i2	scheiding	ei-ij
+ynEFGdEDMY	pantoffel	klankgroepenwoord			twee-klankgroepen
+5aYi6NHrX2	tegenkomen	samenstelling	tegen+komen	klankgroepenwoord	meer-categorieen
+q7N3k2FaNg	ijsje	verkleinwoord
+BY9tVq17K7	jarig	achtervoegsel
+1WwktKXBJz	durven	klankgroepenwoord	=mede		medeklinker
+7GL0wxkTT1	matrozen	klankgroepenwoord	=lang		a-lijst
+dUCj7qhe38	zo	klankgroepenwoord	=lang		eind-lange-klank
+deWtjPJz2K	vliegeren	eren-enen-elen
+E1eJ4JYwTj	buur	hakwoord			hakwoord-mkm
+YpTUQrL6oe	gevoel	voorvoegsel
+KStzUEJ3Da	druppel	klankgroepenwoord	=kort		korte-klank
+rq7hCvqEWQ	emoe	klankgroepenwoord	=lang		lange-klank
+xdVdUZlvjC	geulen	klankgroepenwoord	=twee		tweetekenklank
+LeegWV8E9F	flauw	hakwoord		au-ou	hakwoord-mmkm
+lVkhk3Lgdt	lamp	hakwoord			hakwoord-mkmm
+kGP7f7UERR	park	speciaal-hakwoord			hakwoord-mkmm
+Z5FhzE5lOt	spits	hakwoord			hakwoord-mmkmm
+YjUEiK2XYO	zelfs	hakwoord			hakwoord-mkmmm
+ZUTCEbrgSm	stang	zingwoord
+64VH4h6EZ6	vacht	luchtwoord
+VRRmi0BEt4	stronk	plankwoord
+mo2UCLmnQf	spoor	eer-oor-eur-woord
+W6E9aZrujh	naaien	aai-ooi-oei-woord
+yRH4BHbfkp	land	langermaakwoord
+WxVsvKIfn0	dunschiller	samenstelling	dun+schiller
+ADTKlHraID	scheidsrechter	ei-ij
+wM1jmuNyyy	paraplu	klankgroepenwoord			twee-klankgroepen
+lnYzAppDxp	tegenover	samenstelling	tegen+over	klankgroepenwoord	meer-categorieen
+STJ4Wd61cZ	jasje	verkleinwoord
+LTDnDdPXef	jeugdig	achtervoegsel
+6hBX90rhiS	eenden	klankgroepenwoord	=mede		medeklinker
+nUrUCXDQca	natuur	klankgroepenwoord	=lang		a-lijst
+kilxWbr1Oc	wapperen	eren-enen-elen
+bxcQiklE4g	dag	hakwoord			hakwoord-mkm
+RpUtctxFbv	gevoelig	voorvoegsel		achtervoegsel
+3qhluikAjA	dubbel	klankgroepenwoord	=kort		korte-klank
+PDHyfceZzj	enorm	klankgroepenwoord	=lang		lange-klank
+BNzQM0yoXq	gieren	klankgroepenwoord	=twee		tweetekenklank
+vmwcpq7RN6	fles	hakwoord			hakwoord-mmkm
+sx9KwlfYsi	leeft	hakwoord			hakwoord-mkmm
+MbGeLa8AZO	perk	speciaal-hakwoord			hakwoord-mkmm
+LgA17i27xy	stipt	hakwoord			hakwoord-mmkmm
+zXGC9y2CCt	golft	hakwoord			hakwoord-mkmmm
+xKdXF1egpg	streng	zingwoord
+idyoNo88dW	vecht	luchtwoord
+OaqHXWZicj	vink	plankwoord
+6oOK6Ei2p6	stoor	eer-oor-eur-woord
+UgLjpIyKnq	dooi	aai-ooi-oei-woord
+VNQMnsyPy7	lid	langermaakwoord
+18fKO86mSH	duiventil	samenstelling	duiven+til
+3fPvpzMBBX	scheikunde	ei-ij
+IEUVBzOhDd	parasol	klankgroepenwoord			twee-klankgroepen
+BknEHsiJXW	tegenspreken	samenstelling	tegen+spreken	klankgroepenwoord	meer-categorieen
+7nTKoOcY9A	kaarsjes	verkleinwoord
+m5FeQpEuIz	kattig	achtervoegsel
+OeaKpjgFMj	einde	klankgroepenwoord	=mede		medeklinker
+jRR5DhMX6i	papa	klankgroepenwoord	=lang		a-lijst
+kONErJf8l8	zuiveren	eren-enen-elen
+bA2wVm20RT	dak	hakwoord			hakwoord-mkm
+9dxP8lwoTI	gevolg	voorvoegsel
+uIOzOmUscE	emmer	klankgroepenwoord	=kort		korte-klank
+PoI9xB8rcB	Erik	klankgroepenwoord	=lang		lange-klank
+Gc7Epgp51p	gieten	klankgroepenwoord	=twee		tweetekenklank
+8To7WZrzfB	fluit	hakwoord			hakwoord-mmkm
+tWtLnNJLZj	legt	hakwoord			hakwoord-mkmm
+9FBaGkmpUx	vork	speciaal-hakwoord			hakwoord-mkmm
+uytEPK9jAB	stoomt	hakwoord			hakwoord-mmkmm
+EnO9LmLLf0	harkt	hakwoord			hakwoord-mkmmm
+p40yNDHspm	tang	zingwoord
+zwU4kRFTso	vlecht	luchtwoord
+KlpoU3itWe	vonk	plankwoord
+QeZzl2ETtR	voor	eer-oor-eur-woord
+1cx7R8IEXd	dooit	aai-ooi-oei-woord
+SHqdQnGyv2	lied	langermaakwoord
+qkggWujRFt	duizendpoot	samenstelling	duizend+poot
+kwMWr5p6L5	seizoen	ei-ij
+m25CzAlgJO	parkeren	klankgroepenwoord			twee-klankgroepen
+I5Exrtq2VB	tegensputteren	samenstelling	tegen+sputteren	eren-enen-elen	meer-categorieen
+D1UQkgBlqH	kadetje	verkleinwoord
+ptPC6BYFph	keurig	achtervoegsel
+kK4v5FxdsG	ekster	klankgroepenwoord	=mede		medeklinker
+dGCAfB9fPZ	papier	klankgroepenwoord	=lang		a-lijst
+VRDE1X8l1M	hersenen	eren-enen-elen
+qTyYxOkFCc	dal	hakwoord			hakwoord-mkm
+7wABXRrKdz	gevonden	voorvoegsel
+28oyxJF2am	flessen	klankgroepenwoord	=kort		korte-klank
+oCKsonsr2P	eten	klankgroepenwoord	=lang		lange-klank
+LWHG6jyQxj	gieter	klankgroepenwoord	=twee		tweetekenklank
+TnmqXfL4lu	fris	hakwoord			hakwoord-mmkm
+9vIqAZk21O	liefs	hakwoord			hakwoord-mkmm
+Ls9WSTl2tD	werk	speciaal-hakwoord			hakwoord-mkmm
+vqvWsKnRo0	stopt	hakwoord			hakwoord-mmkmm
+8vTKCeQXee	helft	hakwoord		langermaakwoord	hakwoord-mkmmm
+CRQst9KhIF	tong	zingwoord
+O97UTPy0D4	vlucht	luchtwoord
+W2NRTAET08	wenkt	plankwoord
+HbgkNEYBm0	beurs	eer-oor-eur-woord
+sM2XjjdfNb	fooi	aai-ooi-oei-woord
+ltkx6oWslq	luid	langermaakwoord
+bt0VgvtWo6	dwarsfluit	samenstelling	dwars+fluit
+MZsgILP3qS	sprei	ei-ij
+FeRQdvByfT	passeren	klankgroepenwoord			twee-klankgroepen
+a13mcAuV0m	tegenstander	samenstelling	tegen+stander	klankgroepenwoord	meer-categorieen
+LMRK39ViCg	kastje	verkleinwoord
+3gg1W0twZh	kleurig	achtervoegsel
+zQCmHAk9i1	elkaar	klankgroepenwoord	=mede		medeklinker
+qhC7cQaQOD	paniek	klankgroepenwoord	=lang		a-lijst
+ob1IQvyQjw	oefenen	eren-enen-elen
+qbIfGwK1Ej	dam	hakwoord			hakwoord-mkm
+WEI9OVPhw8	gewas	voorvoegsel
+rdCC22Y8jV	fokken	klankgroepenwoord	=kort		korte-klank
+igVvd2RGNJ	ezel	klankgroepenwoord	=lang		lange-klank
+SnGOE1lkaa	glijden	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+N6maAP40Mj	glas	hakwoord			hakwoord-mmkm
+Mgy9dSlWpz	liegt	hakwoord			hakwoord-mkmm
+M7HABJkJ5g	zegt	speciaal-hakwoord			hakwoord-mkmm
+bwXCFRvfSo	trekt	hakwoord			hakwoord-mmkmm
+WXBLBigHKm	helpt	hakwoord			hakwoord-mkmmm
+Fuctobvusw	tring	zingwoord
+ydRQA5Wtmy	vocht	luchtwoord
+6F3am6uFXh	zink	plankwoord
+r671VVVmFm	beurt	eer-oor-eur-woord		langermaakwoord
+Es1rtPOOJm	gooi	aai-ooi-oei-woord
+g38Z25K5VV	maand	langermaakwoord
+A5sBKXznnd	eendenkooi	samenstelling	eenden+kooi
+ANQcgm2SUD	spreiden	ei-ij
+qb2uEW81A9	pauzeren	klankgroepenwoord			twee-klankgroepen
+Vefbaw5D98	gisteravond	samenstelling	gister+avond	langermaakwoord	meer-categorieen
+kYNgSYtAox	kistje	verkleinwoord
+RxBqmXlcWW	kleverig	achtervoegsel
+Gngj5TNT1m	erger	klankgroepenwoord	=mede		medeklinker
+nt2WSDD3dt	patat	klankgroepenwoord	=lang		a-lijst
+5m75b488uf	regenen	eren-enen-elen
+0MS7X3TnBC	dan	hakwoord			hakwoord-mkm
+TVLYwbYpzd	geweer	voorvoegsel
+XMz5yE4k59	foppen	klankgroepenwoord	=kort		korte-klank
+jcMrSis0Lx	fabel	klankgroepenwoord	=lang		lange-klank
+GxHMrrFtLg	griezels	klankgroepenwoord	=twee		tweetekenklank
+8OxJ73Ueh5	gleuf	hakwoord			hakwoord-mmkm
+bgNijt9wq1	ligt	hakwoord			hakwoord-mkmm
+FDFKmom0AS	zerk	speciaal-hakwoord			hakwoord-mkmm
+dYhHZDSDvG	trots	hakwoord			hakwoord-mmkmm
+NcNaXoL3en	markt	hakwoord		langermaakwoord	hakwoord-mkmmm
+vzSxPGZgPj	vang	zingwoord
+qKELVz5mNp	vracht	luchtwoord
+e3GKeZFkId	zinkt	plankwoord
+BRHwQTbFI7	deur	eer-oor-eur-woord
+S2gR5z2WSp	gooit	aai-ooi-oei-woord
+7Z7HyCIdHl	mand	langermaakwoord
+c93kfxdVD0	eeuwenlang	samenstelling	eeuwen+lang
+aZFqzIatuk	steiger	ei-ij
+37vJroTytr	personen	klankgroepenwoord			twee-klankgroepen
+HxDe1TlwaY	hulpzoekend	samenstelling	hulp+zoekend	langermaakwoord	meer-categorieen
+sW4wQWSsx8	kliekje	verkleinwoord
+B2kwK8F3MU	knapperig	achtervoegsel
+7uEXVilExp	erven	klankgroepenwoord	=mede		medeklinker
+IM8lNelvhH	planeten	klankgroepenwoord	=lang		a-lijst
+wVhslvwXFp	rekenen	eren-enen-elen
+Cw553XK2Rc	das	hakwoord			hakwoord-mkm
+bPi8OwtFRd	geweldig	voorvoegsel		achtervoegsel
+w6mIKtHaA2	fossiel	klankgroepenwoord	=kort		korte-klank
+5CzoUB0RRk	gele	klankgroepenwoord	=lang		lange-klank
+H0aD4Zcfqj	grijpen	klankgroepenwoord	=twee		tweetekenklank
+47UWxwH8pB	gluur	hakwoord			hakwoord-mmkm
+DSVdtKOWVl	likt	hakwoord			hakwoord-mkmm
+JKqOJcJAJF	berm	speciaal-hakwoord			hakwoord-mkmm
+viJBOE8zwY	vliegt	hakwoord			hakwoord-mmkmm
+dmVPigeAQM	melkt	hakwoord			hakwoord-mkmmm
+ljWfkRjWOB	vangt	zingwoord
+rbXTJVnnzh	vrucht	luchtwoord
+7FxibBoftd	zonk	plankwoord
+apjcx7nm3f	geur	eer-oor-eur-woord
+b0lJGIeous	hooi	aai-ooi-oei-woord
+TKtXHPDZNM	moed	langermaakwoord
+9lmfxEdcpO	eeuwenoud	samenstelling	eeuwen+oud
+jxXBogUUue	terrein	ei-ij
+s76FEWakWb	presteren	klankgroepenwoord			twee-klankgroepen
+dm4W0SEozP	knutseldoosje	samenstelling	knutsel+doosje	verkleinwoord	meer-categorieen
+5dFwQXcpyy	klusje	verkleinwoord
+ULuBo1bGBb	knorrig	achtervoegsel
+6vamQmZWci	fietsen	klankgroepenwoord	=mede		medeklinker
+HwuxadPvSz	rabarber	klankgroepenwoord	=lang		a-lijst
+oZhtzdNpBn	tekenen	eren-enen-elen
+B4Gy6QJwYA	dauw	hakwoord		au-ou	hakwoord-mkm
+oJAfwdxUM1	gewicht	voorvoegsel
+rvj8jBrU84	frisse	klankgroepenwoord	=kort		korte-klank
+G7TwXWBxMn	geven	klankgroepenwoord	=lang		lange-klank
+YerEUqJAn9	groener	klankgroepenwoord	=twee		tweetekenklank
+7lKjTNZPop	graag	hakwoord			hakwoord-mmkm
+3HvAXyzcer	maakt	hakwoord			hakwoord-mkmm
+UJ0B1KjhUF	norm	speciaal-hakwoord			hakwoord-mkmm
+XhNPJrVEFV	vraagt	hakwoord			hakwoord-mmkmm
+Zjh3JnyzPs	sterft	hakwoord			hakwoord-mkmmm
+kC6HFBkIuv	ving	zingwoord
+V22qDaJqfk	wacht	luchtwoord
+8DvU7TnC9L	Anke	plankwoord
+7nPbCUXh6X	geuren	eer-oor-eur-woord
+HWzb5l76Fh	kooi	aai-ooi-oei-woord
+Y3HSlba3QD	mond	langermaakwoord
+Vq1IxC6rsF	eindfeest	samenstelling	eind+feest
+QlwVWqRZZ3	treiteren	ei-ij		eren-enen-elen
+0TTKNQ1RWv	proberen	klankgroepenwoord			twee-klankgroepen
+oEzbK5fSSQ	natuurkunde	samenstelling	natuur+kunde	klankgroepenwoord	meer-categorieen
+mZacBoE5CP	knopje	verkleinwoord
+my8L1Fn6Rx	koppig	achtervoegsel
+YQkgWqZgwu	fietser	klankgroepenwoord	=mede		medeklinker
+73MljNTmDi	raket	klankgroepenwoord	=lang		a-lijst
+wdztL9caeW	zegenen	eren-enen-elen
+rht2DSXiWg	deeg	hakwoord			hakwoord-mkm
+a9O6QUcOAz	gewichten	voorvoegsel
+MooNDPiN7o	gammel	klankgroepenwoord	=kort		korte-klank
+s5o5ngkb87	gluren	klankgroepenwoord	=lang		lange-klank
+E2mVfWPDYJ	groeten	klankgroepenwoord	=twee		tweetekenklank
+rH26205jBx	graan	hakwoord			hakwoord-mmkm
+YlCeMrj7HN	mals	hakwoord			hakwoord-mkmm
+NtrpQhFoIv	scherm	speciaal-hakwoord			hakwoord-mkmm
+4xujcVn2H9	vriest	hakwoord			hakwoord-mmkmm
+WhgfW0lKCz	surft	hakwoord			hakwoord-mkmmm
+dPqAk5rc8K	wang	zingwoord
+1ej4w06JAe	zacht	luchtwoord
+R3HD985NRH	anker	plankwoord
+x06y3afVJV	keur	eer-oor-eur-woord
+kfh19aeCuI	mooi	aai-ooi-oei-woord
+NwJr5iSxHe	naald	langermaakwoord
+bsSzDB0Qm8	enkelband	samenstelling	enkel+band
+fhsOQ1sRQv	uitreiken	ei-ij
+1si12DOsuD	professor	klankgroepenwoord			twee-klankgroepen
+mENfOoyNyz	ovenwantje	samenstelling	oven+wantje	verkleinwoord	meer-categorieen
+3xa3B47D3u	koekje	verkleinwoord
+zTBo7I1NDZ	krachtig	achtervoegsel
+MIYN6BqU5j	filmen	klankgroepenwoord	=mede		medeklinker
+dtObIUyGzE	salade	klankgroepenwoord	=lang		a-lijst
+pNhsSTSxq5	bedelen	eren-enen-elen
+vCsRiA5AXf	dek	hakwoord			hakwoord-mkm
+Hwfoli2tYs	gewond	voorvoegsel
+aqnzfteoBi	gappen	klankgroepenwoord	=kort		korte-klank
+FLjDgDx6vu	graden	klankgroepenwoord	=lang		lange-klank
+rACRn01xuP	heuvel	klankgroepenwoord	=twee		tweetekenklank
+7YVxRQXgKw	graat	hakwoord			hakwoord-mmkm
+KjNt45M9wg	mans	hakwoord			hakwoord-mkmm
+xEnOPxcy7D	term	speciaal-hakwoord			hakwoord-mkmm
+SIBKXD0Hi2	wrijft	hakwoord			hakwoord-mmkmm
+rgps3LcOdL	verft	hakwoord			hakwoord-mkmmm
+5k8pv7v2wm	zing	zingwoord
+JI8CLZbGoq	zicht	luchtwoord
+J3p4jJnqi0	banken	plankwoord
+DAonfTCLbQ	keurt	eer-oor-eur-woord
+tSlkmGDJqQ	mooist	aai-ooi-oei-woord
+IczSznxhki	nood	langermaakwoord
+wt8zfuPjQv	feestbeest	samenstelling	feest+beest
+YifAQhWQ30	veilig	ei-ij		achtervoegsel
+pdFLPrgKDl	sorteren	klankgroepenwoord			twee-klankgroepen
+OpAfhpaeFJ	overboord	samenstelling	over+boord	langermaakwoord	meer-categorieen
+1Vud3AJvXu	koekjes	verkleinwoord
+i84OJCYHnF	kunstig	achtervoegsel
+nehrPpf0kr	folder	klankgroepenwoord	=mede		medeklinker
+pLfSDpK29O	salamander	klankgroepenwoord	=lang		a-lijst
+ZpGYEAQwrR	bengelen	eren-enen-elen
+LJtjaqfuVO	den	hakwoord			hakwoord-mkm
+UYFAUG2DWj	gewonde	voorvoegsel
+MiTtYQzier	gillen	klankgroepenwoord	=kort		korte-klank
+BiY2vJw3K9	gratis	klankgroepenwoord	=lang		lange-klank
+dXM0nSlz4p	hijgen	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+7Nswn5EUpV	graf	hakwoord			hakwoord-mmkm
+2SCLrc6UO7	meest	hakwoord			hakwoord-mkmm
+x4lHUA8vz5	vorm	speciaal-hakwoord			hakwoord-mkmm
+h5YCrRGQ1T	wrikt	hakwoord			hakwoord-mmkmm
+RZKeGJSdUW	volgt	hakwoord			hakwoord-mkmmm
+2uMChk8QfC	zingt	zingwoord
+VyeIoKeWrw	achten	luchtwoord
+bZHBmWcu9J	binken	plankwoord
+EBpXoZZx6I	kleur	eer-oor-eur-woord
+kQlqrISKRW	mooiste	aai-ooi-oei-woord
+DpAAYBiK7U	oud	langermaakwoord		au-ou
+Ys8aihBHUA	feestjurk	samenstelling	feest+jurk
+NmqW1udJJY	wei	ei-ij
+uDTZnRX0OQ	spektakel	klankgroepenwoord			twee-klankgroepen
+R9wrnRlMPZ	tegenovergesteld	samenstelling	tegenover+gesteld	voorvoegsel	meer-categorieen
+NFjEDnucsf	korstje	verkleinwoord
+4vmktvrbvs	lastig	achtervoegsel
+UvdwHp2ozq	fornuis	klankgroepenwoord	=mede		medeklinker
+RkjvHZMQvL	salaris	klankgroepenwoord	=lang		a-lijst
+kNqbSnpni9	bladeren	eren-enen-elen
+XLtvISHwJV	deuk	hakwoord			hakwoord-mkm
+zlxz4E8pKe	gewonden	voorvoegsel
+d1eUCwJvyd	glimmen	klankgroepenwoord	=kort		korte-klank
+h18l3eebfs	graven	klankgroepenwoord	=lang		lange-klank
+AOJaU7uPom	hijsen	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+Awy21xkskF	gram	hakwoord			hakwoord-mmkm
+ppb8Kw6nrz	mens	hakwoord			hakwoord-mkmm
+hOLO1fHnfX	warm	speciaal-hakwoord			hakwoord-mkmm
+9BVFaCMV8K	zwart	hakwoord			hakwoord-mmkmm
+rMwL282MhA	werkt	hakwoord			hakwoord-mkmmm
+10gCFTE0qw	angel	zingwoord
+nBOr9bEzub	achter	luchtwoord
+6xeyies92s	blanke	plankwoord
+MK3LmeansE	kleurt	eer-oor-eur-woord
+YVAClRdfMT	nooit	aai-ooi-oei-woord
+y0NRa2EJQh	paard	langermaakwoord
+4Gip632eA2	feestmaal	samenstelling	feest+maal
+8g1ur9QzQP	weigeren	ei-ij		eren-enen-elen
+zgl6o2BmLR	studeren	klankgroepenwoord			twee-klankgroepen
+55vbWqhB8S	tegenwoordig	samenstelling	tegen+woordig	achtervoegsel	meer-categorieen
+2eM4MJnQ0D	kunstje	verkleinwoord
+PS6CmaboSY	lenig	achtervoegsel
+j6sTHfxSjj	garnaal	klankgroepenwoord	=mede		medeklinker
+NvpUuBcWd6	tabel	klankgroepenwoord	=lang		a-lijst
+Z1COFmPc3T	borstelen	eren-enen-elen
+kxxiuZhdJR	dief	hakwoord			hakwoord-mkm
+6kEx4REKqi	gewoon	voorvoegsel
+dObjI1IKD7	glippen	klankgroepenwoord	=kort		korte-klank
+66hu1qvrue	grazen	klankgroepenwoord	=lang		lange-klank
+AJsMaB2jQI	hoeden	klankgroepenwoord	=twee		tweetekenklank
+Qs8C5GuIjr	grap	hakwoord			hakwoord-mmkm
+p36apAOuAH	mikt	hakwoord			hakwoord-mkmm
+WsHDfqQJBe	worm	speciaal-hakwoord			hakwoord-mkmm
+8c1vepmN2Z	zwemt	hakwoord			hakwoord-mmkmm
+UUJ7AOReNa	zorgt	hakwoord			hakwoord-mkmmm
+muaWRJOLjz	bange	zingwoord
+kjD1fzJs7C	achteraan	luchtwoord
+lVxnBFPjFF	bonken	plankwoord
+USidHtXaMA	scheur	eer-oor-eur-woord
+pjesvXbBxi	ooi	aai-ooi-oei-woord
+fYRLpY23xp	pad	langermaakwoord
+NyJIIiopKM	feestweek	samenstelling	feest+week
+bC6zXdpN8i	weinig	ei-ij		achtervoegsel
+7wW1AwzRuZ	temperatuur	klankgroepenwoord			twee-klankgroepen
+RUoFXVdhpb	tentoonstelling	samenstelling	tentoon+stelling	zingwoord	meer-categorieen
+H140GFoOZ3	lichtje	verkleinwoord
+Rddj11vgt9	levendig	achtervoegsel
+fyCTlbQCow	gordel	klankgroepenwoord	=mede		medeklinker
+g3M4yEQL9X	tablet	klankgroepenwoord	=lang		a-lijst
+kq45NIv64X	dobbelen	eren-enen-elen
+euTI5HUFw5	diep	hakwoord			hakwoord-mkm
+Wz6sgzs5kb	gewoonte	voorvoegsel
+PmRvNx216H	greppel	klankgroepenwoord	=kort		korte-klank
+tEJCGDVPcY	grote	klankgroepenwoord	=lang		lange-klank
+Uqp6Zojl0w	hoepel	klankgroepenwoord	=twee		tweetekenklank
+SbMXBNgSgt	grauw	hakwoord		au-ou	hakwoord-mmkm
+mEBDCwPxDm	mors	hakwoord			hakwoord-mkmm
+nd8EvKlS4D	kern	speciaal-hakwoord			hakwoord-mkmm
+x3kuArK4ce	zwijgt	hakwoord			hakwoord-mmkmm
+pTYKlkKLUt	banger	zingwoord
+RfrK9iYs0T	achteraf	luchtwoord
+2JsjhuOhQ1	danken	plankwoord
+CS6fI7cXVB	sleur	eer-oor-eur-woord
+V39hswvXFL	ooit	aai-ooi-oei-woord
+jfeqJrrRo8	pond	langermaakwoord
+4r2lJ0KSyc	felgeel	samenstelling	fel+geel
+Quzv8QB0GA	zei	ei-ij
+DfFDJeirO1	toevallig	klankgroepenwoord		achtervoegsel	twee-klankgroepen
+ZnLhCnfJj0	vanavond	samenstelling	van+avond	langermaakwoord	meer-categorieen
+EeAYPe2kIF	lipje	verkleinwoord
+QfwIHDxVWn	lollig	achtervoegsel
+wXsNyVXlZ3	grenzen	klankgroepenwoord	=mede		medeklinker
+HGRbMVrjkL	talent	klankgroepenwoord	=lang		a-lijst
+nkULSdvuVV	dribbelen	eren-enen-elen
+DSOcyYK6om	dier	hakwoord			hakwoord-mkm
+cecZxLkjU1	geworden	voorvoegsel
+yck9BOBEG8	hakken	klankgroepenwoord	=kort		korte-klank
+ug5ox0EGzC	hagel	klankgroepenwoord	=lang		lange-klank
+oMICbYCyIY	hoeven	klankgroepenwoord	=twee		tweetekenklank
+f848Aylfol	greep	hakwoord			hakwoord-mmkm
+LzSkekhrRZ	muts	hakwoord			hakwoord-mkmm
+jjuCNm6lX4	harp	speciaal-hakwoord			hakwoord-mkmm
+VZPAY69ich	zwoegt	hakwoord			hakwoord-mmkmm
+s2IqKNS9A7	bengel	zingwoord
+skixUH4ALY	achteren	luchtwoord
+9Yirs5CK2w	denken	plankwoord
+NzaVDcaiYb	speur	eer-oor-eur-woord
+6eTutNl5t5	plooi	aai-ooi-oei-woord
+eGpFyyY1x9	rad	langermaakwoord
+oid3daqqS2	fietslampen	samenstelling	fiets+lampen
+RJrORNq61o	zeilt	ei-ij
+elLWhTEQyL	tuinieren	klankgroepenwoord			twee-klankgroepen
+meyAA8RKBO	vleeswaren	samenstelling	vlees+waren	klankgroepenwoord	meer-categorieen
+1VfbKGlwNm	luchtje	verkleinwoord
+4dvMhHqD8k	machtig	achtervoegsel
+Sd6eQOYrJd	groente	klankgroepenwoord	=mede		medeklinker
+dk8RwExcfU	tapijt	klankgroepenwoord	=lang		a-lijst
+WYzkOnqeNj	engelen	eren-enen-elen
+WvqMxPpLoU	dijk	hakwoord		ei-ij	hakwoord-mkm
+TpFTXTJxvM	gezag	voorvoegsel
+3QK7vVNWMc	hebben	klankgroepenwoord	=kort		korte-klank
+WrS5EcrTjX	halen	klankgroepenwoord	=lang		lange-klank
+2KeThFX9iE	houden	klankgroepenwoord	=twee		tweetekenklank
+R5nGmrGd4C	griep	hakwoord			hakwoord-mmkm
+gkDQddpYHg	niets	hakwoord			hakwoord-mkmm
+DnyFlueGJc	dorp	speciaal-hakwoord			hakwoord-mkmm
+qnifs2X6YO	brengen	zingwoord
+AazPXX3Dpt	achterste	luchtwoord
+CNa4J2o96P	donker	plankwoord
+24pHbiswBj	speurt	eer-oor-eur-woord
+7qb7JQrS0Q	plooit	aai-ooi-oei-woord
+IXpxetljP9	rand	langermaakwoord
+9Y1YOV983M	fietssleutel	samenstelling	fiets+sleutel
+SkG09uiD49	bij	ei-ij
+FPZV2GbOZz	voldoende	klankgroepenwoord			twee-klankgroepen
+8ontmXdt8Z	wijnglas	samenstelling	wijn+glas	ei-ij	meer-categorieen
+BUVVV6jhJO	lusje	verkleinwoord
+w5xsjDthZ1	moedig	achtervoegsel
+9P5mM8Sq1T	haasten	klankgroepenwoord	=mede		medeklinker
+wFqXEu4ydh	gniffelen	eren-enen-elen
+Yf9Jq2Ex0I	dik	hakwoord			hakwoord-mkm
+qUkJRifG6g	gezellig	voorvoegsel		achtervoegsel
+V1K8c066XX	hellen	klankgroepenwoord	=kort		korte-klank
+PptoADrP3e	hamer	klankgroepenwoord	=lang		lange-klank
+uennS6eG7N	huilen	klankgroepenwoord	=twee		tweetekenklank
+JQzrd9OT2A	grijs	hakwoord		ei-ij	hakwoord-mmkm
+ZAtHqVKEQd	nors	hakwoord			hakwoord-mkmm
+c91kj5qKf2	scherp	speciaal-hakwoord			hakwoord-mkmm
+UxDEOIeNy0	dingen	zingwoord
+HgWEdyBkh0	achtste	luchtwoord
+yqv7p6c4wh	dranken	plankwoord
+eUIdeGWJFp	steur	eer-oor-eur-woord
+UDsKP2PIc6	prooi	aai-ooi-oei-woord
+jfjZffK5Hv	rood	langermaakwoord
+cp4HLpKP0n	fietsslot	samenstelling	fiets+slot
+P7jW6YGTwU	bijna	ei-ij
+LBdJEzY5gG	volwassen	klankgroepenwoord			twee-klankgroepen
+epQLvz0ejF	aardrijkskunde	samenstelling	aardrijks+kunde	ei-ij,langermaakwoord	meer-categorieen
+Dg0pGg1DIm	nichtje	verkleinwoord
+4ik1bQP5pD	mollig	achtervoegsel
+TElDVghEUU	hamster	klankgroepenwoord	=mede		medeklinker
+sLmZPolrm5	griezelen	eren-enen-elen
+N1ERHVreAY	dip	hakwoord			hakwoord-mkm
+vOmq22gKEg	gezet	voorvoegsel
+a34BYbnkEP	herrie	klankgroepenwoord	=kort		korte-klank
+0vaYELunNw	haren	klankgroepenwoord	=lang		lange-klank
+kvV3enipp4	huizen	klankgroepenwoord	=twee		tweetekenklank
+9XPjzTEHXV	grip	hakwoord			hakwoord-mmkm
+kN9YUxxB3Q	paars	hakwoord			hakwoord-mkmm
+hnWflCNwJn	worp	speciaal-hakwoord			hakwoord-mkmm
+1Xg1XxKWAJ	dringen	zingwoord
+YHVCnt6478	bochten	luchtwoord
+iuyCQeHIyj	drinken	plankwoord
+gNxKKseyWS	zeur	eer-oor-eur-woord
+yvCuvYLeJn	strooi	aai-ooi-oei-woord
+C6FciCRdRt	schild	langermaakwoord
+lQAlFXR0Bb	fietstocht	samenstelling	fiets+tocht
+h4QMKtndAp	blij	ei-ij
+km93IDiZ4r	petje	verkleinwoord
+GLK7WhHMXl	negentig	achtervoegsel
+FhGymydHf8	handel	klankgroepenwoord	=mede		medeklinker
+c9oBZlSSyD	handelen	eren-enen-elen
+vSzBcN8w1M	doek	hakwoord			hakwoord-mkm
+xpsWbUGu7g	gezeur	voorvoegsel
+8Oj4aY4BDH	hitte	klankgroepenwoord	=kort		korte-klank
+rswHZw0FQj	haring	klankgroepenwoord	=lang		lange-klank
+pSvcHvv9Us	iedereen	klankgroepenwoord	=twee		tweetekenklank
+AkUjgt0KJi	groep	hakwoord			hakwoord-mmkm
+PmFPm7dWnA	pels	hakwoord			hakwoord-mkmm
+IaBgoQ2Iy7	dwingen	zingwoord
+N1EOJHVeXM	brachten	luchtwoord
+0Kjy8j0E5t	dronken	plankwoord
+9o3lg1j8QS	deel	eer-oor-eur-woord
+EqAampUALA	strooit	aai-ooi-oei-woord
+4aOyZGHiz6	schuld	langermaakwoord
+ip0yDT7c3J	fruitschaal	samenstelling	fruit+schaal
+NV8qjBZcYb	blijken	ei-ij
+UWE06llh8Y	plaatjes	verkleinwoord
+cTOYmKewvt	nieuwsgierig	achtervoegsel
+RrXyi23Fhi	harken	klankgroepenwoord	=mede		medeklinker
+XImpYzjO6T	hinkelen	eren-enen-elen
+RyZdIHGoM1	doel	hakwoord			hakwoord-mkm
+xSm5G6Aoc0	gezicht	voorvoegsel
+GQVpvU2nAE	hobbel	klankgroepenwoord	=kort		korte-klank
+p0dcDxUDFa	haven	klankgroepenwoord	=lang		lange-klank
+ngo5lKEScB	ijzer	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+uwybuLfMSG	grof	hakwoord			hakwoord-mmkm
+GOM4U5hp9e	pers	hakwoord			hakwoord-mkmm
+ohHY83eTm5	enge	zingwoord
+9SF3Vve8sk	burchten	luchtwoord
+pG0TWj5eVw	enkel	plankwoord
+8cxK7gB5aw	geel	eer-oor-eur-woord
+50epMOECLr	tooi	aai-ooi-oei-woord
+ZT5fDNZUhU	smid	langermaakwoord
+Qisket1o0c	gelijkspel	samenstelling	gelijk+spel
+HF8s2ILRRX	dichtbij	ei-ij
+iwJFiJJgvL	plankje	verkleinwoord
+x2Wx2npqe4	nijdig	achtervoegsel
+NCx0hHlvek	harnas	klankgroepenwoord	=mede		medeklinker
+hCBsHCRMad	huppelen	eren-enen-elen
+VFuRcnnvmi	doen	hakwoord			hakwoord-mkm
+tgaXq7fVPd	gezin	voorvoegsel
+jboGQIyZPf	hutten	klankgroepenwoord	=kort		korte-klank
+ZBrSa6BLmA	helaas	klankgroepenwoord	=lang		lange-klank
+04P7fRo4EZ	kauwen	klankgroepenwoord	=twee		tweetekenklank
+RcsWyVob8u	klaar	hakwoord			hakwoord-mmkm
+9Pr6dNHArN	pikt	hakwoord			hakwoord-mkmm
+PFM1tyYqFu	gangen	zingwoord
+TkBGxQUArw	dachten	luchtwoord
+ar1prmEWf7	flinke	plankwoord
+tjxlJJ1H6W	heel	eer-oor-eur-woord
+DTY5kZoS6I	zooi	aai-ooi-oei-woord
+P1NRG1ShDe	speld	langermaakwoord
+BCxexIeLMG	golfslag	samenstelling	golf+slag
+j8vZB22PNM	erbij	ei-ij
+BD51bliLSE	plantje	verkleinwoord
+yEV7L5i72w	nodig	achtervoegsel
+YcTTCzNEd8	helder	klankgroepenwoord	=mede		medeklinker
+BXvkwTNLEX	inzamelen	eren-enen-elen
+SHu5verhHr	dom	hakwoord			hakwoord-mkm
+Lm6XE1jgbL	gezond	voorvoegsel
+odSJfwkJx3	jammer	klankgroepenwoord	=kort		korte-klank
+1UAIwgk4Dy	hele	klankgroepenwoord	=lang		lange-klank
+HZGK84ovAi	keizer	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+QDyQCaLA98	klap	hakwoord			hakwoord-mmkm
+vTsSuBEqYq	pomp	hakwoord			hakwoord-mkmm
+xu3nxWymG3	gingen	zingwoord
+yvCctawevy	dichte	luchtwoord
+K5iUzAwP9w	flinker	plankwoord
+pE9TMs452F	keel	eer-oor-eur-woord
+Pl23ftsWBD	dooien	aai-ooi-oei-woord
+K2IjGo4rfJ	spoed	langermaakwoord
+XlV38Kh8xv	grapjas	samenstelling	grap+jas
+hwdxpG10yw	gordijn	ei-ij		klankgroepenwoord
+7TnXMSDn6f	plusje	verkleinwoord
+MuMKyfdIYG	nuttig	achtervoegsel
+4HmskYDzUk	helpen	klankgroepenwoord	=mede		medeklinker
+SPjkZJ4yqK	jubelen	eren-enen-elen
+yrt5sERoXF	doof	hakwoord			hakwoord-mkm
+JACa4qUAzr	gezonken	voorvoegsel
+PUDJ0M6bQ1	jokken	klankgroepenwoord	=kort		korte-klank
+FpBO76urGc	helemaal	klankgroepenwoord	=lang		lange-klank
+zksA4cJLYd	keuken	klankgroepenwoord	=twee		tweetekenklank
+omDNm1w4Ar	klas	hakwoord			hakwoord-mmkm
+5rvE4ETkVB	raakt	hakwoord			hakwoord-mkmm
+BIpPsnOcz4	gongen	zingwoord
+qmNnIK2hEo	dichter	luchtwoord
+mzJBUdYXWR	herdenken	plankwoord
+LoOzLZgwhq	meel	eer-oor-eur-woord
+59p6Rsz9Ho	dooier	aai-ooi-oei-woord
+94UoSGGPa7	stad	langermaakwoord
+FOcTzVnQ1W	grasmaaier	samenstelling	gras+maaier
+lFtkYpm25P	grijze	ei-ij
+zlyW1boFXw	poortje	verkleinwoord
+m13cbi5Td7	overig	achtervoegsel
+v6cEILM5Z4	hersens	klankgroepenwoord	=mede		medeklinker
+QHSXiq8rgo	kakelen	eren-enen-elen
+9jm1U88edO	dook	hakwoord			hakwoord-mkm
+mlHKoy6X5L	gezucht	voorvoegsel
+Ea3Bl40oWu	kappen	klankgroepenwoord	=kort		korte-klank
+pjD4n2cazz	hemel	klankgroepenwoord	=lang		lange-klank
+rDWvxDidmU	keutel	klankgroepenwoord	=twee		tweetekenklank
+HIxboOZ4eb	klauw	hakwoord		au-ou	hakwoord-mmkm
+9bWfT3PCP3	ramp	hakwoord			hakwoord-mkmm
+dCH8sc1Wy3	hangen	zingwoord
+eSoFM8Mxao	dochter	luchtwoord
+J5mBibwUc1	hinken	plankwoord
+MSeGAJ4ZnL	scheel	eer-oor-eur-woord
+uTaDayC8FB	fooien	aai-ooi-oei-woord
+YaWculuhhK	stand	langermaakwoord
+cQv7GtqB7C	grasveld	samenstelling	gras+veld
+QHXTiRAVjS	ijdel	ei-ij
+iks5uOyvsZ	poosje	verkleinwoord
+4dYFJtYStM	pittig	achtervoegsel
+YtxxoKec0k	herten	klankgroepenwoord	=mede		medeklinker
+kXMiaWjbtt	kantelen	eren-enen-elen
+DvzamIzPUW	doop	hakwoord			hakwoord-mkm
+RbNrZ8Bjvl	gezwaai	voorvoegsel		aai-ooi-oei-woord
+pP2Y3sqmKz	kapper	klankgroepenwoord	=kort		korte-klank
+gvXuWlSHlC	herhalen	klankgroepenwoord	=lang		lange-klank
+TvjhJ6CiDU	keuze	klankgroepenwoord	=twee		tweetekenklank
+Pj6IDzOIde	klein	hakwoord		ei-ij	hakwoord-mmkm
+TlUTjtvokI	rasp	hakwoord			hakwoord-mkmm
+RWsU5AJTZO	hanger	zingwoord
+6FfOVuAbEZ	dochters	luchtwoord
+g92liRWuFc	hinkel	plankwoord
+OzD69NTD7y	speels	eer-oor-eur-woord
+2yujUwU7E6	gooien	aai-ooi-oei-woord
+dsfjiDDftf	strand	langermaakwoord
+ZCts5SQB2F	griesmeel	samenstelling	gries+meel
+YZIqjER3Sy	ijs	ei-ij
+x6e83ugANV	pootje	verkleinwoord
+4hKAm6Sh8D	plechtig	achtervoegsel
+co1KDlxrrJ	hinder	klankgroepenwoord	=mede		medeklinker
+3lQ1PD47pR	knutselen	eren-enen-elen
+eqnggirqh5	doos	hakwoord			hakwoord-mkm
+cjD4dXoBdN	gezwel	voorvoegsel
+n81YqZ4aO2	katten	klankgroepenwoord	=kort		korte-klank
+T1V7EKnFFu	hopen	klankgroepenwoord	=lang		lange-klank
+LpDKUepw9O	kiezen	klankgroepenwoord	=twee		tweetekenklank
+Ge7tzOWlAD	klem	hakwoord			hakwoord-mmkm
+ygP9aP0kFO	rits	hakwoord			hakwoord-mkmm
+hJGl7sy5RS	hengel	zingwoord
+cUlPAzDggb	echte	luchtwoord
+8HSjY8LISE	hinkelt	plankwoord
+l3u17RYRyj	speelt	eer-oor-eur-woord
+gIi6PKDuai	hooien	aai-ooi-oei-woord
+S5Pj7ZbL7i	tand	langermaakwoord
+hHjrwFi6jj	groentewinkel	samenstelling	groente+winkel
+kz8xGMtGDT	ijver	ei-ij
+tYxenTYenO	portretje	verkleinwoord
+YGdjynHIOL	prachtig	achtervoegsel
+04aNoyJGFV	hoesten	klankgroepenwoord	=mede		medeklinker
+WOtmw3JM3U	koppelen	eren-enen-elen
+myiZUcGAou	dop	hakwoord			hakwoord-mkm
+lRtiCPpOuU	veranderen	voorvoegsel
+oWst17yhdE	keffen	klankgroepenwoord	=kort		korte-klank
+k8xpRaPDqn	horen	klankgroepenwoord	=lang		lange-klank
+ixk6oef7Oz	kiezer	klankgroepenwoord	=twee		tweetekenklank
+EgkI6FPBMj	klep	hakwoord			hakwoord-mmkm
+G5c367gq0C	rots	hakwoord			hakwoord-mkmm
+qkUWJ1nok1	honger	zingwoord
+k1Ub6bXVnz	echter	luchtwoord
+F2nWEuRLiF	janken	plankwoord
+gPFcdNtUom	steel	eer-oor-eur-woord
+WaxB2DVMfv	ingooien	aai-ooi-oei-woord
+vunqF3McDO	tijd	langermaakwoord		ei-ij
+zV5vp5Ur2S	grootmoeder	samenstelling	groot+moeder
+bCz7yHTXia	ijzel	ei-ij
+3K03vILGLN	praatje	verkleinwoord
+LLty5O2tnc	prettig	achtervoegsel
+Y2JnTtI015	honden	klankgroepenwoord	=mede		medeklinker
+U1rQfKRyC2	kwispelen	eren-enen-elen
+XlVR70COuj	dor	hakwoord			hakwoord-mkm
+BbJZRbKiE8	verandering	voorvoegsel
+PAVdJFvAhf	kennen	klankgroepenwoord	=kort		korte-klank
+nn9po4qBoE	humor	klankgroepenwoord	=lang		lange-klank
+Vlb4ncbAHM	kijken	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+DLiSDrLDOk	klier	hakwoord			hakwoord-mmkm
+pBWhhJawA1	ruist	hakwoord			hakwoord-mkmm
+x4l3D1Rcri	jonge	zingwoord
+XA8OkidBrZ	grachten	luchtwoord
+7ei1AKD4v6	klanken	plankwoord
+VOAWRBmlm4	veel	eer-oor-eur-woord
+RTZ7dv4AN4	kooien	aai-ooi-oei-woord
+GoDmhH8UTz	veld	langermaakwoord
+ffTrapWPc2	haaientanden	samenstelling	haaien+tanden
+kPNmPwnToK	lijken	ei-ij
+jDDpi4IXpd	proefje	verkleinwoord
+ULfPujGlr7	puntig	achtervoegsel
+TsPYZvwa1e	hoogte	klankgroepenwoord	=mede		medeklinker
+vbxlR2SZdr	lummelen	eren-enen-elen
+kNul4DDNqk	duif	hakwoord			hakwoord-mkm
+vXrAx1y1Vf	verband	voorvoegsel
+n8RdnGUue1	kennis	klankgroepenwoord	=kort		korte-klank
+uoOlkIgVUk	huren	klankgroepenwoord	=lang		lange-klank
+usB9Aw0Nu1	kleiner	klankgroepenwoord	=twee		tweetekenklank
+S7skd7tkVC	klok	hakwoord			hakwoord-mmkm
+VhS1ahjQFQ	rups	hakwoord			hakwoord-mkmm
+3kAk8ULNgL	jongen	zingwoord
+F9v45ZSymn	hechten	luchtwoord
+PRBQcqg2tD	klinken	plankwoord
+zPYmUfMOVs	mooie	aai-ooi-oei-woord
+dvgxVEEWGc	vloed	langermaakwoord
+x040iiwOXC	handboeien	samenstelling	hand+boeien
+M4XWIpZMu1	lijster	ei-ij
+GLuEfZzTKu	reisje	verkleinwoord
+H4JhANRN1v	roestig	achtervoegsel
+E1nrgtWwJF	horde	klankgroepenwoord	=mede		medeklinker
+2S8eso8iKi	mompelen	eren-enen-elen
+ZjedwtN6z2	duik	hakwoord			hakwoord-mkm
+6MXLrsrbmn	verbazen	voorvoegsel
+NxQGQBra32	ketting	klankgroepenwoord	=kort		korte-klank
+7KLGuqRqaY	jagen	klankgroepenwoord	=lang		lange-klank
+ZlV5vvt3ve	kleuren	klankgroepenwoord	=twee		tweetekenklank
+gWhCb7Tko4	knaap	hakwoord			hakwoord-mmkm
+6waS9WfP8R	seint	hakwoord			hakwoord-mkmm
+8mQz2NcqvD	jongens	zingwoord
+Q7jAwzDHHI	klachten	luchtwoord
+pKkvGCOEvf	klinker	plankwoord
+mKVgshpjop	mooier	aai-ooi-oei-woord
+KmtzJ9lHYw	vreemd	langermaakwoord
+0lYnpgAoQK	handpeer	samenstelling	hand+peer
+u9ZSSTFndG	ontbijt	ei-ij
+ofkiy4jUW8	rietje	verkleinwoord
+wpp0VDTVZz	rustig	achtervoegsel
+AaVrpsvnRX	hurken	klankgroepenwoord	=mede		medeklinker
+bbXEobYOyW	popelen	eren-enen-elen
+MtDzdb01aJ	duim	hakwoord			hakwoord-mkm
+VkgowjZvgK	verbergen	voorvoegsel
+WedtKLqDxa	kikker	klankgroepenwoord	=kort		korte-klank
+JPeuKfc9yp	jager	klankgroepenwoord	=lang		lange-klank
+62RGWgMmbF	kleuter	klankgroepenwoord	=twee		tweetekenklank
+wcyR5sXzud	knap	hakwoord			hakwoord-mmkm
+rO5Xz4FkrI	sist	hakwoord			hakwoord-mkmm
+L6vpmrKs1I	jonger	zingwoord
+9LN2YbLexu	knechten	luchtwoord
+ahOd4esGxj	linker	plankwoord
+9Wo1nt8uWk	ooien	aai-ooi-oei-woord
+V3EKD5tJlV	vriend	langermaakwoord
+YTYlMjIZu6	handschoenen	samenstelling	hand+schoenen
+Yvhdw2RjQb	paardrijden	ei-ij
+urB402H8dM	rondje	verkleinwoord
+FOqeuL9GlS	schemerig	achtervoegsel
+D30elTM2IQ	inkorten	klankgroepenwoord	=mede		medeklinker
+eKmkRrIbGw	puzzelen	eren-enen-elen
+IWBbExY5m4	duin	hakwoord			hakwoord-mkm
+jW9wTR45I3	verbeteren	voorvoegsel
+fX96ar66yN	kippen	klankgroepenwoord	=kort		korte-klank
+xGkKXH616O	kabel	klankgroepenwoord	=lang		lange-klank
+7Yh2hy3j4f	kluiven	klankgroepenwoord	=twee		tweetekenklank
+li7XcBHadQ	knik	hakwoord			hakwoord-mmkm
+KT5OdkDrbO	soms	hakwoord			hakwoord-mkmm
+ljosTyTQyC	jongste	zingwoord
+Vqq2Hey490	kochten	luchtwoord
+IbYbSnu3pT	linkse	plankwoord
+FZ6H3l6tNb	ooievaar	aai-ooi-oei-woord
+Cm4y4f2Fay	wand	langermaakwoord
+YDb9ALjHzG	hangplek	samenstelling	hang+plek
+XD0lKymcTg	partij	ei-ij		klankgroepenwoord
+CQRdhQLGmV	ruitjes	verkleinwoord
+BxgJtNPeeA	schreeuwerig	achtervoegsel
+PZM0nlkYoD	kapster	klankgroepenwoord	=mede		medeklinker
+BEfOAROFao	rammelen	eren-enen-elen
+lbjDxFN4Yd	dun	hakwoord			hakwoord-mkm
+gCUnn9Ebgk	verbieden	voorvoegsel
+0rSpVFKR2l	klappen	klankgroepenwoord	=kort		korte-klank
+41sgLbwLNR	kade	klankgroepenwoord	=lang		lange-klank
+Tckyf1CSbs	knielen	klankgroepenwoord	=twee		tweetekenklank
+f2b0QmRARP	knoop	hakwoord			hakwoord-mmkm
+669lPa9VQK	sust	hakwoord			hakwoord-mkmm
+Er7crVl6JL	kringen	zingwoord
+wIFQEBcPLu	krachten	luchtwoord
+E3AXr7mnlw	manke	plankwoord
+39cYE7YDls	plooien	aai-ooi-oei-woord
+hZcJyf8Nou	wond	langermaakwoord
+gA1saVCTwr	hoofddoekje	samenstelling	hoofd+doekje
+NMBBXIEsDC	ravijn	ei-ij
+HGCt7gUlgG	sausje	verkleinwoord
+8HNns4QJ0d	slaperig	achtervoegsel
+82BgWRz34u	karper	klankgroepenwoord	=mede		medeklinker
+eDXEDxT3Ck	regelen	eren-enen-elen
+0I6zKpqFw5	duur	hakwoord			hakwoord-mkm
+w8LV05Q2AY	verbinden	voorvoegsel
+nBrYeFBuEQ	klassen	klankgroepenwoord	=kort		korte-klank
+ySMIAR5QRK	kater	klankgroepenwoord	=lang		lange-klank
+qNk9TvDDQq	koekoek	klankgroepenwoord	=twee		tweetekenklank
+a77nVE7pBJ	kraag	hakwoord			hakwoord-mmkm
+WXmHTnMKwb	tikt	hakwoord			hakwoord-mkmm
+hOQElXIESt	lange	zingwoord
+uagr7benoy	lichten	luchtwoord
+ed2WBpOgGu	nadenken	plankwoord
+MOwYW2vakT	strooien	aai-ooi-oei-woord
+HnPP0Ss9dS	woud	langermaakwoord
+OJZd3bWeFy	hoofdprijs	samenstelling	hoofd+prijs
+yTCL0qlRUs	rij	ei-ij
+tsdkustZ1J	schaapje	verkleinwoord
+rY6CsEW9Mf	slordig	achtervoegsel
+ppjXTqY4KE	karpers	klankgroepenwoord	=mede		medeklinker
+qiOqosGvkg	rinkelen	eren-enen-elen
+uzjuABvlkc	faal	hakwoord			hakwoord-mkm
+XGqFYHHkU0	verblijf	voorvoegsel
+iYPE744ipE	klassiek	klankgroepenwoord	=kort		korte-klank
+NYtNUxMA2M	kazen	klankgroepenwoord	=lang		lange-klank
+Xvfk5igbNg	koepel	klankgroepenwoord	=twee		tweetekenklank
+3Xay9RLY3N	kraak	hakwoord			hakwoord-mmkm
+KyzXN4VwVs	toets	hakwoord			hakwoord-mkmm
+p45gGPSo9t	langer	zingwoord
+QWOyMRgIax	lichter	luchtwoord
+99SumBACPT	pinken	plankwoord
+cTepvDiVjN	tooien	aai-ooi-oei-woord
+n81ksNO4Dm	zaad	langermaakwoord
+dLRVE91FwM	hooivork	samenstelling	hooi+vork
+CJS4cOE402	rijgen	ei-ij
+vYoJmtpfEH	schelpje	verkleinwoord
+VxNEcFgeon	smerig	achtervoegsel
+fY9yrfm0xr	karton	klankgroepenwoord	=mede		medeklinker
+AaKT6VakQR	roddelen	eren-enen-elen
+BVSzwD9wrA	fel	hakwoord			hakwoord-mkm
+ROPADeLQt4	verblijven	voorvoegsel
+wQORaxWbBN	klikken	klankgroepenwoord	=kort		korte-klank
+PGjGugwSzG	kegel	klankgroepenwoord	=lang		lange-klank
+wdlc4hQLHi	kreukel	klankgroepenwoord	=twee		tweetekenklank
+Fj9KOh8fv1	kraal	hakwoord			hakwoord-mmkm
+IyKc9egt0s	toont	hakwoord			hakwoord-mkmm
+4hWnxwjo7L	longen	zingwoord
+M3cfduebJP	machten	luchtwoord
+eOmclZHT9J	planken	plankwoord
+r0b6mG3Rpo	bloei	aai-ooi-oei-woord
+SNZrGd8I97	zand	langermaakwoord
+dtV874BCXB	hotelkamer	samenstelling	hotel+kamer
+SCMLlAo3FZ	rijmpje	ei-ij		verkleinwoord
+ZGEMat90oR	schepje	verkleinwoord
+UIPT4vGfng	spoedig	achtervoegsel
+34IfFwlcHG	kelder	klankgroepenwoord	=mede		medeklinker
+9EyJ7SLNXy	schakelen	eren-enen-elen
+ST2nheMGEy	fijn	hakwoord		ei-ij	hakwoord-mkm
+pOUmb2Jl9d	verbod	voorvoegsel
+ltS7wQD3pC	klodder	klankgroepenwoord	=kort		korte-klank
+quWlRsxHzZ	klagen	klankgroepenwoord	=lang		lange-klank
+QexU0d4gs5	kreuken	klankgroepenwoord	=twee		tweetekenklank
+RfHLAh0kNz	kraam	hakwoord			hakwoord-mmkm
+lq2L618F4K	vals	hakwoord			hakwoord-mkmm
+Uf6efZlRik	mengen	zingwoord
+q7ljhMgUAl	mochten	luchtwoord
+kvgB1wg8Hc	pronken	plankwoord
+xcmS9skHSe	bloeit	aai-ooi-oei-woord
+gzjX13VQSA	zuid	langermaakwoord
+M86E9q5qYX	houtduiven	samenstelling	hout+duiven
+0z0RQ2MNRU	schijf	ei-ij
+APQTJ2qend	scheurtje	verkleinwoord
+VUK7qfL2ke	stellig	achtervoegsel
+KkGaGbPEFA	kelner	klankgroepenwoord	=mede		medeklinker
+6OVTjk5coV	scharrelen	eren-enen-elen
+5wzyOBwj8v	fit	hakwoord			hakwoord-mkm
+59ssRqGt7f	verboden	voorvoegsel
+igAlBEK60i	klokken	klankgroepenwoord	=kort		korte-klank
+fVlVs4PaUs	kleden	klankgroepenwoord	=lang		lange-klank
+dZslGGIFQK	kreunen	klankgroepenwoord	=twee		tweetekenklank
+X0I9osh9hH	kraan	hakwoord			hakwoord-mmkm
+9E14HtTCe5	vers	hakwoord			hakwoord-mkmm
+d8NuYw47np	ophangen	zingwoord
+eCCBb04PaR	nachten	luchtwoord
+iETWG3HnkA	ranken	plankwoord
+FfQ9atKTsb	foei	aai-ooi-oei-woord
+DQ5HMnyonl	zwaard	langermaakwoord
+pSOWgD9WHx	ijsbaan	samenstelling	ijs+baan
+HsCViwdIBn	schijnen	ei-ij
+HRoSeyX2CN	snoepje	verkleinwoord
+gpR4TFiqBP	stevig	achtervoegsel
+k3JhQ1Ta6X	kenden	klankgroepenwoord	=mede		medeklinker
+iW5a6t7waU	schommelen	eren-enen-elen
+CvtayJu1Pq	fop	hakwoord			hakwoord-mkm
+k4Pcl8opjb	verborgen	voorvoegsel
+KOFmAqFg1v	kloppen	klankgroepenwoord	=kort		korte-klank
+inJyh0Qi6M	kleren	klankgroepenwoord	=lang		lange-klank
+DTcGKU7fTJ	krijger	klankgroepenwoord	=twee		tweetekenklank
+m2hJlOKsaT	krak	hakwoord			hakwoord-mmkm
+KA98g1XJAu	viert	hakwoord			hakwoord-mkmm
+IwQPWEiHlL	rangen	zingwoord
+OxSdTunmeT	nichten	luchtwoord
+MNLGeo6Y2E	schenken	plankwoord
+Ft70mXTeKL	groei	aai-ooi-oei-woord
+KicibnA0Um	beest	langermaakwoord
+eH4J1o3Bb0	ijsschots	samenstelling	ijs+schots
+CZE29zp9z2	schilderij	ei-ij		klankgroepenwoord
+lWKcaztH1g	sprookje	verkleinwoord
+xsvhfKK6Ni	sullig	achtervoegsel
+zs8JJ2yY2Y	kerken	klankgroepenwoord	=mede		medeklinker
+A4Fzz7t9kR	schuifelen	eren-enen-elen
+m1epjdpU0A	gaaf	hakwoord			hakwoord-mkm
+cZ7ZWDaK69	verbouwen	voorvoegsel
+BwFb8PvLyn	knappen	klankgroepenwoord	=kort		korte-klank
+IZCFe3T3o4	kleven	klankgroepenwoord	=lang		lange-klank
+o0SZcr38tL	krijsen	klankgroepenwoord	=twee		tweetekenklank
+CNbNMDB96Q	krap	hakwoord			hakwoord-mmkm
+oJaq2R6vIm	vult	hakwoord			hakwoord-mkmm
+JXDcIJTI9Z	ringen	zingwoord
+WJ0Agwk10h	opdrachten	luchtwoord
+EwbfyDpOjy	slanke	plankwoord
+Dno6I9Sd7L	groeit	aai-ooi-oei-woord
+T4yYt79mCA	best	langermaakwoord
+jeNFeFsy8e	inpakpapier	samenstelling	inpak+papier
+eUQtGUAU8y	slijper	ei-ij
+roeCVWAhV4	spuitje	verkleinwoord
+w41vrDRVc3	tachtig	achtervoegsel
+hjvCb5ljex	kerker	klankgroepenwoord	=mede		medeklinker
+TXAWWg1Vfb	smikkelen	eren-enen-elen
+a1qyJO4649	gaan	hakwoord			hakwoord-mkm
+WhCiCgSm0U	verbouwing	voorvoegsel
+sBC2CZzOYZ	knikker	klankgroepenwoord	=kort		korte-klank
+t5JB7Zk981	knagen	klankgroepenwoord	=lang		lange-klank
+dkasExeYrn	kruimel	klankgroepenwoord	=twee		tweetekenklank
+2UB92CJSyH	kras	hakwoord			hakwoord-mmkm
+2bpiU2Yem7	waagt	hakwoord			hakwoord-mkmm
+Gi0jiVSygj	slinger	zingwoord
+U0KpWgC7DV	plichten	luchtwoord
+Q05Aj9jgYH	slinken	plankwoord
+QyVyTCLyCY	knoeit	aai-ooi-oei-woord
+bDsm7cVhhd	biet	langermaakwoord
+6Xf8bgmET8	jachtgebied	samenstelling	jacht+gebied
+CDPQTP7ovd	slijten	ei-ij
+nTUomubkWy	stokje	verkleinwoord
+Zodoz0eB6J	tijdig	achtervoegsel
+eqeBe9zBtS	kermis	klankgroepenwoord	=mede		medeklinker
+OTn7cgolsV	smokkelen	eren-enen-elen
+E7odPzhE7e	gaap	hakwoord			hakwoord-mkm
+tJzgi76XYY	verbranden	voorvoegsel
+tCyn9sq2FP	knippen	klankgroepenwoord	=kort		korte-klank
+qEqKUqBw8h	kogel	klankgroepenwoord	=lang		lange-klank
+tflF1msDQL	kruipen	klankgroepenwoord	=twee		tweetekenklank
+z7BKuptrk4	kreun	hakwoord			hakwoord-mmkm
+cK8eoihQZt	waakt	hakwoord			hakwoord-mkmm
+9uZiCEtkr4	springen	zingwoord
+bjKia6A6qb	rechte	luchtwoord
+bEZ4aa35dc	sprankel	plankwoord
+yTTLMTlzjM	loei	aai-ooi-oei-woord
+jZv6ws32hx	bont	langermaakwoord
+aBibXVg8Fk	jaargetijde	samenstelling	jaar+getijde
+42UQ1UlCUk	strijden	ei-ij
+IXGIOUAiAr	strookje	verkleinwoord
+R92pfNPQrK	treurig	achtervoegsel
+g3yBlKhQU9	klanten	klankgroepenwoord	=mede		medeklinker
+tock9TfteG	snorkelen	eren-enen-elen
+1ikoREipkG	gaar	hakwoord			hakwoord-mkm
+zLENDy8smF	verbrokkelen	voorvoegsel
+WjVOvYldZu	knoppen	klankgroepenwoord	=kort		korte-klank
+ANXDSovPzf	koken	klankgroepenwoord	=lang		lange-klank
+og4h6G6knb	leugen	klankgroepenwoord	=twee		tweetekenklank
+M7XkmjCbVF	krijg	hakwoord			hakwoord-mmkm
+rRzDKf0heE	weegt	hakwoord			hakwoord-mkmm
+jEc8YI6QoD	sprongen	zingwoord
+csHlA0WbbV	rechten	luchtwoord
+ibr6y9FTQH	sprankelt	plankwoord
+yap9MVImC6	loeit	aai-ooi-oei-woord
+878AzfFflE	boot	langermaakwoord
+1eeSv6LRKy	jonkvrouwen	samenstelling	jonk+vrouwen
+66L5BP5tNq	strijken	ei-ij
+STl6SMHY7t	stuitje	verkleinwoord
+uipGK2w7k7	twintig	achtervoegsel
+xMvYCMPncA	kletsen	klankgroepenwoord	=mede		medeklinker
+7R6vQhcUSs	snuffelen	eren-enen-elen
+ML7t8yqDvq	gaas	hakwoord			hakwoord-mkm
+dg9iwol5El	verbruiken	voorvoegsel
+RDgGlzWsi9	knuffel	klankgroepenwoord	=kort		korte-klank
+pBf9uScc2i	koker	klankgroepenwoord	=lang		lange-klank
+kcuyXPtWqA	leuke	klankgroepenwoord	=twee		tweetekenklank
+CtCsJr0KNv	krijs	hakwoord			hakwoord-mmkm
+NK1OAY9cm5	wens	hakwoord			hakwoord-mkmm
+jF4lWLvTmD	stangen	zingwoord
+J8P4b4dRP0	rechter	luchtwoord
+uyGOZrN5fz	stinken	plankwoord
+sU26eNOxBC	oei	aai-ooi-oei-woord
+b5BNhTTWQI	bot	langermaakwoord
+MPdqNyGXRr	kampeerterrein	samenstelling	kampeer+terrein
+7Knu43zpwL	tijdens	ei-ij
+Z6ZEAovaMK	stukje	verkleinwoord
+KOPSuLbaLK	verstandig	achtervoegsel
+H0mQQ9qQM4	klompen	klankgroepenwoord	=mede		medeklinker
+G8gy1h8kzq	spartelen	eren-enen-elen
+bQcxuZtarV	gaat	hakwoord			hakwoord-mkm
+YtdqLogZ6t	verdacht	voorvoegsel
+8PzewfuHnj	koffer	klankgroepenwoord	=kort		korte-klank
+xmbMMujuqE	kokos	klankgroepenwoord	=lang		lange-klank
+l05Eocd69X	liegen	klankgroepenwoord	=twee		tweetekenklank
+WOhoadOItb	krik	hakwoord			hakwoord-mmkm
+kWp9n6dILz	wesp	hakwoord			hakwoord-mkmm
+8prfyMSYOg	stengel	zingwoord
+V7aHlD6LOt	richten	luchtwoord
+DeagEv3qAS	stronken	plankwoord
+ZbPqxHFwKS	roei	aai-ooi-oei-woord
+uccLzGgvcL	bout	langermaakwoord		au-ou
+YVP30GrO88	kapsalon	samenstelling	kap+salon
+XTeosSJKbk	tijdelijk	ei-ij		achtervoegsel
+u7r1rxmSwq	tandje	verkleinwoord
+aqJ0px57sS	vettig	achtervoegsel
+n03F4KreWw	klooster	klankgroepenwoord	=mede		medeklinker
+pC4zum7y4N	spiegelen	eren-enen-elen
+DHF0QsDaBk	gas	hakwoord			hakwoord-mkm
+wgKhNYZIyK	verdachte	voorvoegsel
+gdoK1I15C3	koffie	klankgroepenwoord	=kort		korte-klank
+Py25CwDJa0	komen	klankgroepenwoord	=lang		lange-klank
+Re1cgrna74	lieve	klankgroepenwoord	=twee		tweetekenklank
+BpoH7SufEg	krom	hakwoord			hakwoord-mmkm
+EwaDOZxoWH	wijst	hakwoord			hakwoord-mkmm
+MrYny7mmhA	strenge	zingwoord
+RzpqWEKl7G	schachten	luchtwoord
+etTDCpkU2q	vinken	plankwoord
+ngjtkPZRkM	roeit	aai-ooi-oei-woord
+VhbbRQDldZ	buit	langermaakwoord
+wwit2PO5U7	kartelschaar	samenstelling	kartel+schaar
+wC8oTTf0dR	twijfelen	ei-ij		eren-enen-elen
+sePXKffqzn	toetje	verkleinwoord
+BLfEVZchiJ	vlekkerig	achtervoegsel
+s6gS6PIQVD	knarsen	klankgroepenwoord	=mede		medeklinker
+XsIuWKmS3g	sprankelen	eren-enen-elen
+TI0Qb8iULc	gauw	hakwoord		au-ou	hakwoord-mkm
+jJ2h2CZk3l	verdampen	voorvoegsel
+PhLOIKKWDd	korrel	klankgroepenwoord	=kort		korte-klank
+iEo7FQnqZv	kopen	klankgroepenwoord	=lang		lange-klank
+GL4l2bJbEG	liever	klankgroepenwoord	=twee		tweetekenklank
+uFE3VKGiAx	kroon	hakwoord			hakwoord-mmkm
+llrGbWFbZp	wint	hakwoord			hakwoord-mkmm
+vWSQh5WAIt	strenger	zingwoord
+yE89b7sHDY	slechte	luchtwoord
+GjyDC53o8Y	vonken	plankwoord
+1AMWTsxsZd	schroeit	aai-ooi-oei-woord
+TSmc5MczZs	bult	langermaakwoord
+FCzpymZXn2	kauwgom	samenstelling	kauw+gom
+URtfGXAI5M	vijand	ei-ij
+GAY2ektgqd	veldje	verkleinwoord
+QdphnerBiR	vlijtig	achtervoegsel
+teBUU2nlQl	knipsel	klankgroepenwoord	=mede		medeklinker
+xtl9xwH9CL	sprokkelen	eren-enen-elen
+ZHH72AEEQq	geef	hakwoord			hakwoord-mkm
+E16xTwtqqd	verdelen	voorvoegsel
+vyGaVlH6k2	krassen	klankgroepenwoord	=kort		korte-klank
+3DtHeKojqe	koper	klankgroepenwoord	=lang		lange-klank
+6wwn4q9cbs	lijnen	klankgroepenwoord	=twee		tweetekenklank
+giMh9wapum	kroos	hakwoord			hakwoord-mmkm
+Nadgb2JsJO	wipt	hakwoord			hakwoord-mkmm
+0PIawvR0uy	tangen	zingwoord
+TFXGrxgzcl	slechter	luchtwoord
+5LhCeUJ5ik	wankel	plankwoord
+5YRUxCTb6O	snoei	aai-ooi-oei-woord
+0L9rIaj5jQ	buurt	langermaakwoord
+2c0Rqtm7ok	keihard	samenstelling	kei+hard
+yVU1lXGmc2	vijftig	ei-ij		achtervoegsel
+k8FgNmqezl	vinkjes	verkleinwoord
+ilB97744F4	vochtig	achtervoegsel
+8lSsuiO6WG	kompas	klankgroepenwoord	=mede		medeklinker
+zPiDdyybd7	strompelen	eren-enen-elen
+3mHa8WkXNU	geen	hakwoord			hakwoord-mkm
+PMVCTjya4B	verdienen	voorvoegsel
+xkAwFHAaUW	krukken	klankgroepenwoord	=kort		korte-klank
+wL7vOUDagc	kraken	klankgroepenwoord	=lang		lange-klank
+BHHKBqnOHg	loeren	klankgroepenwoord	=twee		tweetekenklank
+dBRy3c4xlZ	krop	hakwoord			hakwoord-mmkm
+GHQk3O7558	wist	hakwoord			hakwoord-mkmm
+oHzT4UbCcl	tongen	zingwoord
+l2tRPUFVAR	spechten	luchtwoord
+a9hJ6Lcirq	wankelt	plankwoord
+qx621zYIeN	sproei	aai-ooi-oei-woord
+ZCnzaXzxQe	duit	langermaakwoord
+aO7kIWk6Em	klankbord	samenstelling	klank+bord
+y0qZWbl3e0	vijl	ei-ij
+4AlCiIVykC	vlechtjes	verkleinwoord
+HG3TWg4nEL	vorig	achtervoegsel
+4YCB7FhmsI	korter	klankgroepenwoord	=mede		medeklinker
+eAmgHvg9Ho	struikelen	eren-enen-elen
+8NRiEuEMfu	geit	hakwoord		ei-ij	hakwoord-mkm
+0k2TzTcANP	verdieping	voorvoegsel
+U0L38rBXrl	krullen	klankgroepenwoord	=kort		korte-klank
+u3x8Ye7YtD	kranen	klankgroepenwoord	=lang		lange-klank
+W0XMtuDoaS	luilak	klankgroepenwoord	=twee		tweetekenklank
+4MHcG1og3P	kruim	hakwoord			hakwoord-mmkm
+NSagVGTAzE	woont	hakwoord			hakwoord-mkmm
+U89Y9Mj7iE	vangen	zingwoord
+vopbKNr6cF	tochten	luchtwoord
+CvhQSFQJft	wenken	plankwoord
+eo0tK2SPsz	sproeit	aai-ooi-oei-woord
+nDAa7tC36Y	fout	langermaakwoord		au-ou
+ftP4MgVocJ	kleedkamer	samenstelling	kleed+kamer
+JRfm3gicuB	voorbij	ei-ij
+43EjjSeGtj	vliegjes	verkleinwoord
+2dRBWeCnS7	vrijwillig	achtervoegsel
+jqQLow0Dmv	kosten	klankgroepenwoord	=mede		medeklinker
+dNtCvylFv4	treuzelen	eren-enen-elen
+gXxQb2XAje	gek	hakwoord			hakwoord-mkm
+8fwOQwVxPM	verdoven	voorvoegsel
+hq283mVehB	kudde	klankgroepenwoord	=kort		korte-klank
+XJ1YCBE3uB	krater	klankgroepenwoord	=lang		lange-klank
+j6oUyrxjYS	meiden	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+e4jk875Esy	kruip	hakwoord			hakwoord-mmkm
+las9PzQ2Z9	wuift	hakwoord			hakwoord-mkmm
+W4XQrlkgoa	vinger	zingwoord
+xyUmbBTtpy	vachten	luchtwoord
+m4csYVqGA7	winkel	plankwoord
+Bo4z6WqV6E	stoeit	aai-ooi-oei-woord
+f5z8d2WVvF	friet	langermaakwoord
+RfFA7CSX7U	kleurrijk	samenstelling	kleur+rijk
+zWvS7jbsZH	woestijn	ei-ij		klankgroepenwoord
+KZzrxB1Jk3	vriendje	verkleinwoord
+dJeYRKmpfV	waardig	achtervoegsel
+MnmsldaKzt	kostuum	klankgroepenwoord	=mede		medeklinker
+JMgddVtiHg	trommelen	eren-enen-elen
+LYuNSyH40Z	geus	hakwoord			hakwoord-mkm
+O42vmnMgEk	verdrag	voorvoegsel
+tDwHcZyntv	ladder	klankgroepenwoord	=kort		korte-klank
+Dd0BpvYGae	krekel	klankgroepenwoord	=lang		lange-klank
+qtaPrLktl9	meubel	klankgroepenwoord	=twee		tweetekenklank
+hYSgGiKjpH	kruis	hakwoord			hakwoord-mmkm
+3G1lVqjQ0B	zaagt	hakwoord			hakwoord-mkmm
+PjGKkXeifj	wangen	zingwoord
+AZIxrPUBKx	vechten	luchtwoord
+ClUYQGZqwJ	winkelier	plankwoord
+qXXNep6jzO	bloeien	aai-ooi-oei-woord
+L7YksiOOrr	fruit	langermaakwoord
+sAYPgQncT3	klittenband	samenstelling	klitten+band
+AvFVTRitIw	zijde	ei-ij
+1sZxpmOKCz	wijsje	verkleinwoord
+tw3OVch6sa	wollig	achtervoegsel
+X17MYmeeop	kranten	klankgroepenwoord	=mede		medeklinker
+CNQyLBcO8w	twinkelen	eren-enen-elen
+LoewQv4xXx	giet	hakwoord			hakwoord-mkm
+EX676fhOyk	verdriet	voorvoegsel
+1rKzBD8hAJ	leggen	klankgroepenwoord	=kort		korte-klank
+ihNjCSanU6	kronen	klankgroepenwoord	=lang		lange-klank
+gUZIs2rZ0v	meute	klankgroepenwoord	=twee		tweetekenklank
+ghN2gQb5Xa	kruk	hakwoord			hakwoord-mmkm
+ZxMe9j0wBO	zakt	hakwoord			hakwoord-mkmm
+92X1rQecqX	zanger	zingwoord
+VbRcvg3dZ0	vlechten	luchtwoord
+SzzmVpI7g6	winkels	plankwoord
+g5vAPoEKl9	boeien	aai-ooi-oei-woord
+qnhh1bP0aF	gast	langermaakwoord
+1PuYD7LdqU	knalrood	samenstelling	knal+rood
+JLv4YtjqA4	windje	verkleinwoord
+iNmQ151N0q	zalig	achtervoegsel
+VKB6t0M19n	kristal	klankgroepenwoord	=mede		medeklinker
+cPK9hZBrxq	wandelen	eren-enen-elen
+palzJHiArE	gif	hakwoord			hakwoord-mkm
+0QZiEI4L01	verdrietig	voorvoegsel		achtervoegsel
+eLfbL9TJx3	lekken	klankgroepenwoord	=kort		korte-klank
+YcCiAd7iMt	kwaken	klankgroepenwoord	=lang		lange-klank
+nKmnPIrjOa	moeras	klankgroepenwoord	=twee		tweetekenklank
+fQhOnvlQKn	krul	hakwoord			hakwoord-mmkm
+HQR4rPUr4M	zeemt	hakwoord			hakwoord-mkmm
+XoxL4565Ad	zangeres	zingwoord
+wqHRvg6sKs	vluchten	luchtwoord
+VpBAa7dyZX	zinken	plankwoord
+ES5csDmcYV	gloeien	aai-ooi-oei-woord
+8rW1eXcP93	gat	langermaakwoord
+7yoDbAbMnL	knijptang	samenstelling	knijp+tang
+iSAu1yFeWk	worstje	verkleinwoord
+zh9Gt1FrZT	zanderig	achtervoegsel
+BeY0x0UYBq	kwartier	klankgroepenwoord	=mede		medeklinker
+eVKe6vfWqq	wankelen	eren-enen-elen
+ZJmtRLp9si	gok	hakwoord			hakwoord-mkm
+U7ebe1T4BX	verdringen	voorvoegsel
+abkDHtubqc	lekker	klankgroepenwoord	=kort		korte-klank
+m73fKqnnhT	kweken	klankgroepenwoord	=lang		lange-klank
+pD6v33TMEr	niezen	klankgroepenwoord	=twee		tweetekenklank
+1mHpxWptm6	kwal	hakwoord			hakwoord-mmkm
+iCmiVvIHCH	zeept	hakwoord			hakwoord-mkmm
+FZCCrYrUid	zingen	zingwoord
+018LFcNzsT	vruchten	luchtwoord
+iQCPtWCa4X	zwenken	plankwoord
+k0ElZoce7h	groeien	aai-ooi-oei-woord
+R1I1PbFTRt	geest	langermaakwoord
+QGTaybFsA9	knuffelbeer	samenstelling	knuffel+beer
+CMCndRbIBf	zusje	verkleinwoord
+jw23hPk8hA	zestig	achtervoegsel
+UrUwoPNQhb	kwetsen	klankgroepenwoord	=mede		medeklinker
+HNUnqeUAMf	wiebelen	eren-enen-elen
+qHGEgbvNRw	goot	hakwoord			hakwoord-mkm
+Iyl7FPx1fH	verdrinken	voorvoegsel
+bIMZyf8Fvr	lekkernij	klankgroepenwoord	=kort		korte-klank
+MwyuFpafmX	lade	klankgroepenwoord	=lang		lange-klank
+jYvMwSNWEP	oever	klankgroepenwoord	=twee		tweetekenklank
+V71x2M5WoX	plan	hakwoord			hakwoord-mmkm
+VnJM2DkDKg	zoeft	hakwoord			hakwoord-mkmm
+Isdh70tGnP	zwanger	zingwoord
+fSEgSlkqVl	wachten	luchtwoord
+Lclxw8MbcC	knoeien	aai-ooi-oei-woord
+j3JP8t9NQM	gist	langermaakwoord
+XAZQy4ggnY	knutselboek	samenstelling	knutsel+boek
+vzvR7LRxp0	bekertje	verkleinwoord
+QLcyJ3OCTA	zeventig	achtervoegsel
+ex0yjV2Gx8	laarzen	klankgroepenwoord	=mede		medeklinker
+ItIfxRfLCS	wikkelen	eren-enen-elen
+OLK9JmxWpG	gum	hakwoord			hakwoord-mkm
+xaf3Qf9Qqq	verdunnen	voorvoegsel
+gvcWn3MgT7	letter	klankgroepenwoord	=kort		korte-klank
+0qq4L40AHp	later	klankgroepenwoord	=lang		lange-klank
+vraQ76psED	onthouden	klankgroepenwoord	=twee		tweetekenklank
+dy50ENEJuE	plas	hakwoord			hakwoord-mmkm
+RGr1IWLF3x	zoekt	hakwoord			hakwoord-mkmm
+llQsybAzvg	wachter	luchtwoord
+bvhdnG9pgv	knoeier	aai-ooi-oei-woord
+g1iQVOIe57	groot	langermaakwoord
+ZJaJjPyIqZ	koekkruimels	samenstelling	koek+kruimels
+XVagVQ5uno	deurtje	verkleinwoord
+p9vF4Tjt8A	zielig	achtervoegsel
+cFTYS7MYtM	landen	klankgroepenwoord	=mede		medeklinker
+DAJeImUp3m	winkelen	eren-enen-elen
+wHNxSQuQB6	guur	hakwoord			hakwoord-mkm
+cjZCFq0Kdt	verdwaal	voorvoegsel
+4UQ6rWzfIb	liggen	klankgroepenwoord	=kort		korte-klank
+HBD4LD4ykf	lenen	klankgroepenwoord	=lang		lange-klank
+wRRjd6LG8x	ouder	klankgroepenwoord	=twee		tweetekenklank
+TgxDKeZWd1	plein	hakwoord		ei-ij	hakwoord-mmkm
+i4YECkOiu2	zoemt	hakwoord			hakwoord-mkmm
+iVudHYtwHk	zachte	luchtwoord
+p0mOuC8JBq	koeien	aai-ooi-oei-woord
+QEIXINa7V0	grot	langermaakwoord
+kLFcnJsFGp	koektrommel	samenstelling	koek+trommel
+9iflgYfMUo	eitje	verkleinwoord
+JyXVVhS5Uc	zonnig	achtervoegsel
+3G2drSLqag	lantaarn	klankgroepenwoord	=mede		medeklinker
+LYdG6sYfdb	wisselen	eren-enen-elen
+4Q7TW6L36I	haag	hakwoord			hakwoord-mkm
+O1zQQR1vOi	verdwalen	voorvoegsel
+KT9DT549lC	lokken	klankgroepenwoord	=kort		korte-klank
+8Wp6Pj0aIc	lepel	klankgroepenwoord	=lang		lange-klank
+xu20QQVxmZ	ouders	klankgroepenwoord	=twee		tweetekenklank
+FFybqslr9w	pluim	hakwoord			hakwoord-mmkm
+AjQBaDX4bC	zoent	hakwoord			hakwoord-mkmm
+TnkzoGNDut	zachter	luchtwoord
+WLfBrCEXmd	loeien	aai-ooi-oei-woord
+lTd77jBXCr	haast	langermaakwoord
+oaMKf1mQHs	kruispunt	samenstelling	kruis+punt
+jqjgukGyq0	enkeltje	verkleinwoord
+AYJmxOOWx7	zorgvuldig	achtervoegsel
+UP9kmdYB4s	lente	klankgroepenwoord	=mede		medeklinker
+7US2HbYB5p	zwijmelen	eren-enen-elen
+VL47Vhz6Mr	haak	hakwoord			hakwoord-mkm
+iyh9UUYL5S	verdwenen	voorvoegsel
+HkGK1Yzyj6	lossen	klankgroepenwoord	=kort		korte-klank
+GbYiSTTMwI	leren	klankgroepenwoord	=lang		lange-klank
+h8DG818B3Z	pauze	klankgroepenwoord	=twee	au-ou	tweetekenklank
+EbfqyHhDd5	pluis	hakwoord			hakwoord-mmkm
+Kp8Ehl8ui3	zoomt	hakwoord			hakwoord-mkmm
+u4RbXw4fmQ	zochten	luchtwoord
+eusOsASqJN	moeizaam	aai-ooi-oei-woord
+Df3PinbvXL	haat	langermaakwoord
+EB3BgA1DrK	leerboek	samenstelling	leer+boek
+w72sdh7pv0	foldertje	verkleinwoord
+DEplmqPOyz	zuinig	achtervoegsel
+aQIXe2tUfn	liefde	klankgroepenwoord	=mede		medeklinker
+iwnRQxzyVT	haan	hakwoord			hakwoord-mkm
+cjmxFK7Cw4	verfraaien	voorvoegsel
+YKT9z2g7lY	lukken	klankgroepenwoord	=kort		korte-klank
+I81RBFhGyC	leven	klankgroepenwoord	=lang		lange-klank
+zcg6z0QQdE	peuter	klankgroepenwoord	=twee		tweetekenklank
+6tBB6q9K6j	praat	hakwoord			hakwoord-mmkm
+f8WDY7Sp04	zuchten	luchtwoord
+l7v2dojIP9	roeien	aai-ooi-oei-woord
+tvBjfFDRDU	hart	langermaakwoord
+g9khSHgeL8	leeuwenkooien	samenstelling	leeuwen+kooien
+psgmp0o5l2	geintje	verkleinwoord
+IbdS4tBqrG	avontuurlijk	achtervoegsel
+eUtvNhgtgW	liften	klankgroepenwoord	=mede		medeklinker
+Xsp3rdSIQ7	haar	hakwoord			hakwoord-mkm
+4W8nV9xfdW	verfrissend	voorvoegsel
+IOOwwnHz5y	messen	klankgroepenwoord	=kort		korte-klank
+wtGYlbLhWh	lezen	klankgroepenwoord	=lang		lange-klank
+rRIpvQGXRO	ploegen	klankgroepenwoord	=twee		tweetekenklank
+e8FEAIxXRF	prijs	hakwoord		ei-ij	hakwoord-mmkm
+x7jPCoZCS3	zwachtels	luchtwoord
+5zHUrbKFmS	schroeien	aai-ooi-oei-woord
+xKEnFTcyl4	heet	langermaakwoord
+ACB8g2717c	leeuwenpak	samenstelling	leeuwen+pak
+ZiwjJHwnEF	heuveltje	verkleinwoord
+jqHAaff3gr	dadelijk	achtervoegsel
+z0Nl3uLm45	mantel	klankgroepenwoord	=mede		medeklinker
+daRnW0pede	haas	hakwoord			hakwoord-mkm
+vljJdByjoP	vergaan	voorvoegsel
+8UpomfjPWs	midden	klankgroepenwoord	=kort		korte-klank
+UojxiMgTG1	lokaal	klankgroepenwoord	=lang		lange-klank
+FkvkT1lPnz	poeder	klankgroepenwoord	=twee		tweetekenklank
+S32LPr9m0x	proef	hakwoord			hakwoord-mmkm
+ImyA6bq2KH	ach	luchtwoord
+6bVN2jW10y	snoeien	aai-ooi-oei-woord
+E6ySujipR3	herfst	langermaakwoord
+mUIbzjmXwi	leeuwenrots	samenstelling	leeuwen+rots
+XdGMYsirts	karweitje	verkleinwoord
+nRL8wDpVRg	dierlijk	achtervoegsel
+szpGLG1ncJ	markten	klankgroepenwoord	=mede		medeklinker
+bdzHZ6lSS3	hak	hakwoord			hakwoord-mkm
+7W73wAYSa4	vergaderen	voorvoegsel
+T55nwQo6Vz	missen	klankgroepenwoord	=kort		korte-klank
+xccwWYiMkk	lopen	klankgroepenwoord	=lang		lange-klank
+6ChAcYKvg0	poezen	klankgroepenwoord	=twee		tweetekenklank
+daPyYLyN5b	prop	hakwoord			hakwoord-mmkm
+Z79lcNc0Ls	joch	luchtwoord
+FkCkWnUUqa	sproeien	aai-ooi-oei-woord
+nRLNTL3EWE	hert	langermaakwoord
+iRvPyrjV4c	leeuwentemmer	samenstelling	leeuwen+temmer
+lMIu7jbNtZ	kleintje	verkleinwoord
+FSXxFRp5VK	draaglijk	achtervoegsel
+3sKkNyA5og	marmer	klankgroepenwoord	=mede		medeklinker
+TkK81O9r58	hal	hakwoord			hakwoord-mkm
+nQO2H9h41B	vergadering	voorvoegsel
+uabO7iGgSg	modder	klankgroepenwoord	=kort		korte-klank
+6hz4VGrnZh	lozen	klankgroepenwoord	=lang		lange-klank
+A3pjidmvUD	prijzen	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+JfznToys0c	pruim	hakwoord			hakwoord-mmkm
+8Ja7rrfpVG	lach	luchtwoord
+uPS2fxH5FJ	sproeier	aai-ooi-oei-woord
+M4hGhh5Hcr	hout	langermaakwoord		au-ou
+bkkm6wOn0Y	lichtblauw	samenstelling	licht+blauw
+55frXxl6my	kleurtje	verkleinwoord
+KbzOAjsajO	eerlijk	achtervoegsel
+VyW6Zw6QAo	masker	klankgroepenwoord	=mede		medeklinker
+eAKBRh6zDZ	ham	hakwoord			hakwoord-mkm
+ItxxG15Rm7	vergelijken	voorvoegsel		ei-ij
+t5r7Gg5vVm	mokken	klankgroepenwoord	=kort		korte-klank
+7CTe7Mcx2W	mager	klankgroepenwoord	=lang		lange-klank
+hSWTo1ACDr	proeven	klankgroepenwoord	=twee		tweetekenklank
+CFTjTYbN9i	prul	hakwoord			hakwoord-mmkm
+mA5KRwtmbJ	och	luchtwoord
+p5iRzcdLqL	sproeiers	aai-ooi-oei-woord
+YmUZCCtGNC	hut	langermaakwoord
+n6WwF2vxI8	lichtknop	samenstelling	licht+knop
+IQ2BHvusnN	kraantje	verkleinwoord
+OILpAiplBP	eigenlijk	achtervoegsel
+kK7NUYJdwm	meester	klankgroepenwoord	=mede		medeklinker
+LyubjzORV5	hap	hakwoord			hakwoord-mkm
+yDvXnNtAya	vergelijking	voorvoegsel
+1ChZQLxyD9	mollen	klankgroepenwoord	=kort		korte-klank
+29kmoRGIMb	maken	klankgroepenwoord	=lang		lange-klank
+4X4pzRkrzh	reiger	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+42PPaRsUFy	schraal	hakwoord			hakwoord-mmkm
+Q06T6sg24v	pech	luchtwoord
+D5Cv8MfsNb	stoeien	aai-ooi-oei-woord
+8T6JEGeX82	juist	langermaakwoord
+rw0cMrmNS0	lichtsein	samenstelling	licht+sein
+9KH8WrOYTY	kroontje	verkleinwoord
+5JPJkBzYVS	feestelijk	achtervoegsel
+3QNEbc110B	melden	klankgroepenwoord	=mede		medeklinker
+8lds5JqW5G	hees	hakwoord			hakwoord-mkm
+SidKeFFooj	vergeven	voorvoegsel
+8CYBQUwgJ1	motten	klankgroepenwoord	=kort		korte-klank
+ODfBle3r96	malen	klankgroepenwoord	=lang		lange-klank
+tknORiRpUd	reizen	klankgroepenwoord	=twee		tweetekenklank
+0JnT3oJ7FF	schram	hakwoord			hakwoord-mmkm
+3Wshsrv3Mb	toch	luchtwoord
+6wpg46KxVI	kaart	langermaakwoord
+shPAitkLwW	linkerschouder	samenstelling	linker+schouder
+tH1WKAnEYq	leeuwtje	verkleinwoord
+gtRwW446y5	feitelijk	achtervoegsel
+BxewNeoRNT	mensen	klankgroepenwoord	=mede		medeklinker
+30XNWuMH0w	heg	hakwoord			hakwoord-mkm
+0Y6PFKf7YE	vergif	voorvoegsel
+yybWZRTAaC	muggen	klankgroepenwoord	=kort		korte-klank
+egAYNxH3et	manen	klankgroepenwoord	=lang		lange-klank
+K7CcchCvCI	rijmen	klankgroepenwoord	=twee		tweetekenklank
+IIYAY6JfOv	schrijf	hakwoord			hakwoord-mmkm
+8BdM23KguM	zich	luchtwoord
+WSQX02BpfK	kaft	langermaakwoord
+Ywu74azqe1	looppad	samenstelling	loop+pad
+XxHWykiRNB	mobieltje	verkleinwoord
+xrfqlEjGQF	hartelijk	achtervoegsel
+UBvMQi927Y	merken	klankgroepenwoord	=mede		medeklinker
+oKxNRsHnoJ	hek	hakwoord			hakwoord-mkm
+EfTpXsUGDP	vergissen	voorvoegsel
+EK3SYNrokw	mussen	klankgroepenwoord	=kort		korte-klank
+bUJhtWWIJb	merel	klankgroepenwoord	=lang		lange-klank
+0KXcY4xUyW	roepen	klankgroepenwoord	=twee		tweetekenklank
+P1DEcXCz0N	schrik	hakwoord			hakwoord-mmkm
+ZJPu8dGwtk	kant	langermaakwoord
+TGqdyURoXt	luchtballon	samenstelling	lucht+ballon
+lgwTWCwQsk	nieuwtje	verkleinwoord
+PKCJrLK99W	heerlijk	achtervoegsel
+1v45r7GdrF	metselaar	klankgroepenwoord	=mede		medeklinker
+1ATHVN9Kad	hen	hakwoord			hakwoord-mkm
+lvcACMR633	vergroot	voorvoegsel
+xgqbxT6MmO	offeren	klankgroepenwoord	=kort		korte-klank
+AdYGUOwo4r	meten	klankgroepenwoord	=lang		lange-klank
+1gjldNWGBb	roeren	klankgroepenwoord	=twee		tweetekenklank
+N9IZgWwjS6	schroef	hakwoord			hakwoord-mmkm
+5uU4fz7qWD	kat	langermaakwoord
+OFTL7m1lza	luipaard	samenstelling	lui+paard
+SA3yPSUjpi	onderdeeltje	verkleinwoord
+9fENCRozBJ	hinderlijk	achtervoegsel
+aup1pKXNjJ	miljoen	klankgroepenwoord	=mede		medeklinker
+dPQjl1Yyvi	hes	hakwoord			hakwoord-mkm
+Cm1aLvXPO3	verhaal	voorvoegsel
+lkbfsFAxoW	pakken	klankgroepenwoord	=kort		korte-klank
+suYrw16sCO	mezen	klankgroepenwoord	=lang		lange-klank
+YFRV9ujFH1	ruiken	klankgroepenwoord	=twee		tweetekenklank
+wyAAf2mcWQ	sjaal	hakwoord			hakwoord-mmkm
+YNi2DTzOI4	keet	langermaakwoord
+98I2HLm0DY	marktplein	samenstelling	markt+plein
+oG0rL25Xtv	oventje	verkleinwoord
+xvJHRWSK35	huiselijk	achtervoegsel
+2k7AS7cGYM	minder	klankgroepenwoord	=mede		medeklinker
+lLXUb5HPm4	heup	hakwoord			hakwoord-mkm
+MvwecHYCuj	verhalen	voorvoegsel
+7FmUnU7JZL	pannen	klankgroepenwoord	=kort		korte-klank
+wor5JYoE3V	model	klankgroepenwoord	=lang		lange-klank
+fD0qa4NIUa	ruilen	klankgroepenwoord	=twee		tweetekenklank
+DrS3xCCCWn	sjeik	hakwoord		ei-ij	hakwoord-mmkm
+sQ4PEMKEA7	kist	langermaakwoord
+UdEmzzGs7x	melkboer	samenstelling	melk+boer
+9I07PkA8JC	pauwtje	verkleinwoord
+FDLC2WeYod	huishoudelijk	achtervoegsel
+30G9SXLX11	minstens	klankgroepenwoord	=mede		medeklinker
+giMKyxn4lR	heus	hakwoord			hakwoord-mkm
+9vpimpdJsd	verhelderen	voorvoegsel
+EmZ43Eg48C	passen	klankgroepenwoord	=kort		korte-klank
+qbAlMG97nZ	modern	klankgroepenwoord	=lang		lange-klank
+9kuJxl60qT	ruiter	klankgroepenwoord	=twee		tweetekenklank
+wgPy7zCfJm	slaaf	hakwoord			hakwoord-mmkm
+laIcaE3r6l	klant	langermaakwoord
+3avcVxFEEx	melkflessen	samenstelling	melk+flessen
+2goDlDFHKS	pleintje	verkleinwoord
+VfNV2WZPMK	huwelijk	achtervoegsel
+padRWzM4cR	monster	klankgroepenwoord	=mede		medeklinker
+29zHpxo2ui	hier	hakwoord			hakwoord-mkm
+VK0Zd8tC4Z	verheugen	voorvoegsel
+g1XsA1OlS5	perron	klankgroepenwoord	=kort		korte-klank
+hXpzyi57nz	molen	klankgroepenwoord	=lang		lange-klank
+BQMiXxRmEt	scheiden	klankgroepenwoord	=twee		tweetekenklank
+tLqhRuiCfF	slaag	hakwoord			hakwoord-mmkm
+QtspIVS3Of	kluit	langermaakwoord
+ZYvP6uYflp	melktand	samenstelling	melk+tand
+lapzg75kBJ	pleistertje	verkleinwoord
+922kP9atDj	jaarlijks	achtervoegsel
+tBzgWM66TL	monsters	klankgroepenwoord	=mede		medeklinker
+yGFaXbcdlY	hijg	hakwoord			hakwoord-mkm
+QeQTEy9jCR	verhinderen	voorvoegsel
+dZpnSoL2Cj	petten	klankgroepenwoord	=kort		korte-klank
+E3Fit2mCww	motief	klankgroepenwoord	=lang		lange-klank
+G3hzlIHLj0	scheuren	klankgroepenwoord	=twee		tweetekenklank
+o9RLMyUp9E	slaan	hakwoord			hakwoord-mmkm
+GzjIdOQJV0	koest	langermaakwoord
+Zk6Pl0ZwtX	middagpauze	samenstelling	middag+pauze
+SKphiPOQd5	poffertje	verkleinwoord
+UDbUXRAJRy	klaaglijk	achtervoegsel
+61aOY7MeBn	montuur	klankgroepenwoord	=mede		medeklinker
+gQQTALznN3	hik	hakwoord			hakwoord-mkm
+dJPZhnrZRA	verhitten	voorvoegsel
+Vwy4wm6Qox	pikken	klankgroepenwoord	=kort		korte-klank
+2b8hasAHNp	muren	klankgroepenwoord	=lang		lange-klank
+9N8xehV1hW	scheuten	klankgroepenwoord	=twee		tweetekenklank
+JdO8HQeVOW	slaap	hakwoord			hakwoord-mmkm
+9taP3QAwlg	komst	langermaakwoord
+KVjHTRtZ7i	muisstil	samenstelling	muis+stil
+FwmgJkckEM	prooitje	verkleinwoord
+mBNhDDdAQT	kwalijk	achtervoegsel
+oFyxOnRXTw	morgen	klankgroepenwoord	=mede		medeklinker
+qhchjAYXSz	hoef	hakwoord			hakwoord-mkm
+Z4Aw39MlDl	verhuizen	voorvoegsel
+dSjlFfiKOd	plakken	klankgroepenwoord	=kort		korte-klank
+Prt1L38CO3	muziek	klankgroepenwoord	=lang		lange-klank
+TGhEmX65bV	schieten	klankgroepenwoord	=twee		tweetekenklank
+50Kwzef3GE	slak	hakwoord			hakwoord-mmkm
+XD2f1mG9G6	kort	langermaakwoord
+qdBZi1Vx3L	muziekstuk	samenstelling	muziek+stuk
+fNqneSytCz	rommeltje	verkleinwoord
+ys8197FVOS	landelijk	achtervoegsel
+9PwgB4r7tk	morsen	klankgroepenwoord	=mede		medeklinker
+Hek9wVCaJB	hoek	hakwoord			hakwoord-mkm
+UJePbJ4WlI	verhuizer	voorvoegsel
+E8nkOwF6bX	plannen	klankgroepenwoord	=kort		korte-klank
+FKY4pSbfBp	nader	klankgroepenwoord	=lang		lange-klank
+4VuZYMupy9	schoenen	klankgroepenwoord	=twee		tweetekenklank
+zrhMe1dh4j	slik	hakwoord			hakwoord-mmkm
+BJHOnhgUVL	kost	langermaakwoord
+MLeelljJgA	nachtlampje	samenstelling	nacht+lampje
+8XjP8nupBC	schaartje	verkleinwoord
+ijgvZj5DMr	lelijk	achtervoegsel
+BPwb9BNwGn	moskee	klankgroepenwoord	=mede		medeklinker
+7kyxBt4Uat	hof	hakwoord			hakwoord-mkm
+H80LHnnZgv	verhuizingen	voorvoegsel
+6EyOIS7xtC	plassen	klankgroepenwoord	=kort		korte-klank
+QpJln2YrnT	nagels	klankgroepenwoord	=lang		lange-klank
+omddQTDgB2	schouder	klankgroepenwoord	=twee		tweetekenklank
+IorBu1hW84	slim	hakwoord			hakwoord-mmkm
+OnGaWqYAiT	koudst	langermaakwoord
+1pD2rXS0P3	nagelvijl	samenstelling	nagel+vijl
+8WFMz1F7Tu	schoentje	verkleinwoord
+7jQ4kDotSj	misselijk	achtervoegsel
+OpQc5KsXHs	naalden	klankgroepenwoord	=mede		medeklinker
+VrwGLEmcYD	hok	hakwoord			hakwoord-mkm
+QqtgbZi4oe	verjagen	voorvoegsel
+hWfQwzLF69	ploffen	klankgroepenwoord	=kort		korte-klank
+5mSzeKOYpe	nemen	klankgroepenwoord	=lang		lange-klank
+mMiTvuIqPC	schrijden	klankgroepenwoord	=twee		tweetekenklank
+iuwmzMPYzB	sloeg	hakwoord			hakwoord-mmkm
+wtc41QFQ6n	krant	langermaakwoord
+ZmO5YXmamk	najaar	samenstelling	na+jaar
+EXnKT2Ul9L	schuurtje	verkleinwoord
+nttFJwZVx7	moeilijk	achtervoegsel
+GeOam2H0mf	nerveus	klankgroepenwoord	=mede		medeklinker
+5PZn3bVxaD	hol	hakwoord			hakwoord-mkm
+iXcefVuhHr	verkeer	voorvoegsel
+yr6IhBP1DL	plukken	klankgroepenwoord	=kort		korte-klank
+cKRDjVEIml	neven	klankgroepenwoord	=lang		lange-klank
+CUzstmX11s	schrijven	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+nHciIIGKZm	sloep	hakwoord			hakwoord-mmkm
+tZTLWdVMpx	kreeft	langermaakwoord
+zXz6gNF02f	neushoorn	samenstelling	neus+hoorn
+9gs9FHMETy	sleuteltje	verkleinwoord
+jZIafUudnK	natuurlijk	achtervoegsel
+LWX6znHFu2	normaal	klankgroepenwoord	=mede		medeklinker
+wVfYT75nts	hoog	hakwoord			hakwoord-mkm
+M3fbEJf894	verkeerd	voorvoegsel
+brDQA0dzOx	puffen	klankgroepenwoord	=kort		korte-klank
+3mMlGMQ2r5	ober	klankgroepenwoord	=lang		lange-klank
+ITFrxd3j2v	schrijver	klankgroepenwoord	=twee		tweetekenklank
+zTZybOJjfP	slok	hakwoord			hakwoord-mmkm
+ytEms0gv4X	krijt	langermaakwoord		ei-ij
+rwdJgT2OQA	nieuwjaar	samenstelling	nieuw+jaar
+YxseuMHjFy	spreeuwtje	verkleinwoord
+75YBUuRccr	duidelijk	achtervoegsel
+khT2Y2JoNJ	oogsten	klankgroepenwoord	=mede		medeklinker
+hcnRkoixxZ	hoon	hakwoord			hakwoord-mkm
+q54qyEEHzE	verkering	voorvoegsel
+ImCziIWjKa	putten	klankgroepenwoord	=kort		korte-klank
+KT4UZ7wnFm	optreden	klankgroepenwoord	=lang		lange-klank
+thrNyz9WfM	schroeven	klankgroepenwoord	=twee		tweetekenklank
+hF0wHjZk9s	sloom	hakwoord			hakwoord-mmkm
+pgKCS985hW	kwast	langermaakwoord
+QymzNKlSoR	nieuwsbericht	samenstelling	nieuws+bericht
+DBHpkjuoUW	steentje	verkleinwoord
+rWJ2dJZKlx	oostelijk	achtervoegsel
+nOAhN7mkGv	oosten	klankgroepenwoord	=mede		medeklinker
+4ayu1BzbPK	hoop	hakwoord			hakwoord-mkm
+LNL38ic2N8	verkiezing	voorvoegsel
+6WcZXXWFGv	puzzel	klankgroepenwoord	=kort		korte-klank
+c5NxGNJRFx	ogen	klankgroepenwoord	=lang		lange-klank
+mIZEtw6VLI	schuiven	klankgroepenwoord	=twee		tweetekenklank
+Cd8VMaZZAz	sloop	hakwoord			hakwoord-mmkm
+WqFGzQijMf	kwijt	langermaakwoord		ei-ij
+1cSHC2qMWa	nieuwsfeit	samenstelling	nieuws+feit
+nkYeckVeJr	stoeltje	verkleinwoord
+GHp5ObWLvd	persoonlijk	achtervoegsel
+PanxHls8if	orgaan	klankgroepenwoord	=mede		medeklinker
+gvLyDGw1bu	hoos	hakwoord			hakwoord-mkm
+722VxDP2Ze	verklappen	voorvoegsel
+9YlnTYJJ8l	redden	klankgroepenwoord	=kort		korte-klank
+gsuuw9EO5T	olie	klankgroepenwoord	=lang		lange-klank
+LJdxSceFz1	sjouwen	klankgroepenwoord	=twee	au-ou	tweetekenklank
+1H1WskWkw4	slot	hakwoord		langermaakwoord	hakwoord-mmkm
+imklyHSUfT	laat	langermaakwoord
+bBKI1oORRi	nieuwslezer	samenstelling	nieuws+lezer
+5MUoaKk9Ne	tabletje	verkleinwoord
+QLXZDUQfNQ	pijnlijk	achtervoegsel
+rExaQAwEXF	orgel	klankgroepenwoord	=mede		medeklinker
+zKwD8BKSsg	hop	hakwoord			hakwoord-mkm
+zlPL0fXQcB	verklaren	voorvoegsel
+oq6V381ekI	rennen	klankgroepenwoord	=kort		korte-klank
+7sT805b340	open	klankgroepenwoord	=lang		lange-klank
+UHg1rmsNyu	sleutel	klankgroepenwoord	=twee		tweetekenklank
+167S2yGbWG	sluis	hakwoord			hakwoord-mmkm
+tT2IwymWVr	lift	langermaakwoord
+c8LN7sUCxt	nijlpaard	samenstelling	nijl+paard
+rJY39rPDdk	toontje	verkleinwoord
+augNxo8BUu	pijnlijkst	achtervoegsel
+4m4jWZx3WD	orkaan	klankgroepenwoord	=mede		medeklinker
+2KGOW3POuK	hor	hakwoord			hakwoord-mkm
+BmuNnaiDDN	verklaring	voorvoegsel
+lc70UBleir	ribbel	klankgroepenwoord	=kort		korte-klank
+xClGKRihLl	oven	klankgroepenwoord	=lang		lange-klank
+K5H9XhYaZO	sluipen	klankgroepenwoord	=twee		tweetekenklank
+dLVthFIzIE	smaak	hakwoord			hakwoord-mmkm
+4j3SiSVUnw	lijst	langermaakwoord		ei-ij
+yro6YZshCU	oorbellen	samenstelling	oor+bellen
+kZIRWrPv7V	touwtje	verkleinwoord
+jsJjU0VrMs	plaatselijk	achtervoegsel
+qQTssxTgbg	paarser	klankgroepenwoord	=mede		medeklinker
+9LBAO6SxLL	hos	hakwoord			hakwoord-mkm
+aVR77Lr35f	verklede	voorvoegsel
+dchAInr9jv	ridder	klankgroepenwoord	=kort		korte-klank
+wWtgOOi7vM	over	klankgroepenwoord	=lang		lange-klank
+Syk4tsj2oJ	sluiten	klankgroepenwoord	=twee		tweetekenklank
+80ckc6iu9D	smal	hakwoord			hakwoord-mmkm
+Qjf1UFkwOT	lint	langermaakwoord
+ph6qcKn5W3	palmboom	samenstelling	palm+boom
+5Y65NHYPNw	treintje	verkleinwoord
+fsdyI68Ohb	schadelijk	achtervoegsel
+CsbeYPEsOV	perken	klankgroepenwoord	=mede		medeklinker
+7sF1NuPWl4	huis	hakwoord			hakwoord-mkm
+CXWJDK5CKP	verkleden	voorvoegsel
+3yRPHPvxny	robben	klankgroepenwoord	=kort		korte-klank
+k6gZedrCaL	peper	klankgroepenwoord	=lang		lange-klank
+Gjhqt2osdb	smijten	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+eaorpGjYRg	smijt	hakwoord			hakwoord-mmkm
+z9nGb7RRdE	maat	langermaakwoord
+Ajj624uCqc	pandabeer	samenstelling	panda+beer
+aFdFVcwT3g	truitje	verkleinwoord
+IR0PSfSVzP	schriftelijk	achtervoegsel
+Djq0UxQ1jh	persoon	klankgroepenwoord	=mede		medeklinker
+RnCnNyhHY9	hup	hakwoord			hakwoord-mkm
+BIhojW3iV2	verkleur	voorvoegsel
+0dRn7iRFwW	rokken	klankgroepenwoord	=kort		korte-klank
+36foKBboIc	plagen	klankgroepenwoord	=lang		lange-klank
+mLXufbcOgE	snoepen	klankgroepenwoord	=twee		tweetekenklank
+xpmzHY2Lt4	smoel	hakwoord			hakwoord-mmkm
+YEYb22ZdWc	malst	langermaakwoord
+uEnGZeXIov	pannenkoek	samenstelling	pannen+koek
+sSNtIxJq3m	tuintje	verkleinwoord
+VDAvDqGpbq	sierlijk	achtervoegsel
+HoSXq8kxaw	pesten	klankgroepenwoord	=mede		medeklinker
+55jxFwZ1Zi	huur	hakwoord			hakwoord-mkm
+w7U9J1N60x	verkleuren	voorvoegsel		eer-oor-eur-woord
+fQ7vSPB9Il	rollen	klankgroepenwoord	=kort		korte-klank
+LEI59BZrGV	poten	klankgroepenwoord	=lang		lange-klank
+RwAWZp9Lpx	soezen	klankgroepenwoord	=twee		tweetekenklank
+7PdKyhADSN	smoes	hakwoord			hakwoord-mmkm
+nEf6M5iioR	mast	langermaakwoord
+zdDx30o967	pannenkoeken	samenstelling	pannen+koeken
+1DtHpCuwJB	uitje	verkleinwoord
+R9ghy5Vn7q	smakelijk	achtervoegsel
+HI5CYogvf1	plaatsen	klankgroepenwoord	=mede		medeklinker
+htsyudy2Yo	jaag	hakwoord			hakwoord-mkm
+vGkerJo2hv	verknoeien	voorvoegsel
+UqpV3Pva0w	rommel	klankgroepenwoord	=kort		korte-klank
+le3B5cXV7x	praten	klankgroepenwoord	=lang		lange-klank
+7vgf3TTGxA	speuren	klankgroepenwoord	=twee		tweetekenklank
+uEBXx9JQnn	snaar	hakwoord			hakwoord-mmkm
+LHe73D5nUx	mist	langermaakwoord
+jZ6NuVtJim	papierbak	samenstelling	papier+bak
+FjMJ6hZVcc	veertje	verkleinwoord
+E5dxOoGQXK	stedelijk	achtervoegsel
+CWm8JhYgut	planten	klankgroepenwoord	=mede		medeklinker
+7VK2tnnlew	jaar	hakwoord			hakwoord-mkm
+icLlqeIUpk	verkocht	voorvoegsel
+ow4gGT2aJY	rotten	klankgroepenwoord	=kort		korte-klank
+k1j1gqfHJa	probleem	klankgroepenwoord	=lang		lange-klank
+eFgcYVnK8J	spiegel	klankgroepenwoord	=twee		tweetekenklank
+G6aaNRtCgw	snauw	hakwoord		au-ou	hakwoord-mmkm
+873h6at1L1	munt	langermaakwoord
+K7hdXBk0vO	paspoort	samenstelling	pas+poort
+kxlkJg6C86	vrouwtje	verkleinwoord
+2tfkHtjuRO	tamelijk	achtervoegsel
+LyiwpnLIw4	plinten	klankgroepenwoord	=mede		medeklinker
+o4q4K1H5fx	jas	hakwoord			hakwoord-mkm
+iFTiJai96U	verkoop	voorvoegsel
+2XvSwDJM90	rubber	klankgroepenwoord	=kort		korte-klank
+axMtM32NAs	publiek	klankgroepenwoord	=lang		lange-klank
+16sl2szrtr	spieren	klankgroepenwoord	=twee		tweetekenklank
+jAsSfvecrr	snik	hakwoord			hakwoord-mmkm
+6rsF4ZL7KW	naast	langermaakwoord
+DZoNlAp5Mv	pastasaus	samenstelling	pasta+saus
+CtYTQrGmHh	vuurtje	verkleinwoord
+kFeB23j1bU	tegelijk	achtervoegsel
+ASXdUjZDPa	poetsen	klankgroepenwoord	=mede		medeklinker
+QETp4l9l5k	jat	hakwoord			hakwoord-mkm
+G8GEi2ADnN	verkoopster	voorvoegsel
+kTjeMCa2Q0	scheppen	klankgroepenwoord	=kort		korte-klank
+Yz4GLJIOyH	raden	klankgroepenwoord	=lang		lange-klank
+6s3AMtu16h	spijker	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+RxvExT7W3E	snoek	hakwoord			hakwoord-mmkm
+seSoSdS78m	net	langermaakwoord
+vexaqnV3co	patatzakken	samenstelling	patat+zakken
+KsuhyuMbDO	zalfje	verkleinwoord
+n0VT0C75Ux	vreselijk	achtervoegsel
+zcbr23IwvB	polder	klankgroepenwoord	=mede		medeklinker
+qQOLmpYVTT	jeuk	hakwoord			hakwoord-mkm
+VxeqiZ4Hxr	verkopen	voorvoegsel
+7QJvKbbxX6	schillen	klankgroepenwoord	=kort		korte-klank
+mF2fmEWGcr	raken	klankgroepenwoord	=lang		lange-klank
+chEFYbNVQy	spoelen	klankgroepenwoord	=twee		tweetekenklank
+AKHILut1Gm	snoep	hakwoord			hakwoord-mmkm
+o3fk9eam3K	nieuwst	langermaakwoord
+mYQUlxoUPO	pauzewacht	samenstelling	pauze+wacht
+AqQXBCUkbQ	zoontje	verkleinwoord
+w51e5Rkmke	vriendelijk	achtervoegsel
+HPp4gKOtH6	pompen	klankgroepenwoord	=mede		medeklinker
+ZdM3rY2bwY	jok	hakwoord			hakwoord-mkm
+8NirTtOQQk	verlaten	voorvoegsel
+xvkrRsH9gK	schimmel	klankgroepenwoord	=kort		korte-klank
+5Tj1fvMwYn	rapen	klankgroepenwoord	=lang		lange-klank
+U8Nua7a0xD	sprieten	klankgroepenwoord	=twee		tweetekenklank
+VH46NvX3zY	snoer	hakwoord			hakwoord-mmkm
+EcfN0IvzTo	noest	langermaakwoord
+xTLTtc0fVM	pechvogel	samenstelling	pech+vogel
+txubRLwxoe	zuurtje	verkleinwoord
+MZyQ4oUz6H	vrolijk	achtervoegsel
+VZc1vZKOaY	portier	klankgroepenwoord	=mede		medeklinker
+78A9DAGoWc	jouw	hakwoord			hakwoord-mkm
+YuI83T5bsO	verleden	voorvoegsel
+Qch5SFrPhv	schipper	klankgroepenwoord	=kort		korte-klank
+kexQBbZHvR	raven	klankgroepenwoord	=lang		lange-klank
+obDS5nUj1u	sproeten	klankgroepenwoord	=twee		tweetekenklank
+SHL4zEgt6n	spaak	hakwoord			hakwoord-mmkm
+SGCqwYHVB7	noot	langermaakwoord
+yT5lRrG5IV	piepklein	samenstelling	piep+klein
+UuvWfcxWHD	zwijntje	verkleinwoord
+NptrHSCHdX	werkelijk	achtervoegsel
+Gk8ovY5AH5	priester	klankgroepenwoord	=mede		medeklinker
+bmyKEm7Qrk	juf	hakwoord			hakwoord-mkm
+1F8cJLMPLe	verlegen	voorvoegsel
+11RhFQAcW1	schoffel	klankgroepenwoord	=kort		korte-klank
+M0UDaPRAfp	razen	klankgroepenwoord	=lang		lange-klank
+zlkKma6Icx	spuiten	klankgroepenwoord	=twee		tweetekenklank
+YhJuMH3gDc	spar	hakwoord			hakwoord-mmkm
+1e0GYlPvhV	onrust	langermaakwoord
+33pHlo442P	pikkedonker	samenstelling	pikke+donker
+yvARphA1JX	armpje	verkleinwoord
+JMZ8bCFrTz	wonderlijk	achtervoegsel
+rqtMECeH4I	prinses	klankgroepenwoord	=mede		medeklinker
+HjHFxKHj0A	kaak	hakwoord			hakwoord-mkm
+RhHdcFLyCh	verleiding	voorvoegsel
+TsbJ7n3fZz	schoffels	klankgroepenwoord	=kort		korte-klank
+qBe2MGxHpU	rebus	klankgroepenwoord	=lang		lange-klank
+b0JDVRI8yt	steunen	klankgroepenwoord	=twee		tweetekenklank
+dckhvK7ek8	speen	hakwoord			hakwoord-mmkm
+AJ74IzRWs7	oogst	langermaakwoord
+fQMB1qqgP9	pindakaas	samenstelling	pinda+kaas
+r799HetSsD	bloempje	verkleinwoord
+jCwnerJqLE	zakelijk	achtervoegsel
+wJ4Pk63gIQ	printen	klankgroepenwoord	=mede		medeklinker
+g8F6gggYFj	kaal	hakwoord			hakwoord-mkm
+dGRwCw9yzP	verlengen	voorvoegsel
+1mOqCeRx4B	schoppen	klankgroepenwoord	=kort		korte-klank
+RyIb8pVaxk	regel	klankgroepenwoord	=lang		lange-klank
+yPRPHxxMSl	struikel	klankgroepenwoord	=twee		tweetekenklank
+BbhSsiHCkH	spek	hakwoord			hakwoord-mmkm
+8oeVQIX9tf	oost	langermaakwoord
+AALwYn4JDk	pingpongtafel	samenstelling	pingpong+tafel
+NBnbg1Gtqz	boompje	verkleinwoord
+LaHgkbGMNw	proesten	klankgroepenwoord	=mede		medeklinker
+RDOiCKVmZq	kaas	hakwoord			hakwoord-mkm
+NTKt4J70iP	verlenging	voorvoegsel
+Ne3igSoi3a	schrammen	klankgroepenwoord	=kort		korte-klank
+D3IRr7nPYO	regen	klankgroepenwoord	=lang		lange-klank
+cDL6kmUJdC	struiken	klankgroepenwoord	=twee		tweetekenklank
+zKMMIYoulX	spel	hakwoord			hakwoord-mmkm
+kjYkQ5Ify0	orkest	langermaakwoord
+SRKbQzrjRg	plakband	samenstelling	plak+band
+FDm0WjV4k6	duimpje	verkleinwoord
+f7Xt5zEjYC	reptiel	klankgroepenwoord	=mede		medeklinker
+QSIX36jeFt	kam	hakwoord			hakwoord-mkm
+mxvghZCeTQ	verlichten	voorvoegsel
+UKdMm5DbwN	schrappen	klankgroepenwoord	=kort		korte-klank
+OhD3oihcgC	rode	klankgroepenwoord	=lang		lange-klank
+OKjseVKxEK	suiker	klankgroepenwoord	=twee		tweetekenklank
+mPlM4zxnY3	spier	hakwoord			hakwoord-mmkm
+8VXgt0qjmC	plaat	langermaakwoord
+1u2HWKkSBo	poortwachter	samenstelling	poort+wachter
+AiF8ZX81MC	filmpje	verkleinwoord
+S8MmPI6OSR	resten	klankgroepenwoord	=mede		medeklinker
+sSYBAA3xfH	kan	hakwoord			hakwoord-mkm
+Cqo6Rmgpu6	verlichting	voorvoegsel
+idZ6zwLt9r	schrikken	klankgroepenwoord	=kort		korte-klank
+fa8rlKXRdR	roven	klankgroepenwoord	=lang		lange-klank
+OTRIUgYOCg	suizen	klankgroepenwoord	=twee		tweetekenklank
+yiNsuDcDlT	spies	hakwoord			hakwoord-mmkm
+A1DjuckzK9	plant	langermaakwoord
+Jr1pZYZrHQ	prentenboek	samenstelling	prenten+boek
+cAxjcs9QMZ	kraampje	verkleinwoord
+kU1bW3MrFn	roesten	klankgroepenwoord	=mede		medeklinker
+DwsIeIh8A8	kap	hakwoord			hakwoord-mkm
+Jvmzvw99Ml	verliefd	voorvoegsel
+jRLpCs6Ba9	schubben	klankgroepenwoord	=kort		korte-klank
+CnkC7Xq3lT	rozen	klankgroepenwoord	=lang		lange-klank
+vVIwzV7vs5	teugel	klankgroepenwoord	=twee		tweetekenklank
+MDaC5bKy3P	spin	hakwoord			hakwoord-mmkm
+Fxzlv3k6It	plat	langermaakwoord
+mw2n4Jdodv	pretpark	samenstelling	pret+park
+MHgCfREuRk	naampje	verkleinwoord
+tFWusxzQwd	ronde	klankgroepenwoord	=mede		medeklinker
+ovjZNhHVwf	kar	hakwoord			hakwoord-mkm
+kVkZoF0prL	verlies	voorvoegsel
+JRu97xxQna	schudden	klankgroepenwoord	=kort		korte-klank
+t0yEj52ZPg	rozijn	klankgroepenwoord	=lang	ei-ij	lange-klank
+2SXcJkNpG9	teugels	klankgroepenwoord	=twee		tweetekenklank
+pDI0DasSX2	spook	hakwoord			hakwoord-mmkm
+7b4OrF1eZx	prent	langermaakwoord
+KMxkpCR7oF	pretparken	samenstelling	pret+parken
+dHhyxcOsg5	pluimpje	verkleinwoord
+OzaMdNZuDX	ruimte	klankgroepenwoord	=mede		medeklinker
+BpHoUHBvug	kas	hakwoord			hakwoord-mkm
+wo4gBJDDct	verliezen	voorvoegsel
+3sK9cDM9sF	slakken	klankgroepenwoord	=kort		korte-klank
+IHUVF6G4Qd	ruzie	klankgroepenwoord	=lang		lange-klank
+qwCVgzXhFi	tiener	klankgroepenwoord	=twee		tweetekenklank
+EHUh6LPzGb	spoot	hakwoord			hakwoord-mmkm
+91nQ6Mzeb9	pret	langermaakwoord
+IU39riXeaP	prijskaartje	samenstelling	prijs+kaartje
+Z0rxalt5gh	raampje	verkleinwoord
+lOJJrSZvNt	rupsen	klankgroepenwoord	=mede		medeklinker
+IUE1qHFQvk	kauw	hakwoord		au-ou	hakwoord-mkm
+ocdZi8Rqmr	verloop	voorvoegsel
+rRzPdysaaf	slissen	klankgroepenwoord	=kort		korte-klank
+TtcL4HFcur	samen	klankgroepenwoord	=lang		lange-klank
+4Ya6djS8Xc	tijger	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+GkqDWsy6z2	spuug	hakwoord			hakwoord-mmkm
+RSpnR41zNB	puist	langermaakwoord
+exGlaMr6Ms	prooidieren	samenstelling	prooi+dieren
+CAMFCNhqdY	riempje	verkleinwoord
+H29eA7GObW	rusten	klankgroepenwoord	=mede		medeklinker
+iQDgkl8gNc	keek	hakwoord			hakwoord-mkm
+sTWKYnJuIV	verloor	voorvoegsel
+rvKlsnrqwb	smokkelaar	klankgroepenwoord	=kort		korte-klank
+ZE3x10CbUR	schade	klankgroepenwoord	=lang		lange-klank
+fbczJVOFow	toeter	klankgroepenwoord	=twee		tweetekenklank
+nxpvPsOZ8u	staal	hakwoord			hakwoord-mmkm
+c8PrL4j14y	punt	langermaakwoord
+XWpihZHmbJ	propvol	samenstelling	prop+vol
+lMSmvL7xUH	stormpje	verkleinwoord
+w40XzQtQRx	schaatsen	klankgroepenwoord	=mede		medeklinker
+hMZB0YH7S5	keus	hakwoord			hakwoord-mkm
+DE7uGO6tXf	verloren	voorvoegsel
+hSdbfTVmqS	smullen	klankgroepenwoord	=kort		korte-klank
+5w8LpI6K4R	schalen	klankgroepenwoord	=lang		lange-klank
+jGepnvZfoY	touwen	klankgroepenwoord	=twee		tweetekenklank
+KkVs0KVvgA	stak	hakwoord			hakwoord-mmkm
+PN4G0sku3V	put	langermaakwoord
+ERS9UwfCuM	ratelslangen	samenstelling	ratel+slangen
+3MsxTryp5L	wormpje	verkleinwoord
+j4ihOKhq3n	schande	klankgroepenwoord	=mede		medeklinker
+QZHM5JJnsf	kiel	hakwoord			hakwoord-mkm
+QiKOwkyiUh	verloten	voorvoegsel
+7hypSjn0td	snappen	klankgroepenwoord	=kort		korte-klank
+qhFf2IpdOw	schamen	klankgroepenwoord	=lang		lange-klank
+BLZSh5aj1K	treinen	klankgroepenwoord	=twee		tweetekenklank
+eJUZussX8G	stal	hakwoord			hakwoord-mmkm
+t7UeX6IIMs	rat	langermaakwoord
+5FnvT5uLub	rechterarm	samenstelling	rechter+arm
+M56Nb7u2Xf	schelden	klankgroepenwoord	=mede		medeklinker
+ALoRMihFyM	kiep	hakwoord			hakwoord-mkm
+swF59eDbDc	vermaak	voorvoegsel
+7QetpUfjvY	sneller	klankgroepenwoord	=kort		korte-klank
+xq3lkxFwVz	schapen	klankgroepenwoord	=lang		lange-klank
+P6fw9grJO4	trouwen	klankgroepenwoord	=twee	au-ou	tweetekenklank
+VyQ1aDa7kT	stam	hakwoord			hakwoord-mmkm
+MJGXvddA2Z	rest	langermaakwoord
+7Han2ONcwq	regenworm	samenstelling	regen+worm
+dnzvCqDyxk	schelpen	klankgroepenwoord	=mede		medeklinker
+ox3qcxtTsV	kier	hakwoord			hakwoord-mkm
+uMyiellJSH	vermakelijk	voorvoegsel		achtervoegsel
+OlUpHa65B3	snikken	klankgroepenwoord	=kort		korte-klank
+EwoUCmiW9D	scharen	klankgroepenwoord	=lang		lange-klank
+YawGGDwpnB	uilen	klankgroepenwoord	=twee		tweetekenklank
+yfl0LnoYp2	steen	hakwoord			hakwoord-mmkm
+HhKLG0hgkf	riet	langermaakwoord
+lGUhyft94q	rijmwoord	samenstelling	rijm+woord
+mBrDchV0xU	scherpe	klankgroepenwoord	=mede		medeklinker
+7XkWUhEl6X	kies	hakwoord			hakwoord-mkm
+aWRGgTyPJ9	vermaken	voorvoegsel
+Uig3AfylbC	snipper	klankgroepenwoord	=kort		korte-klank
+9ig50Lm0bA	schaven	klankgroepenwoord	=lang		lange-klank
+RetCmM1p8t	uiten	klankgroepenwoord	=twee		tweetekenklank
+2AgxYpN9Sn	steil	hakwoord		ei-ij	hakwoord-mmkm
+7dCHP1UW7D	rijst	langermaakwoord		ei-ij
+NYRjfZHMQV	roltrap	samenstelling	rol+trap
+LBiclMI7bO	schilder	klankgroepenwoord	=mede		medeklinker
+raP83aa1wH	kil	hakwoord			hakwoord-mkm
+rQ3nfSPlsS	vermijden	voorvoegsel
+9UEmcrrHXj	snorren	klankgroepenwoord	=kort		korte-klank
+LnbiOouGc0	scheve	klankgroepenwoord	=lang		lange-klank
+oT0IHyJssv	veulen	klankgroepenwoord	=twee		tweetekenklank
+Itn2pbpIZC	stel	hakwoord			hakwoord-mmkm
+1D1NRBenTV	roest	langermaakwoord
+QyaqZk0BF2	roodborstje	samenstelling	rood+borstje
+LYYJlcwqXh	schriften	klankgroepenwoord	=mede		medeklinker
+acszaIXGLm	kin	hakwoord			hakwoord-mkm
+sSHZbgkYMn	vermissing	voorvoegsel
+Gz93yvQsHW	sokken	klankgroepenwoord	=kort		korte-klank
+Q5BSwRHFi1	scholen	klankgroepenwoord	=lang		lange-klank
+T2s1GVvlYe	vieren	klankgroepenwoord	=twee		tweetekenklank
+flVaoheCq9	stem	hakwoord			hakwoord-mmkm
+9fahjemcVC	rust	langermaakwoord
+2gXtURuF6G	rozentuin	samenstelling	rozen+tuin
+7lAME990zb	schrijfster	klankgroepenwoord	=mede		medeklinker
+iHRvlrvXqx	kip	hakwoord			hakwoord-mkm
+VKZxDa8xBF	vernauwen	voorvoegsel
+wn4DJUYYuH	spannen	klankgroepenwoord	=kort		korte-klank
+nKWXbKTtOW	schotel	klankgroepenwoord	=lang		lange-klank
+8u6o9z1Lw5	vijver	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+huNYXGlNoy	step	hakwoord			hakwoord-mmkm
+puD2r0ZOOR	scheet	langermaakwoord
+zwX7guHXqU	schaafwond	samenstelling	schaaf+wond
+w6zDVicLwu	slurpen	klankgroepenwoord	=mede		medeklinker
+JYzn3HDM0Q	koek	hakwoord			hakwoord-mkm
+PKQkeE0nCl	vernauwing	voorvoegsel
+EAzVBEAvak	spatten	klankgroepenwoord	=kort		korte-klank
+IbDDI3KWuH	schreven	klankgroepenwoord	=lang		lange-klank
+TRMuKygqJF	vleugel	klankgroepenwoord	=twee		tweetekenklank
+w3kSpBWJ18	ster	hakwoord			hakwoord-mmkm
+CqWqtiIDma	scheut	langermaakwoord
+gbYKHhyX5Z	scheerkwast	samenstelling	scheer+kwast
+142G6ICi4H	slurven	klankgroepenwoord	=mede		medeklinker
+GPuZPdpbDt	koel	hakwoord			hakwoord-mkm
+uFvv5ZdSKh	vernederen	voorvoegsel
+BOQnFIfLlL	spinnen	klankgroepenwoord	=kort		korte-klank
+Xt5U2WzySD	schuren	klankgroepenwoord	=lang		lange-klank
+4rOTdxmHR1	vliegen	klankgroepenwoord	=twee		tweetekenklank
+u1TaaiYDVU	steun	hakwoord			hakwoord-mmkm
+wYGut8WCAj	schoot	langermaakwoord
+CDLrCeK4mx	scheermes	samenstelling	scheer+mes
+XAzjQVTLPm	smelten	klankgroepenwoord	=mede		medeklinker
+QX7J8DVj8f	kok	hakwoord			hakwoord-mkm
+gc00TxbqaB	vernielen	voorvoegsel
+7v2Zk5XQap	spotten	klankgroepenwoord	=kort		korte-klank
+6ha72WViwT	serie	klankgroepenwoord	=lang		lange-klank
+rXxaJy385X	vlieger	klankgroepenwoord	=twee		tweetekenklank
+9Oo418xDT6	stier	hakwoord			hakwoord-mmkm
+Bm4zue0zHC	schort	langermaakwoord
+253cp0y4Kw	schijnwerper	samenstelling	schijn+werper
+BAAVf8YpjC	somber	klankgroepenwoord	=mede		medeklinker
+IqppM8r4x4	kom	hakwoord			hakwoord-mkm
+8LE6OHjvrd	vernieuwen	voorvoegsel
+a6DzA6kX6F	spullen	klankgroepenwoord	=kort		korte-klank
+wPPS7PaHkw	slager	klankgroepenwoord	=lang		lange-klank
+yxolnoOPaL	voeden	klankgroepenwoord	=twee		tweetekenklank
+8uJwIxTl01	stijl	hakwoord		ei-ij	hakwoord-mmkm
+1DMpCXZWRY	schrift	langermaakwoord
+v9J7l0F8SO	schoolbord	samenstelling	school+bord
+K4En9EshS0	speeksel	klankgroepenwoord	=mede		medeklinker
+afIcrw2Be7	kon	hakwoord			hakwoord-mkm
+nagcJaGwBF	veroveren	voorvoegsel
+PmEfh0hp2W	stappen	klankgroepenwoord	=kort		korte-klank
+8UGAJP0LvC	slaken	klankgroepenwoord	=lang		lange-klank
+WUjwHNhwrQ	voelen	klankgroepenwoord	=twee		tweetekenklank
+S1Brlf9i5K	stil	hakwoord			hakwoord-mmkm
+AY0aED0HRo	schuit	langermaakwoord
+UJikZolDuU	schoolplein	samenstelling	school+plein
+jJlXTVhqbG	splinter	klankgroepenwoord	=mede		medeklinker
+52HwA8lRz8	kook	hakwoord			hakwoord-mkm
+n7B3KIQH8k	verpakking	voorvoegsel
+tZ8xAZ5jAT	stekker	klankgroepenwoord	=kort		korte-klank
+mgnONyYCne	slapen	klankgroepenwoord	=lang		lange-klank
+bYEVYjN67b	voeren	klankgroepenwoord	=twee		tweetekenklank
+uWTkOHzilh	stip	hakwoord			hakwoord-mmkm
+aznZpeIvOn	sloot	langermaakwoord
+HlJEzAN0nq	schoolreis	samenstelling	school+reis
+kpuXzyJZsP	splitsen	klankgroepenwoord	=mede		medeklinker
+dJivHCKaqa	kool	hakwoord			hakwoord-mkm
+mQyXOSDv2K	verpesten	voorvoegsel
+IaUciytMgN	stellen	klankgroepenwoord	=kort		korte-klank
+MINKZ9y2TA	slepen	klankgroepenwoord	=lang		lange-klank
+UlKjAxDvIn	vriezen	klankgroepenwoord	=twee		tweetekenklank
+VZX4P3eYwr	stoel	hakwoord			hakwoord-mmkm
+MSgqirweqa	snuit	langermaakwoord
+XQI57UJ5uk	schouderworp	samenstelling	schouder+worp
+DvGcv3iEkv	sporten	klankgroepenwoord	=mede		medeklinker
+sWcXssqS77	koop	hakwoord			hakwoord-mkm
+GOQ5hM7suZ	verplaatsen	voorvoegsel
+im02OMg9gz	stemmen	klankgroepenwoord	=kort		korte-klank
+t8BPunqZRc	slopen	klankgroepenwoord	=lang		lange-klank
+FvrovlvtC5	vroeger	klankgroepenwoord	=twee		tweetekenklank
+HyX9i9EvAB	stoep	hakwoord			hakwoord-mmkm
+KHN9hdjjTL	spijt	langermaakwoord		ei-ij
+QxWSTH0Ihg	schrijfschrift	samenstelling	schrijf+schrift
+CMDcO3yzDq	sporter	klankgroepenwoord	=mede		medeklinker
+fbcyTqenmy	koos	hakwoord			hakwoord-mkm
+kyAXBh3pca	verplaatst	voorvoegsel
+YfBNtKHc6m	steppen	klankgroepenwoord	=kort		korte-klank
+sZzaMuPGSo	smaken	klankgroepenwoord	=lang		lange-klank
+YfhWxZXutT	vrouwen	klankgroepenwoord	=twee		tweetekenklank
+flGpckWsQg	stoer	hakwoord			hakwoord-mmkm
+KbltFpPTMe	split	langermaakwoord
+yo1emQkqmK	schrikdraad	samenstelling	schrik+draad
+Wi5LEmbr86	sportief	klankgroepenwoord	=mede		medeklinker
+ZqUYrRwsOK	kop	hakwoord			hakwoord-mkm
+j3V70lpdxR	verpleegster	voorvoegsel
+FmlTLEQOYp	stoffer	klankgroepenwoord	=kort		korte-klank
+kyVhu65A1b	smeken	klankgroepenwoord	=lang		lange-klank
+1JAe75Axn5	wierook	klankgroepenwoord	=twee		tweetekenklank
+RoPIul4u9Y	stoet	hakwoord			hakwoord-mmkm
+FsOlh0lFJq	sport	langermaakwoord
+a5mVH5dMb7	schroevendraaier	samenstelling	schroeven+draaier
+NRQjX93wJR	sprinten	klankgroepenwoord	=mede		medeklinker
+6nkwY7Cxmb	kous	hakwoord		au-ou	hakwoord-mkm
+RhyHYP3SHj	verplicht	voorvoegsel
+SJ2qNuWla7	stokken	klankgroepenwoord	=kort		korte-klank
+8G1siGSAaC	smeren	klankgroepenwoord	=lang		lange-klank
+sNFWp7BU9N	wijken	klankgroepenwoord	=twee		tweetekenklank
+pN8pD43oU7	stof	hakwoord			hakwoord-mmkm
+RysH4ofKOo	spuit	langermaakwoord
+UwwhunceNH	slagroom	samenstelling	slag+room
+73rayBhh34	staande	klankgroepenwoord	=mede		medeklinker
+eENCVTDEha	kuil	hakwoord			hakwoord-mkm
+mEdEZXnBQ4	verplichting	voorvoegsel
+Zr1eTvCw33	stoppen	klankgroepenwoord	=kort		korte-klank
+BdgnqjXism	snavel	klankgroepenwoord	=lang		lange-klank
+t0Nck7XUNd	wijze	klankgroepenwoord	=twee		tweetekenklank
+GxRoDuIVlB	stom	hakwoord			hakwoord-mmkm
+2CcJEidno0	staart	langermaakwoord
+TwepbGqZtu	slingeraap	samenstelling	slinger+aap
+mjomLvjtoy	staarten	klankgroepenwoord	=mede		medeklinker
+73kvPOS4h9	kuit	hakwoord			hakwoord-mkm
+PP6VvxVv39	verpotten	voorvoegsel
+ikuo9h0Nc0	stotteraar	klankgroepenwoord	=kort		korte-klank
+6dYX1DzJKq	sparen	klankgroepenwoord	=lang		lange-klank
+8GIvMiz4DV	wijzen	klankgroepenwoord	=twee		tweetekenklank
+xm0jpxedWw	stoom	hakwoord			hakwoord-mmkm
+7bG4onklRx	staat	langermaakwoord
+4dyAiUiVhT	smeerkaas	samenstelling	smeer+kaas
+j6NDEtra37	stampen	klankgroepenwoord	=mede		medeklinker
+wuie70HnpE	kus	hakwoord			hakwoord-mkm
+fxa0nlzCGr	verscheuren	voorvoegsel
+xeb0MSIfTK	straffen	klankgroepenwoord	=kort		korte-klank
+Lgkxl7JlS8	spatel	klankgroepenwoord	=lang		lange-klank
+vVnRIWMzON	wijzer	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+gWz75jGduK	stop	hakwoord			hakwoord-mmkm
+gWa5EkI0Gn	start	langermaakwoord
+75MAZfLkJ4	sneeuwlaarzen	samenstelling	sneeuw+laarzen
+FEFEQTGKB7	sterven	klankgroepenwoord	=mede		medeklinker
+dzPFO5VC66	kuur	hakwoord			hakwoord-mkm
+Y1PC2LUmj0	verschil	voorvoegsel
+9T3pQB8UCX	strekken	klankgroepenwoord	=kort		korte-klank
+ezQSmz7zca	spelen	klankgroepenwoord	=lang		lange-klank
+Zw2SR1jNcg	woelen	klankgroepenwoord	=twee		tweetekenklank
+0WSXlUoSk4	stuit	hakwoord			hakwoord-mmkm
+AAIyO115ph	stout	langermaakwoord		au-ou
+jkAPAsjKxt	sneeuwpoppen	samenstelling	sneeuw+poppen
+y622gpz5IO	stilte	klankgroepenwoord	=mede		medeklinker
+LpW2Zju6VU	laag	hakwoord			hakwoord-mkm
+fGaUVfstPr	verschonen	voorvoegsel
+YnTAqfZCsp	strikken	klankgroepenwoord	=kort		korte-klank
+wRa0GccPv3	spoken	klankgroepenwoord	=lang		lange-klank
+cjEnKmsS3j	wuiven	klankgroepenwoord	=twee		tweetekenklank
+NXrYcN1bzE	stuk	hakwoord			hakwoord-mmkm
+hlLdZOxtj0	stoutst	langermaakwoord
+hNrcRWaGQO	sneeuwspoor	samenstelling	sneeuw+spoor
+d9vRjCIfPD	stormen	klankgroepenwoord	=mede		medeklinker
+W7akSZkZ1k	laan	hakwoord			hakwoord-mkm
+MRy3K2j4R3	verschrikkelijk	voorvoegsel		achtervoegsel
+OSpDYRw7A4	sukkel	klankgroepenwoord	=kort		korte-klank
+WxKBd54tJ9	sporen	klankgroepenwoord	=lang		lange-klank
+nbGfcoleUZ	zeilen	klankgroepenwoord	=twee		tweetekenklank
+l5ZIFwjQGv	stuur	hakwoord			hakwoord-mmkm
+MaNjDxGhsF	taart	langermaakwoord
+wJoSHNOT3z	sneeuwstorm	samenstelling	sneeuw+storm
+MIZ3bdLxZd	stranden	klankgroepenwoord	=mede		medeklinker
+3RKKTbWDJn	lam	hakwoord			hakwoord-mkm
+BHbUvLnFGU	verschuiven	voorvoegsel
+uantRNE2zp	tellen	klankgroepenwoord	=kort		korte-klank
+FYyeTZdpgz	spreken	klankgroepenwoord	=lang		lange-klank
+6oRan6EqQB	zeuren	klankgroepenwoord	=twee		tweetekenklank
+A2AfmXQsSA	traag	hakwoord			hakwoord-mmkm
+LP9W5iJws3	test	langermaakwoord
+Q2z6hENeWP	sneeuwtoppen	samenstelling	sneeuw+toppen
+tylDOEAtOc	sultan	klankgroepenwoord	=mede		medeklinker
+L35QJqXSY6	lauw	hakwoord		au-ou	hakwoord-mkm
+jXIxRWElBd	versieren	voorvoegsel
+pYPwkQIbpN	tikken	klankgroepenwoord	=kort		korte-klank
+rgSKIbreVH	spugen	klankgroepenwoord	=lang		lange-klank
+9nNb5838Py	zoeken	klankgroepenwoord	=twee		tweetekenklank
+xzOyV4HUFE	traan	hakwoord			hakwoord-mmkm
+4jtkQm3vN3	triest	langermaakwoord
+aLEfmWHKs7	sneeuwvlok	samenstelling	sneeuw+vlok
+NYRRzzAPRW	surfen	klankgroepenwoord	=mede		medeklinker
+QyDH5KiuhD	leeg	hakwoord			hakwoord-mkm
+ffPkijUU4S	versiering	voorvoegsel
+mxlhxAb8ZT	tillen	klankgroepenwoord	=kort		korte-klank
+IgD4UKxTSy	stapel	klankgroepenwoord	=lang		lange-klank
+zZgJeoR1su	zoemen	klankgroepenwoord	=twee		tweetekenklank
+RAWVHBhMam	trap	hakwoord			hakwoord-mmkm
+ATvXgTZVy4	troost	langermaakwoord
+00TRqpuiuV	sneltrein	samenstelling	snel+trein
+n8BlFhqbnw	tante	klankgroepenwoord	=mede		medeklinker
+A8Sp4Hdm8l	leek	hakwoord			hakwoord-mkm
+vMWORTnIC2	verslaan	voorvoegsel
+Agh1C37a5h	trappen	klankgroepenwoord	=kort		korte-klank
+N6izHD2qNn	staren	klankgroepenwoord	=lang		lange-klank
+UkfmWS0LXq	zoenen	klankgroepenwoord	=twee		tweetekenklank
+SXeN5O4wYJ	trein	hakwoord		ei-ij	hakwoord-mmkm
+iLn6ZKoIbF	vaart	langermaakwoord
+1ETIWPdqTT	snijplanken	samenstelling	snij+planken
+prRU8n6ruF	tarwe	klankgroepenwoord	=mede		medeklinker
+dOW7SM5Val	leen	hakwoord			hakwoord-mkm
+Z8ZZB2WRZH	verslag	voorvoegsel
+BRvABwwOU3	trapper	klankgroepenwoord	=kort		korte-klank
+EXEZYpI7Sj	staven	klankgroepenwoord	=lang		lange-klank
+u9p2SZkmbk	zuiden	klankgroepenwoord	=twee		tweetekenklank
+ZQHh7FBzJr	trek	hakwoord			hakwoord-mmkm
+nB6h8OA2Cr	vast	langermaakwoord
+lbJfhCc3li	snoepwinkel	samenstelling	snoep+winkel
+UB5mrsW8YV	tasten	klankgroepenwoord	=mede		medeklinker
+VKnFJFmTzc	lees	hakwoord			hakwoord-mkm
+EG4atkkpSa	verslapen	voorvoegsel
+6IpVNHlr8e	treffen	klankgroepenwoord	=kort		korte-klank
+YsgWkMf2zA	steken	klankgroepenwoord	=lang		lange-klank
+WCMQQpmSMi	zwijgen	klankgroepenwoord	=twee		tweetekenklank
+57ksQPDhVP	troon	hakwoord			hakwoord-mmkm
+dHDEd6fsM3	vat	langermaakwoord
+lST5mPYQd2	speelplek	samenstelling	speel+plek
+6rRJTX4u61	tempel	klankgroepenwoord	=mede		medeklinker
+nXqngLHqDO	lef	hakwoord			hakwoord-mkm
+8uCHkLPgHt	versleten	voorvoegsel
+HnK9lFVXFb	trekken	klankgroepenwoord	=kort		korte-klank
+uT9vWhfds9	stelen	klankgroepenwoord	=lang		lange-klank
+5r6HbbR7NW	zwijger	klankgroepenwoord	=twee	ei-ij	tweetekenklank
+A6zLqo6fYh	tros	hakwoord			hakwoord-mmkm
+ayJlVVZLK8	vent	langermaakwoord
+TigfVj8lnc	speeltuin	samenstelling	speel+tuin
+NgDABNYG95	testen	klankgroepenwoord	=mede		medeklinker
+8e1hHOjyfd	lek	hakwoord			hakwoord-mkm
+XBQo2PN9Rt	verslinden	voorvoegsel
+yg4qe9fZTq	trillen	klankgroepenwoord	=kort		korte-klank
+CSVvw7Fvkx	stenen	klankgroepenwoord	=lang		lange-klank
+rTmKjJumEi	zwijnen	klankgroepenwoord	=twee		tweetekenklank
+l6xDNLRLH0	trouw	hakwoord			hakwoord-mmkm
+ig7IC0gGpE	vest	langermaakwoord
+VHQVh32zCw	speelveld	samenstelling	speel+veld
+nzBejiNTDs	toestel	klankgroepenwoord	=mede		medeklinker
+s4ixr3ch48	lel	hakwoord			hakwoord-mkm
+EaDvQtKVap	verslik	voorvoegsel
+GuQLjIAags	trimmen	klankgroepenwoord	=kort		korte-klank
+9isgqHaXPK	stomen	klankgroepenwoord	=lang		lange-klank
+2EzsnnA9a9	zwoegen	klankgroepenwoord	=twee		tweetekenklank
+M4tK7hl4IZ	vlag	hakwoord			hakwoord-mmkm
+MAEYxjtIwl	vet	langermaakwoord
+cfZFc6YFry	speurhond	samenstelling	speur+hond
+L4PkWrY0XC	troosten	klankgroepenwoord	=mede		medeklinker
+vUxBNJDvMp	les	hakwoord			hakwoord-mkm
+eynMSswqTA	verslikken	voorvoegsel
+n0QxdZEaP9	trommel	klankgroepenwoord	=kort		korte-klank
+VquX9VJkNT	storen	klankgroepenwoord	=lang		lange-klank
+lgudH8dzcJ	vlak	hakwoord			hakwoord-mmkm
+0E2wRmyRpD	vlot	langermaakwoord
+Xp1kBMhkxR	speurtocht	samenstelling	speur+tocht
+gxFTmkboo6	turnster	klankgroepenwoord	=mede		medeklinker
+gtYo5PHcrm	leuk	hakwoord			hakwoord-mkm
+XIVCQid5h8	versnipperen	voorvoegsel
+y8etwThF1b	tussen	klankgroepenwoord	=kort		korte-klank
+bE2l7UoCIU	stoten	klankgroepenwoord	=lang		lange-klank
+x5PFqBdYHp	vlees	hakwoord			hakwoord-mmkm
+VqHnEYvTCK	vuist	langermaakwoord
+7U44iBPhDL	speurtochten	samenstelling	speur+tochten
+cxfzseqFtG	vandaag	klankgroepenwoord	=mede		medeklinker
+HxsTYA37tW	lief	hakwoord			hakwoord-mkm
+pZO2ctWPJ3	verspijkeren	voorvoegsel
+N8WObXByYM	vallen	klankgroepenwoord	=kort		korte-klank
+30TSK1ONbI	stralen	klankgroepenwoord	=lang		lange-klank
+admwmEwNFe	vlek	hakwoord			hakwoord-mmkm
+IbXf4w022T	want	langermaakwoord
+UXWRsGowCJ	spinnenweb	samenstelling	spinnen+web
+xRYIKL8klM	varken	klankgroepenwoord	=mede		medeklinker
+7tjG28QHQu	liep	hakwoord			hakwoord-mkm
+PLzO4U60FG	verspillen	voorvoegsel
+Xfl3g9pIck	vissen	klankgroepenwoord	=kort		korte-klank
+Q2MehFqQOm	straten	klankgroepenwoord	=lang		lange-klank
+tulsn2equ3	vlieg	hakwoord			hakwoord-mmkm
+nmswLNDD8F	west	langermaakwoord
+O3xMXEhCMl	splinternieuw	samenstelling	splinter+nieuw
+6OcxNfgBXe	vasten	klankgroepenwoord	=mede		medeklinker
+kCg4iSA353	lies	hakwoord			hakwoord-mkm
+a1oM1Hn6ZH	verspreiden	voorvoegsel
+ixxzBDcT5D	visser	klankgroepenwoord	=kort		korte-klank
+HVku8c0tmf	streken	klankgroepenwoord	=lang		lange-klank
+jCjUN8YZE5	vloek	hakwoord			hakwoord-mmkm
+XacgZXGNEB	wit	langermaakwoord
+YH9coY99nM	springplank	samenstelling	spring+plank
+jKvpe0lnLF	verder	klankgroepenwoord	=mede		medeklinker
+JYQyuUSThl	lig	hakwoord			hakwoord-mkm
+3BKkacE1Ar	verspreiding	voorvoegsel
+dw9b1QYpXu	vlaggen	klankgroepenwoord	=kort		korte-klank
+yi7HVeSlCH	strelen	klankgroepenwoord	=lang		lange-klank
+VqIMwM8A7G	vloer	hakwoord			hakwoord-mmkm
+Fs6znpgRc1	woest	langermaakwoord
+3nMEMyUXcp	springplanken	samenstelling	spring+planken
+7RXcgPgcYV	verte	klankgroepenwoord	=mede		medeklinker
+ACFS95uHGU	lijf	hakwoord		ei-ij	hakwoord-mkm
+gT3YBUaJmv	verstaan	voorvoegsel
+AQpTm4jY8m	vlugger	klankgroepenwoord	=kort		korte-klank
+ZGkTe2fM8k	strepen	klankgroepenwoord	=lang		lange-klank
+T4c4EYNPY9	vraag	hakwoord			hakwoord-mmkm
+KIgMZsNseR	worst	langermaakwoord
+faO3jqsOsd	spookverhaal	samenstelling	spook+verhaal
+1O0Oa7d64W	verven	klankgroepenwoord	=mede		medeklinker
+kPoeFB8wC8	lijm	hakwoord		ei-ij	hakwoord-mkm
+a34NHAu3ht	verstand	voorvoegsel
+7qeMqQYlWQ	vossen	klankgroepenwoord	=kort		korte-klank
+lNEZa8A18V	stromen	klankgroepenwoord	=lang		lange-klank
+w0XIPGTo4W	vroeg	hakwoord			hakwoord-mmkm
+g9Ohzowj9s	zet	langermaakwoord
+jpnUHDoMZH	spoorweg	samenstelling	spoor+weg
+zDZwAWlJOa	vinden	klankgroepenwoord	=mede		medeklinker
+iRvNFQKziM	lijn	hakwoord		ei-ij	hakwoord-mkm
+4FJN1OKxVz	verstrijken	voorvoegsel
+jedJlGfifQ	wakker	klankgroepenwoord	=kort		korte-klank
+bNYQDkuzwM	stropen	klankgroepenwoord	=lang		lange-klank
+KJcjSbfQZ2	vrouw	hakwoord		au-ou	hakwoord-mmkm
+hailmbpFjd	zoet	langermaakwoord
+tlBjATWbIh	spoorzoeker	samenstelling	spoor+zoeker
+zg3RjB3rEQ	vlinder	klankgroepenwoord	=mede		medeklinker
+CY785DdFUT	lip	hakwoord			hakwoord-mkm
+Wmy7OMoU4O	verstuiken	voorvoegsel
+SQPj1vRyf4	wassen	klankgroepenwoord	=kort		korte-klank
+c8b66VsrCu	stroper	klankgroepenwoord	=lang		lange-klank
+AnkkcEU2ah	zwaan	hakwoord			hakwoord-mmkm
+rHzvwOMg13	zot	langermaakwoord
+JoV4SB83Xr	sportschoen	samenstelling	sport+schoen
+SAsmYQquXV	volgen	klankgroepenwoord	=mede		medeklinker
+gOCP7YT0IP	loep	hakwoord			hakwoord-mkm
+NgsbdnRXOJ	vertalen	voorvoegsel
+tsPt5B4pkb	wedden	klankgroepenwoord	=kort		korte-klank
+yQXUZbnvW3	studie	klankgroepenwoord	=lang		lange-klank
+pjSS7dd80w	zwaar	hakwoord			hakwoord-mmkm
+P4mCvcWyBD	zout	langermaakwoord		au-ou
+g2AkXrE9aW	sporttas	samenstelling	sport+tas
+ncqosz3mcv	vorken	klankgroepenwoord	=mede		medeklinker
+l2CHqXEIlZ	lol	hakwoord			hakwoord-mkm
+yzRfbYb3Fb	vertaling	voorvoegsel
+CbAt8o9pZJ	wekken	klankgroepenwoord	=kort		korte-klank
+qJlDWkHKtI	tafel	klankgroepenwoord	=lang		lange-klank
+P1i591hmPZ	zwak	hakwoord			hakwoord-mmkm
+jAABUUMNlr	zwakst	langermaakwoord
+3H8pDM45QI	springvorm	samenstelling	spring+vorm
+ciQihIFk29	vormen	klankgroepenwoord	=mede		medeklinker
+V6guiWHIr9	loof	hakwoord			hakwoord-mkm
+hjhBauu3cZ	vertederen	voorvoegsel
+HZLIbKcgYi	wekker	klankgroepenwoord	=kort		korte-klank
+T17pS5cd8I	tegen	klankgroepenwoord	=lang		lange-klank
+zE1At4itso	zweef	hakwoord			hakwoord-mmkm
+MoVz5JX57V	eb	langermaakwoord
+vfmBkyDsZ1	stapelbed	samenstelling	stapel+bed
+2UV2XcIL5L	vulkaan	klankgroepenwoord	=mede		medeklinker
+htF9vR73nF	loog	hakwoord			hakwoord-mkm
+2cQ0R3xN5f	vertellen	voorvoegsel
+slv88NAzJH	wennen	klankgroepenwoord	=kort		korte-klank
+3RPYuFZtZS	teken	klankgroepenwoord	=lang		lange-klank
+tvwO2Ti589	zweep	hakwoord			hakwoord-mmkm
+cwAJyYDaiy	heb	langermaakwoord
+SdsDbiI6TU	steltlopers	samenstelling	stelt+lopers
+xPNxQrKa8F	warme	klankgroepenwoord	=mede		medeklinker
+IdBQkZTRjN	loom	hakwoord			hakwoord-mkm
+9M5AL243yg	verteller	voorvoegsel
+HX8RU9GPfQ	winnaar	klankgroepenwoord	=kort		korte-klank
+EmCP5x5dDo	tekenaar	klankgroepenwoord	=lang		lange-klank
+LINSIEfLwv	zweet	hakwoord			hakwoord-mmkm
+47E970mHH7	web	langermaakwoord
+FZCdf4sRUQ	stoeipartij	samenstelling	stoei+partij
+Oz0fJr8XwN	warmte	klankgroepenwoord	=mede		medeklinker
+aLZWtFU0BU	loon	hakwoord			hakwoord-mkm
+7x2EXkC7Uh	vertragen	voorvoegsel
+gM9aSl4R6k	winnen	klankgroepenwoord	=kort		korte-klank
+47UZkJofpM	telen	klankgroepenwoord	=lang		lange-klank
+rDuFCQUUwX	zwem	hakwoord			hakwoord-mmkm
+dXOwQ9LA7f	drab	langermaakwoord
+IrK8QsG2fM	stoeprand	samenstelling	stoep+rand
+H2qDUFQuNs	welkom	klankgroepenwoord	=mede		medeklinker
+g4IyoKKn4f	loop	hakwoord			hakwoord-mkm
+i9nfdPAxLT	vertraging	voorvoegsel
+tzQGpwbtEq	witte	klankgroepenwoord	=kort		korte-klank
+YdM1Gxit3P	tomaat	klankgroepenwoord	=lang		lange-klank
+wfgSivqrH4	zwijg	hakwoord			hakwoord-mmkm
+YT3pbHd69j	krab	langermaakwoord
+0oKM5saRoy	stoplicht	samenstelling	stop+licht
+7SvHwTqR3d	werken	klankgroepenwoord	=mede		medeklinker
+XgNr5Ziony	los	hakwoord			hakwoord-mkm
+bVFxyVaSer	vertrek	voorvoegsel
+0jExbYJfJY	zeggen	klankgroepenwoord	=kort		korte-klank
+MNsWPXxwyl	tonen	klankgroepenwoord	=lang		lange-klank
+xNyEyhoPCp	zwijn	hakwoord		ei-ij	hakwoord-mmkm
+cCLmywlXv2	slab	langermaakwoord
+NFP1TytzQO	strafschop	samenstelling	straf+schop
+S6oWPOl4Z6	werpen	klankgroepenwoord	=mede		medeklinker
+brn6dgIo2m	luik	hakwoord			hakwoord-mkm
+inmeQ76wNW	vertrekken	voorvoegsel
+fUhxoophjn	zetten	klankgroepenwoord	=kort		korte-klank
+SuYGEwCCyp	totaal	klankgroepenwoord	=lang		lange-klank
+cEYYbCx6r0	zwoeg	hakwoord			hakwoord-mmkm
+DPEboydiXo	kwab	langermaakwoord
+SCP3YWyanr	strandjutter	samenstelling	strand+jutter
+BvZDVJQ4mO	werven	klankgroepenwoord	=mede		medeklinker
+u4LHuJoHZ1	luis	hakwoord			hakwoord-mkm
+o6RM8vBjeD	vertroetelen	voorvoegsel
+h1zf7Lx2fr	zitten	klankgroepenwoord	=kort		korte-klank
+ezTF85O6ZO	tralie	klankgroepenwoord	=lang		lange-klank
+JTkoNjdjrL	rib	langermaakwoord
+fIDfG9xBBV	strandtent	samenstelling	strand+tent
+hdEgHqo2Zq	westen	klankgroepenwoord	=mede		medeklinker
+BlD2QjHAlB	lus	hakwoord			hakwoord-mkm
+WMwrQZJbRX	vertrouwen	voorvoegsel
+aLob1Htd6B	zwemmen	klankgroepenwoord	=kort		korte-klank
+pM2pk1nBPV	treden	klankgroepenwoord	=lang		lange-klank
+ovATMK1zAV	schub	langermaakwoord
+qMHAUcw3yN	strooibus	samenstelling	strooi+bus
+6AXNswRpIP	wimpel	klankgroepenwoord	=mede		medeklinker
+yDHJu25jHq	maag	hakwoord			hakwoord-mkm
+t8Nxe4jbfi	vervallen	voorvoegsel
+eBUAskSAjF	tube	klankgroepenwoord	=lang		lange-klank
+pv01d2Gr7C	schrob	langermaakwoord
+agMzZj5sio	surfplanken	samenstelling	surf+planken
+1BK8cjCokX	winter	klankgroepenwoord	=mede		medeklinker
+POA3TB8L5C	maak	hakwoord			hakwoord-mkm
+N9SKhWsoRJ	vervalsen	voorvoegsel
+3zmbcNhmc5	uniek	klankgroepenwoord	=lang		lange-klank
+F07xS3IzhO	Bob	langermaakwoord
+5VwAh9Cfkz	tafellaken	samenstelling	tafel+laken
+lJiIwzgHHC	wolken	klankgroepenwoord	=mede		medeklinker
+bHW0Hhcyg6	maal	hakwoord			hakwoord-mkm
+UF5QvbBPiS	vervang	voorvoegsel
+ftoraml8ud	uren	klankgroepenwoord	=lang		lange-klank
+MGAuFYrIGz	Job	langermaakwoord
+19jnIsE8Kg	tandarts	samenstelling	tand+arts
+BP1NgdLVaj	wolven	klankgroepenwoord	=mede		medeklinker
+cY1Z0emv5D	maan	hakwoord			hakwoord-mkm
+aA6CLHy0MF	vervanger	voorvoegsel
+gHvtHDHf7x	vader	klankgroepenwoord	=lang		lange-klank
+dW5bt4uSCQ	Rob	langermaakwoord
+IHJGFISguc	tijdschrift	samenstelling	tijd+schrift
+VmhIxpWqiH	wonder	klankgroepenwoord	=mede		medeklinker
+QZ7kUDeJTK	maar	hakwoord			hakwoord-mkm
+cxvAxCRUKG	vervelen	voorvoegsel
+d30bqDhhfE	varen	klankgroepenwoord	=lang		lange-klank
+Gc3JT2vqre	toneelstuk	samenstelling	toneel+stuk
+D18W1X0vVT	woorden	klankgroepenwoord	=mede		medeklinker
+lSHw7Q0oXd	maas	hakwoord			hakwoord-mkm
+ahPZXBeeL5	vervoer	voorvoegsel
+GZTHgLkC88	vazen	klankgroepenwoord	=lang		lange-klank
+EEX7cjo75K	trouwring	samenstelling	trouw+ring
+oHc4JahyvP	wortel	klankgroepenwoord	=mede		medeklinker
+SFPPKAWMwF	maf	hakwoord			hakwoord-mkm
+wydbYKDkPE	vervoeren	voorvoegsel
+LsgREnCVsk	vegen	klankgroepenwoord	=lang		lange-klank
+7N1x8B1mYR	trouwringen	samenstelling	trouw+ringen
+Of5i2YSAbr	zaagsel	klankgroepenwoord	=mede		medeklinker
+3jNeo4QmYo	mag	hakwoord			hakwoord-mkm
+qLYxqJider	vervolg	voorvoegsel
+UKu8qmIfh6	veter	klankgroepenwoord	=lang		lange-klank
+Z2wE7VNEI0	tuinhek	samenstelling	tuin+hek
+gSeexfk6ZC	zelden	klankgroepenwoord	=mede		medeklinker
+WWg3O7NIZF	mak	hakwoord			hakwoord-mkm
+f4WlKKCGTY	vervuilen	voorvoegsel
+7POzfMhVOv	veters	klankgroepenwoord	=lang		lange-klank
+rEEzJ7P8Us	tuinslang	samenstelling	tuin+slang
+nZZdexp8T3	zenden	klankgroepenwoord	=mede		medeklinker
+fc4IQCtLfC	mal	hakwoord			hakwoord-mkm
+WaJI4qR6wL	vervuiling	voorvoegsel
+5VgcOoITrS	vragen	klankgroepenwoord	=lang		lange-klank
+vtIryxwMlW	veerkracht	samenstelling	veer+kracht
+OiIoCtcwQb	zender	klankgroepenwoord	=mede		medeklinker
+oPG9anP7XI	man	hakwoord			hakwoord-mkm
+74I6HtDkpT	verwacht	voorvoegsel
+jRdOM5F1QA	vrede	klankgroepenwoord	=lang		lange-klank
+3HxwCUpjeD	veerpont	samenstelling	veer+pont
+1MIaidJ9UQ	ziekte	klankgroepenwoord	=mede		medeklinker
+nCuErmJA6r	map	hakwoord			hakwoord-mkm
+mQ35zyB37J	verwachten	voorvoegsel
+aYVlUU49h1	vuren	klankgroepenwoord	=lang		lange-klank
+JmBrYCIBhW	vensterbank	samenstelling	venster+bank
+KXTJLSiHC2	zilver	klankgroepenwoord	=mede		medeklinker
+SdXzXNk4tL	mat	hakwoord			hakwoord-mkm
+bmNya4Pzuh	verwarming	voorvoegsel
+GfnICFOqhJ	wagen	klankgroepenwoord	=lang		lange-klank
+MPKTMV7Qw3	verjaardag	samenstelling	verjaar+dag
+u92uWyHWjt	zolder	klankgroepenwoord	=mede		medeklinker
+vHSwnyFkZO	mees	hakwoord			hakwoord-mkm
+V5zb0KvVig	verwarring	voorvoegsel
+HMaFOvuZhj	wapen	klankgroepenwoord	=lang		lange-klank
+bqG8L7ORiV	verrekijkers	samenstelling	verre+kijkers
+Kmf4h5U8fn	zonder	klankgroepenwoord	=mede		medeklinker
+zPjbhDIGw9	men	hakwoord			hakwoord-mkm
+jPrTXa1wdL	verwerken	voorvoegsel
+PWbhjajOZb	water	klankgroepenwoord	=lang		lange-klank
+dGt2kZ9Qxo	vishengel	samenstelling	vis+hengel
+nrH2GWSmBe	zuster	klankgroepenwoord	=mede		medeklinker
+SENLXkSOfZ	mep	hakwoord			hakwoord-mkm
+2VGq8tm1Cg	verwisselen	voorvoegsel
+Fkj2Ohg1rL	wegen	klankgroepenwoord	=lang		lange-klank
+Ws2qsUCHVA	viswinkel	samenstelling	vis+winkel
+nuJfr1Tum7	zwerver	klankgroepenwoord	=mede		medeklinker
+G0PFAi33mT	mes	hakwoord			hakwoord-mkm
+9dL6KmIE2z	verwondering	voorvoegsel
+zeWIgQsMoI	weken	klankgroepenwoord	=lang		lange-klank
+OQymRLLVMJ	vlijmscherpe	samenstelling	vlijm+scherpe
+x2T5h9MeMY	mier	hakwoord			hakwoord-mkm
+SVyF49Tltz	verzakt	voorvoegsel
+ibFBCLqhQ2	wonen	klankgroepenwoord	=lang		lange-klank
+4EMzIDH967	vlindertuin	samenstelling	vlinder+tuin
+8Pir5yA4MN	mijn	hakwoord			hakwoord-mkm
+tWTmSPEwtc	verzamelaar	voorvoegsel		klankgroepenwoord
+wUoWYYJdN2	zadel	klankgroepenwoord	=lang		lange-klank
+nzOE8NUHdu	voetballen	samenstelling	voet+ballen
+coELRgUXSR	mik	hakwoord			hakwoord-mkm
+XfhOmWHgPg	verzamelen	voorvoegsel
+eTc4Cq7Mam	zagen	klankgroepenwoord	=lang		lange-klank
+eLF3kSwIPP	voorjaar	samenstelling	voor+jaar
+LKzUuzpaqq	min	hakwoord			hakwoord-mkm
+HmfN7ynaIF	verzamelingen	voorvoegsel
+owLDgkaFUg	zeker	klankgroepenwoord	=lang		lange-klank
+wWGKrPgSH8	voorseizoen	samenstelling	voor+seizoen
+ZeNP0CPUw9	mis	hakwoord			hakwoord-mkm
+AZePiTxZ95	verzenden	voorvoegsel
+UF62Txul0q	zeven	klankgroepenwoord	=lang		lange-klank
+Nl6Q1VYLAJ	voortuin	samenstelling	voor+tuin
+WkkzpDuhid	moer	hakwoord			hakwoord-mkm
+P1tHYTcAMZ	verzetten	voorvoegsel
+5OKXs1Wq11	zomer	klankgroepenwoord	=lang		lange-klank
+i2zWXO5E1z	vrachtschip	samenstelling	vracht+schip
+2tQi6OrAbJ	moet	hakwoord			hakwoord-mkm
+SizJRguh2c	verzinnen	voorvoegsel
+6LetKXJ2k8	zure	klankgroepenwoord	=lang		lange-klank
+7sJdRdYHlz	vrieskou	samenstelling	vries+kou
+kjbGxd1Cl0	mok	hakwoord			hakwoord-mkm
+flLpQnlysx	verzoeken	voorvoegsel
+SKT3vqK8Gc	zwanen	klankgroepenwoord	=lang		lange-klank
+UU38s7jbXJ	vruchtentaart	samenstelling	vruchten+taart
+0DRWyqv1gW	mol	hakwoord			hakwoord-mkm
+DvTi7YMiZ0	verzorgen	voorvoegsel
+s3PObGwR6f	zweren	klankgroepenwoord	=lang		lange-klank
+MUAEIZQxbp	vruchtenvlaai	samenstelling	vruchten+vlaai
+UlY0uu7K1R	mop	hakwoord			hakwoord-mkm
+ZCpCI4se0V	verzorging	voorvoegsel
+QcSb19E7eO	zweten	klankgroepenwoord	=lang		lange-klank
+qJ0Oag9BnC	wachttijd	samenstelling	wacht+tijd
+S28h6DawIs	mos	hakwoord			hakwoord-mkm
+zJHd5mphLU	beantwoorden	voorvoegsel
+Ja5VGKkUor	zweven	klankgroepenwoord	=lang		lange-klank
+TVrCbD3QY8	washandje	samenstelling	was+handje
+AwBewO5mpq	mot	hakwoord			hakwoord-mkm
+2oowvLpMFi	bebouwing	voorvoegsel
+dyoGrj5NF7	watertrappelen	samenstelling	water+trappelen
+DzKPgBdhMx	mouw	hakwoord		au-ou	hakwoord-mkm
+c8dD728Tyt	bedacht	voorvoegsel
+xflrkcFOub	wedstrijd	samenstelling	wed+strijd
+Mz8kJr1Sse	mug	hakwoord			hakwoord-mkm
+1RxcL3tA2P	bedank	voorvoegsel
+oKuc1hLr3T	weerberichten	samenstelling	weer+berichten
+5FQGv4jg3F	muis	hakwoord			hakwoord-mkm
+qhDHNR6j9g	bedanken	voorvoegsel
+2cf01x4SW4	weervrouw	samenstelling	weer+vrouw
+NhWDFq7n2n	mus	hakwoord			hakwoord-mkm
+qo9EPI5zeM	bedankt	voorvoegsel
+akbfk1dwd4	wereldbol	samenstelling	wereld+bol
+vkRBELRXDm	muur	hakwoord			hakwoord-mkm
+z27ZQh0zya	bedekken	voorvoegsel
+3fGVWfiJjz	wijsvingers	samenstelling	wijs+vingers
+Q83cHfDc4f	naam	hakwoord			hakwoord-mkm
+qI7vFJHJWB	bedekt	voorvoegsel
+nyoZYjGkkz	winkelpand	samenstelling	winkel+pand
+yN4vjNCac6	naar	hakwoord			hakwoord-mkm
+6v71RqGnIA	bedenken	voorvoegsel
+9fIB5yvAwz	woestijnwind	samenstelling	woestijn+wind
+pjvD2PZuHl	nam	hakwoord			hakwoord-mkm
+mn7QRr4c0d	bedenking	voorvoegsel
+83G9Fty40Q	zakdoek	samenstelling	zak+doek
+GekGIlzVFq	nar	hakwoord			hakwoord-mkm
+1EnBxM6OWG	bedenkt	voorvoegsel
+W3dMqG9V7m	zakkenroller	samenstelling	zakken+roller
+wuqkF3bvDw	nat	hakwoord			hakwoord-mkm
+s7plm6VBD9	bederven	voorvoegsel
+lmedBJSNX1	zalfpot	samenstelling	zalf+pot
+lbqdvcFaQf	nauw	hakwoord		au-ou	hakwoord-mkm
+sPH8kmPag5	bediende	voorvoegsel
+aoTWDnE2mL	zandbank	samenstelling	zand+bank
+PFk5k4xonh	neef	hakwoord			hakwoord-mkm
+koBfv2lj46	bedienen	voorvoegsel
+3LUwFksOFo	zandkasteel	samenstelling	zand+kasteel
+qbP02W0L1d	nek	hakwoord			hakwoord-mkm
+PZQYWXMnhf	bedoel	voorvoegsel
+iV7Oi7KWlk	zandstrand	samenstelling	zand+strand
+Co10p6l2RB	nep	hakwoord			hakwoord-mkm
+EYFtt7SIxo	bedoelen	voorvoegsel
+7av8buUZeI	zebrapad	samenstelling	zebra+pad
+S9yWHlT8ED	neus	hakwoord			hakwoord-mkm
+HyB0ZLPrRB	bedoeling	voorvoegsel
+V3hmebACew	zeehonden	samenstelling	zee+honden
+ay7yFa9wxa	niet	hakwoord			hakwoord-mkm
+gxNfSmlgVz	bedoening	voorvoegsel
+Nt8FPXAsgM	zeeleeuw	samenstelling	zee+leeuw
+besUjydy5M	nog	hakwoord			hakwoord-mkm
+89XdKkv6nd	bedreigen	voorvoegsel
+ZXOzPyoIkl	zeepsop	samenstelling	zeep+sop
+EwNZVaJSSn	nok	hakwoord			hakwoord-mkm
+c2tb7KyXHM	bedreiging	voorvoegsel		zingwoord,ei-ij
+sgd5f6KyAk	zeester	samenstelling	zee+ster	klankgroepenwoord
+pj94xbtDBv	nop	hakwoord			hakwoord-mkm
+yemlzm2OJc	bedriegen	voorvoegsel
+VYWFJVTxOj	zeilboot	samenstelling	zeil+boot
+UTmjjn9y4n	paal	hakwoord			hakwoord-mkm
+VnEvAI5hYs	bedrijf	voorvoegsel
+SmNklGsL6b	zeurkous	samenstelling	zeur+kous
+tz7LR7TDWh	paar	hakwoord			hakwoord-mkm
+k0nlN04ThT	bedrijven	voorvoegsel
+UG1gyf3kxi	zeurpiet	samenstelling	zeur+piet
+dkAoGjmGbl	pak	hakwoord			hakwoord-mkm
+IkXrxncZTe	bedroefd	voorvoegsel
+TqhRNnn0oA	ziekenhuizen	samenstelling	zieken+huizen
+IswTrZi8Q8	pan	hakwoord			hakwoord-mkm
+Qj66I4lPay	bedrog	voorvoegsel
+goh6kkaIE9	zijkant	samenstelling	zij+kant
+CLKU7tBV5a	pap	hakwoord			hakwoord-mkm
+V0ADlv8xtm	bedrukken	voorvoegsel
+MounujY5Q8	zilvermeeuwen	samenstelling	zilver+meeuwen
+E9VmQwluJj	pas	hakwoord			hakwoord-mkm
+SOYq8xF2uJ	begeleiden	voorvoegsel
+arNZIasieT	zilverreigers	samenstelling	zilver+reigers
+ZY31QV52ml	pauw	hakwoord		au-ou	hakwoord-mkm
+H8rMj7MlFY	begeleiding	voorvoegsel
+IiRFYjzoNV	zoektocht	samenstelling	zoek+tocht
+t7bR71xCFg	peen	hakwoord			hakwoord-mkm
+kPTX5PvkjQ	begeren	voorvoegsel
+9IAFavfvMn	zoetekauw	samenstelling	zoete+kauw
+krAr3RYWmQ	pees	hakwoord			hakwoord-mkm
+ySoXdy63g9	begin	voorvoegsel
+jYHg9UbVJk	zolderkamer	samenstelling	zolder+kamer
+q2kSehwhEf	pen	hakwoord			hakwoord-mkm
+WMrovCdHKH	beginnen	voorvoegsel
+xnJ2Ud11Cu	zonlicht	samenstelling	zon+licht
+g5KiE6tnRQ	peuk	hakwoord			hakwoord-mkm
+pgOdwlD7ln	begrafenis	voorvoegsel
+3MIrPxrG83	zuurstofflessen	samenstelling	zuurstof+flessen
+5rUCvImLXL	piep	hakwoord			hakwoord-mkm
+y0O366BtPx	begraven	voorvoegsel		klankgroepenwoord
+siXrGwwHqa	zuurstok	samenstelling	zuur+stok
+VbrD5JMNVI	pier	hakwoord			hakwoord-mkm
+9QOiJx6B2o	begrijpen	voorvoegsel
+Z10sKAsg62	zwembad	samenstelling	zwem+bad
+pXTUFTBhXB	pijl	hakwoord		ei-ij	hakwoord-mkm
+q9i920fLno	begrip	voorvoegsel
+5K0nRTHCDw	zwerfkat	samenstelling	zwerf+kat
+OcyqXRm42W	pijn	hakwoord		ei-ij	hakwoord-mkm
+4CXkdYAYjy	begroting	voorvoegsel
+kjXlCUmZdd	pijp	hakwoord		ei-ij	hakwoord-mkm
+eTAHcPBx4x	behandelen	voorvoegsel		eren-enen-elen
+PlkmeYaiQU	pik	hakwoord			hakwoord-mkm
+exNl54FS3I	behang	voorvoegsel
+t2BxrqbXWx	pil	hakwoord			hakwoord-mkm
+VRJXU4uEy2	beheer	voorvoegsel
+6RhRxglXAh	pin	hakwoord			hakwoord-mkm
+yqWTN0ZDww	behoefte	voorvoegsel
+MA6A7ceWxy	pit	hakwoord			hakwoord-mkm
+drv1jjfKT7	behulpzaam	voorvoegsel
+QrmrQy3Kk6	poes	hakwoord			hakwoord-mkm
+Dwt7Iq4enz	bejaard	voorvoegsel
+pBQGtVdABE	pok	hakwoord			hakwoord-mkm
+UXHZdVkouw	bekakt	voorvoegsel
+UlU7xUmr7s	pook	hakwoord			hakwoord-mkm
+8axMguxf3F	bekend	voorvoegsel
+oQ5mlKrcZj	pool	hakwoord			hakwoord-mkm
+9Uyoh5PP9i	bekende	voorvoegsel
+jxjVWAyAFl	pop	hakwoord			hakwoord-mkm
+6kuzaXDCj8	bekentenis	voorvoegsel
+UgcXShG4kB	por	hakwoord			hakwoord-mkm
+gFy17TKrpe	bekeuring	voorvoegsel
+N3NfXhFF4s	pot	hakwoord			hakwoord-mkm
+iDL9AOoHqB	bekijken	voorvoegsel
+Jjknjf68nM	puk	hakwoord			hakwoord-mkm
+5DLogufmYw	bekleding	voorvoegsel
+Y25mdBSVie	pup	hakwoord			hakwoord-mkm
+D8Hys3wdXo	beklimmen	voorvoegsel
+TkhczoHgOb	raak	hakwoord			hakwoord-mkm
+Lsm2cx4B4U	beknopt	voorvoegsel
+7W4BjsfCtW	raam	hakwoord			hakwoord-mkm
+JrVHjQUJSm	bekroond	voorvoegsel
+m6tkJin6dP	raap	hakwoord			hakwoord-mkm
+vE3UT7ZufW	belabberd	voorvoegsel
+HSrfN6AgTu	raar	hakwoord			hakwoord-mkm
+3MUpND8S5z	belanden	voorvoegsel
+2buLMWKd1n	ram	hakwoord			hakwoord-mkm
+CyuQUBO8oy	belang	voorvoegsel
+HJbK0BI84F	rap	hakwoord			hakwoord-mkm
+62noYF2oD0	belangrijk	voorvoegsel
+ldd23eE8s3	rauw	hakwoord		au-ou	hakwoord-mkm
+qG9yYyJRAX	belangstellend	voorvoegsel
+CEmHRe6FMy	reis	hakwoord		ei-ij	hakwoord-mkm
+Tcdb9OTfv5	belasting	voorvoegsel
+JsT1Pzptvz	rek	hakwoord			hakwoord-mkm
+7uwGlIoXFy	beledigen	voorvoegsel
+aQxOs855OY	rem	hakwoord			hakwoord-mkm
+ly1QD4rngM	beleefd	voorvoegsel
+4AxC6YO4Hl	ren	hakwoord			hakwoord-mkm
+UEKUYp6yti	beleg	voorvoegsel
+suG3VeZF3I	reuk	hakwoord			hakwoord-mkm
+xdN6lg8JJl	beleid	voorvoegsel
+3TmAaqJBaB	reus	hakwoord			hakwoord-mkm
+fPWnf3bWto	belemmeren	voorvoegsel
+VB9zbgEVEr	riek	hakwoord			hakwoord-mkm
+nSOIel28I8	beleven	voorvoegsel
+lMU4rfeM99	riem	hakwoord			hakwoord-mkm
+U8GxGZU2SD	belevenis	voorvoegsel
+DGqbnWfEFd	riep	hakwoord			hakwoord-mkm
+dYItOTEDFe	belichten	voorvoegsel
+vNIdZsjsYg	rijg	hakwoord			hakwoord-mkm
+hbvWXM9ICZ	belofte	voorvoegsel
+GLL9gK9Mwr	rijk	hakwoord		ei-ij	hakwoord-mkm
+4F9WFSrynG	belonen	voorvoegsel
+VnTXIe8t3i	rijm	hakwoord			hakwoord-mkm
+8CX5Xqv2Xx	beloning	voorvoegsel
+pqcNNIYoAC	rijp	hakwoord		ei-ij	hakwoord-mkm
+2WYXwNrtMI	beloven	voorvoegsel
+4QyPEZMrei	roem	hakwoord			hakwoord-mkm
+UtvXmPzzdD	bemesten	voorvoegsel
+ZviUwMAr2p	roer	hakwoord			hakwoord-mkm
+8BtgurNCDy	bemesting	voorvoegsel
+LilMB3VUWn	roet	hakwoord			hakwoord-mkm
+aDQG4L7mWy	bemoei	voorvoegsel
+kCcdS9BeTC	rok	hakwoord			hakwoord-mkm
+FEsWsTqzUS	bemoeien	voorvoegsel
+czPgTxdN4O	rol	hakwoord			hakwoord-mkm
+E4JkEGvuII	benaderen	voorvoegsel
+LWrSbL8CZ8	rook	hakwoord			hakwoord-mkm
+jW9KKF3BnS	benauwd	voorvoegsel		au-ou
+eT4GCsVYKx	room	hakwoord			hakwoord-mkm
+waBvTezLCU	benauwen	voorvoegsel
+eV151eMIfa	roos	hakwoord			hakwoord-mkm
+EPdNWsjvJw	beneden	voorvoegsel
+eFCd2YBIaB	rot	hakwoord			hakwoord-mkm
+RTjhOoa64U	benevelen	voorvoegsel
+KeYfsdgtBy	rouw	hakwoord		au-ou	hakwoord-mkm
+qVNjtFPa09	benieuwd	voorvoegsel
+4q2B3ZNKwV	rug	hakwoord			hakwoord-mkm
+xrsk7g8xKA	benul	voorvoegsel
+6sEABb7uaD	ruim	hakwoord			hakwoord-mkm
+XDP070GAVr	benutten	voorvoegsel
+y6SNIZOw5b	ruis	hakwoord			hakwoord-mkm
+JNlaNEllgW	bepaald	voorvoegsel
+Z1SmDc3BaR	ruit	hakwoord			hakwoord-mkm
+UAHiJwRjPF	bepakken	voorvoegsel
+gYGQAZEeAc	sap	hakwoord			hakwoord-mkm
+f0JvYKrqaS	bepalen	voorvoegsel
+FNzf5Sa27X	saus	hakwoord		au-ou	hakwoord-mkm
+cJG4Hcq9li	beperking	voorvoegsel
+lZ7PtixOQu	schaaf	hakwoord			hakwoord-mkm
+WeFqYUCnc2	beperkt	voorvoegsel
+YMkU5Q3MQF	schaak	hakwoord			hakwoord-mkm
+RziJlcjrcd	beredeneren	voorvoegsel
+8wlRnbQSGm	schaal	hakwoord			hakwoord-mkm
+y5oDVXYJCu	bereid	voorvoegsel
+jLNf654J6s	schaam	hakwoord			hakwoord-mkm
+7MIJpMZUjm	bereiden	voorvoegsel		ei-ij
+WzrIXwIV61	schaap	hakwoord			hakwoord-mkm
+JjfDu5MzVg	bereik	voorvoegsel		ei-ij
+ebibcOK5Or	schaar	hakwoord			hakwoord-mkm
+jYVEwts9ur	bereikbaar	voorvoegsel
+Bcb8ZBCV4Q	schap	hakwoord			hakwoord-mkm
+vAZNgQXIYr	bereiken	voorvoegsel
+FwTl6kkzyT	schat	hakwoord			hakwoord-mkm
+6iLZpd6emm	bereikt	voorvoegsel
+iAdm9Csxke	scheef	hakwoord			hakwoord-mkm
+DgTrb4RI6k	bericht	voorvoegsel
+ZgTFhXBw8c	scheen	hakwoord			hakwoord-mkm
+XAmRmctqos	berichten	voorvoegsel
+IKfXZGmnMy	schep	hakwoord			hakwoord-mkm
+yqi3ix8O1C	beroemd	voorvoegsel
+n0V9brL3um	schik	hakwoord			hakwoord-mkm
+qyglIgXMhV	beroep	voorvoegsel
+OCdbS08E9k	schil	hakwoord			hakwoord-mkm
+qoih7RI298	beroepen	voorvoegsel
+CQ7ai2WsK2	schim	hakwoord			hakwoord-mkm
+kJ65CNQdVN	beschaafd	voorvoegsel
+avgTuXRsNn	schip	hakwoord			hakwoord-mkm
+NtimQCwT1w	beschadigen	voorvoegsel
+xrBm7IwG1I	schoen	hakwoord			hakwoord-mkm
+EQ7K9Y65VI	beschaving	voorvoegsel
+GuSglW6lqX	schok	hakwoord			hakwoord-mkm
+gz4J4eZQIt	beschermen	voorvoegsel
+KvQVpWmhZE	schol	hakwoord			hakwoord-mkm
+6iKJvp1rcl	bescherming	voorvoegsel
+X8NdHOgZ1Z	schoof	hakwoord			hakwoord-mkm
+lBvCxUvbjs	beschikbaar	voorvoegsel
+b0vLfzUHXo	school	hakwoord			hakwoord-mkm
+XwOjW32gUL	beschouwen	voorvoegsel
+r2y4uzxaBP	schoon	hakwoord			hakwoord-mkm
+AmoHiB6sXm	beschrijven	voorvoegsel
+USLxsX7oHA	schop	hakwoord			hakwoord-mkm
+QMhGwVZkz7	beschrijving	voorvoegsel		zingwoord
+X2iswBsIQl	schor	hakwoord			hakwoord-mkm
+WnXNDuVbbm	beschuit	voorvoegsel
+hQiBOaW327	schuif	hakwoord			hakwoord-mkm
+xL6mir32J2	beschuldigen	voorvoegsel
+o7ARXrSS4Z	schuil	hakwoord			hakwoord-mkm
+ThPadcKDfD	beseffen	voorvoegsel
+qnu16dM0D4	schuim	hakwoord			hakwoord-mkm
+yzSKe5tuS0	beslag	voorvoegsel
+vJgOsM8kQD	schuin	hakwoord			hakwoord-mkm
+wWYjeT9OT5	beslissen	voorvoegsel
+4FlPt6U3vD	schuur	hakwoord			hakwoord-mkm
+fXM8MXUVY7	beslist	voorvoegsel
+agct2aIlJB	sein	hakwoord		ei-ij	hakwoord-mkm
+VBDqncAbag	besluit	voorvoegsel
+4iveYS8IH6	sik	hakwoord			hakwoord-mkm
+9x0pHNJjzi	besmettelijk	voorvoegsel		achtervoegsel
+8bdM7FUnjU	sip	hakwoord			hakwoord-mkm
+5MvtLdwTSq	bespreken	voorvoegsel
+RRoOrudLE9	soep	hakwoord			hakwoord-mkm
+w77GTrJxds	besprenkelen	voorvoegsel
+icKWZ1eTWn	soes	hakwoord			hakwoord-mkm
+FT27PhdDP7	bespringen	voorvoegsel
+IwVjyp4boz	sok	hakwoord			hakwoord-mkm
+SrcJiMiyHF	bestaan	voorvoegsel
+QjGVE0qTkx	som	hakwoord			hakwoord-mkm
+Qt0pwlY0Cl	besteden	voorvoegsel
+9G08J3JKPt	sop	hakwoord			hakwoord-mkm
+vD82NBxrVC	bestek	voorvoegsel
+0pxPb5Kvno	suis	hakwoord			hakwoord-mkm
+7HoZRcyobK	bestelling	voorvoegsel		zingwoord
+b7HCG2ZYZK	taak	hakwoord			hakwoord-mkm
+kPcMYX9jZO	bestemd	voorvoegsel
+RTNrCZTJTP	taal	hakwoord			hakwoord-mkm
+YP6I6gQM1d	bestemmen	voorvoegsel
+a9gb5BvLtU	tak	hakwoord			hakwoord-mkm
+K84QxZbuFF	bestemming	voorvoegsel		zingwoord
+5WQoBytq3D	tam	hakwoord			hakwoord-mkm
+kAun1mLMSr	bestralen	voorvoegsel
+wZol4lTaAA	tap	hakwoord			hakwoord-mkm
+ZrY4QKWhx9	bestrooi	voorvoegsel
+mvdFhNRMpP	tas	hakwoord			hakwoord-mkm
+KPI8Jvt0Ll	bestrooien	voorvoegsel
+ZpnZpP22CD	teek	hakwoord			hakwoord-mkm
+YPsrPWxUGz	bestuderen	voorvoegsel
+WEkvk2msf6	teen	hakwoord			hakwoord-mkm
+tuYOLfoOuC	bestudering	voorvoegsel
+gCnMJugFCs	teil	hakwoord		ei-ij	hakwoord-mkm
+fjEk3QCWIA	besturen	voorvoegsel
+drvy3Dh8nx	tien	hakwoord			hakwoord-mkm
+l3yHS8qkUu	bestuurder	voorvoegsel
+qxoirnaUAG	tik	hakwoord			hakwoord-mkm
+M8uaHLkZMk	betaal	voorvoegsel
+Ymyk0Mq1XC	tin	hakwoord			hakwoord-mkm
+YzZk6B920V	betalen	voorvoegsel
+hRLBbhr5cg	tip	hakwoord			hakwoord-mkm
+TNLGxnmfhT	betaling	voorvoegsel
+dkLcQu2XLN	toer	hakwoord			hakwoord-mkm
+iclsnw3D29	betegelen	voorvoegsel
+8WdQbxwjmP	toet	hakwoord			hakwoord-mkm
+suEVMlr5Jd	betekenen	voorvoegsel
+qOip21JiZo	tof	hakwoord			hakwoord-mkm
+95GsdX6NMB	betekenis	voorvoegsel
+5VaWl87XBk	tok	hakwoord			hakwoord-mkm
+5gkX4TgXaI	beton	voorvoegsel
+7IlcwCrHKc	tol	hakwoord			hakwoord-mkm
+eZoI9IDRHN	betoog	voorvoegsel
+keD6Ns3nfx	ton	hakwoord			hakwoord-mkm
+t8KKSOrtS0	betoveren	voorvoegsel
+8bCzv0QOec	toon	hakwoord			hakwoord-mkm
+NuSnFaV8Kf	betreffen	voorvoegsel
+MkiqGNc7Nw	top	hakwoord			hakwoord-mkm
+9dm115jvPZ	betrekkelijk	voorvoegsel
+fjn4cs8y63	tor	hakwoord			hakwoord-mkm
+sjjLVpSGa9	betrekken	voorvoegsel
+WLMLx0UEeK	tot	hakwoord			hakwoord-mkm
+ce6I0udFW5	betrokken	voorvoegsel
+3SmvDiXgyc	touw	hakwoord		au-ou	hakwoord-mkm
+632ugZbbUG	betrouwbaar	voorvoegsel
+dcXuFgOlMo	tuin	hakwoord			hakwoord-mkm
+7i8cUGRGh5	betwijfelen	voorvoegsel
+RuadhRe50n	tuit	hakwoord			hakwoord-mkm
+X3A6RDbQcw	bevallen	voorvoegsel
+JWxsk9rIJn	tuur	hakwoord			hakwoord-mkm
+Wk0pQqEQrq	bevatten	voorvoegsel
+5nIMCF9pgZ	vaak	hakwoord			hakwoord-mkm
+jo9Jb643Ad	beveiliging	voorvoegsel
+qYIjzJZKC8	vaar	hakwoord			hakwoord-mkm
+TgR4oPteJO	bevel	voorvoegsel
+jbVZMwhDYS	vaas	hakwoord			hakwoord-mkm
+zJRZvYRvjW	bevelen	voorvoegsel
+HOHdGFZqS4	vaat	hakwoord			hakwoord-mkm
+DFa3m8CX1a	bevolking	voorvoegsel
+yVHGIUFry6	vak	hakwoord			hakwoord-mkm
+UCs6KCHYaI	bevriend	voorvoegsel
+2kte5CMyI9	val	hakwoord			hakwoord-mkm
+THxCrPSx0A	bevriest	voorvoegsel
+Nhh80C36ip	van	hakwoord			hakwoord-mkm
+dGdO8pKC2I	bevriezen	voorvoegsel
+XA6fY6HRrX	veen	hakwoord			hakwoord-mkm
+ULlewij3Ui	bevrijden	voorvoegsel
+zG9apwZL9v	vel	hakwoord			hakwoord-mkm
+CmVVgNnAUw	bevrijding	voorvoegsel
+JXCH8kZk38	ver	hakwoord			hakwoord-mkm
+GoImufJN52	bevroren	voorvoegsel
+wq6Zt9Em5E	viel	hakwoord			hakwoord-mkm
+aTtOXIQdzK	bewaken	voorvoegsel
+oyAKv7Qr0B	vier	hakwoord			hakwoord-mkm
+2TkfJ9GOJK	bewaker	voorvoegsel
+Ok3s18r39I	vies	hakwoord			hakwoord-mkm
+xdhLebNMky	bewaking	voorvoegsel
+0PVBhXw1G0	vijf	hakwoord			hakwoord-mkm
+28lmhTPNXz	bewapenen	voorvoegsel
+HrrwmGzE2H	vijg	hakwoord		ei-ij	hakwoord-mkm
+XddUPXbr4Q	bewaren	voorvoegsel
+wap0xyPOnM	vin	hakwoord			hakwoord-mkm
+N27CPzQcB1	beweegt	voorvoegsel
+TKMFBXTM8z	vis	hakwoord			hakwoord-mkm
+rG2M2IDef6	bewegen	voorvoegsel
+iiNIIAYEdK	voer	hakwoord			hakwoord-mkm
+t4TLY1OhDM	beweging	voorvoegsel
+X2LtyEKRj0	voet	hakwoord			hakwoord-mkm
+FZExPMA6rQ	bewegingen	voorvoegsel
+xCpJwytk8x	vol	hakwoord			hakwoord-mkm
+71zR4db3Sg	beweren	voorvoegsel
+OvafA7OzeO	vos	hakwoord			hakwoord-mkm
+scxFzNXdwT	bewering	voorvoegsel
+dVbVytH4cm	vouw	hakwoord		au-ou	hakwoord-mkm
+5c0KRZ44KW	bewerken	voorvoegsel
+T3vuvELLVH	vuil	hakwoord			hakwoord-mkm
+F0mXS455dd	bewijs	voorvoegsel
+p9SpM5MOvC	vuur	hakwoord			hakwoord-mkm
+pWcoUZJcJX	bewijzen	voorvoegsel
+96ISj0qTMQ	waag	hakwoord			hakwoord-mkm
+EROZbz5JtC	bewolking	voorvoegsel		zingwoord
+b43PVCTnOb	waak	hakwoord			hakwoord-mkm
+4lyXWlSiVt	bewolkt	voorvoegsel
+wr8oV11Zaj	waan	hakwoord			hakwoord-mkm
+AN2tw4096z	bewonderen	voorvoegsel		eren-enen-elen
+0sNWgTsjXQ	waas	hakwoord			hakwoord-mkm
+HBvxGYY03A	bewondering	voorvoegsel
+8dPIaAakxO	waf	hakwoord			hakwoord-mkm
+GgGAWviX1A	bewoner	voorvoegsel
+XkN78JkybV	wak	hakwoord			hakwoord-mkm
+H71DT1mDZy	bewoond	voorvoegsel
+qUH3ibZ2oY	wal	hakwoord			hakwoord-mkm
+TwiVYpzOuc	bewust	voorvoegsel
+yi3E4IEp44	war	hakwoord			hakwoord-mkm
+xgpQvmoNZ7	bezeren	voorvoegsel
+ytWXhYeKpT	was	hakwoord			hakwoord-mkm
+4l6d9Z9a8M	bezitten	voorvoegsel
+Ynxi61TySh	wat	hakwoord			hakwoord-mkm
+RGMzzgfm3c	bezoek	voorvoegsel
+qpn0t8cEgb	week	hakwoord			hakwoord-mkm
+Ho7dC3Lcf9	bezoeken	voorvoegsel
+9SpqBn62Hb	ween	hakwoord			hakwoord-mkm
+IT7hcJnItC	bezoekers	voorvoegsel		klankgroepenwoord
+aNS9iZwU6O	wees	hakwoord			hakwoord-mkm
+65viXdjhdY	bezorgd	voorvoegsel
+8ZO9nUhFRb	weet	hakwoord			hakwoord-mkm
+3vWevcvsFv	bezorgen	voorvoegsel
+9HAWb44Jsi	weg	hakwoord			hakwoord-mkm
+tFfT0ahtsu	bezwaar	voorvoegsel
+oJPmC7Dv3B	wek	hakwoord			hakwoord-mkm
+YCKlYMSx1r	bezwijken	voorvoegsel
+1MsQugNUSi	wen	hakwoord			hakwoord-mkm
+H6PoHNtOzN	gebaar	voorvoegsel
+dxJBu03iS6	wet	hakwoord			hakwoord-mkm
+L2N9DllxsA	gebak	voorvoegsel
+cXj5wDrNQW	wieg	hakwoord			hakwoord-mkm
+QuNvVer7aE	gebakken	voorvoegsel
+tUQv5vFYoL	wiek	hakwoord			hakwoord-mkm
+fbsiH9AtXK	gebed	voorvoegsel
+2CvA6GJ1W4	wiel	hakwoord			hakwoord-mkm
+8ElfOEyCTD	gebeurtenis	voorvoegsel
+uRgywUyr9G	wig	hakwoord			hakwoord-mkm
+dpv1YtShv5	gebied	voorvoegsel
+xynIkFgXWu	wijk	hakwoord		ei-ij	hakwoord-mkm
+u4CxofzDKC	gebieden	voorvoegsel
+tv8PGCm8EX	wijs	hakwoord		ei-ij	hakwoord-mkm
+ytZI7YMYYu	gebit	voorvoegsel
+tkVEiW8eXK	wik	hakwoord			hakwoord-mkm
+rD1QTw9uVV	geboorte	voorvoegsel
+9nqXaqq1Wi	wip	hakwoord			hakwoord-mkm
+13e5y1gAFW	geboren	voorvoegsel
+Wn9Ol10NL5	woef	hakwoord			hakwoord-mkm
+MIqPBK5pzK	gebouw	voorvoegsel		au-ou
+9F8PK6IFhx	wok	hakwoord			hakwoord-mkm
+jGmBeHY38J	gebrek	voorvoegsel
+tpkMm90xR5	wol	hakwoord			hakwoord-mkm
+CqZcxUV62i	gebroken	voorvoegsel
+WSKOL2zKZd	won	hakwoord			hakwoord-mkm
+nCfiffdpRy	gebruik	voorvoegsel
+VswCoLrFUT	woog	hakwoord			hakwoord-mkm
+TcJaljOvvB	gebruikelijk	voorvoegsel
+oW48pHKc9e	woon	hakwoord			hakwoord-mkm
+jTbUKzbYdi	gebruiken	voorvoegsel
+o8A7VwfhZs	zaag	hakwoord			hakwoord-mkm
+9yT9bcJnFd	gedaan	voorvoegsel
+f5fApRd1Ad	zaak	hakwoord			hakwoord-mkm
+YyZwFFORsc	gedachte	voorvoegsel
+Gqtm74LFUQ	zaal	hakwoord			hakwoord-mkm
+0MzNXJaVnu	gedicht	voorvoegsel
+L3pnTpmKyi	zeef	hakwoord			hakwoord-mkm
+DPZKrd1c1p	gedoe	voorvoegsel
+joOkQ5bOWN	zeem	hakwoord			hakwoord-mkm
+sD2j38iTLX	gedrag	voorvoegsel
+xK94tIxFbj	zeep	hakwoord			hakwoord-mkm
+oHut8mfyQQ	gedragen	voorvoegsel
+ZMqNgGxn4d	zeg	hakwoord			hakwoord-mkm
+0LvP3YiEkJ	gedrang	voorvoegsel
+I9QvCjp95G	zeil	hakwoord		ei-ij	hakwoord-mkm
+0IWkNVr987	gedronken	voorvoegsel
+AeGDI6ZQYJ	zes	hakwoord			hakwoord-mkm
+7DeEJpPXLA	geduld	voorvoegsel
+Pg3t9gGE51	zeug	hakwoord			hakwoord-mkm
+k53UlIkr5G	gegeven	voorvoegsel
+8jdgjrYz2A	ziek	hakwoord			hakwoord-mkm
+OAnfc79q2J	geheim	voorvoegsel		ei-ij
+SJ5Qy7F6ei	ziel	hakwoord			hakwoord-mkm
+xyUiIoExMq	geheimpje	voorvoegsel		verkleinwoord
+DOLTtui3Yd	zien	hakwoord			hakwoord-mkm
+U9lRuWvDMo	geheugen	voorvoegsel
+dUWWLuSgj1	ziet	hakwoord			hakwoord-mkm
+5uU7gduyk2	gehoor	voorvoegsel
+bDSEpQ1tjl	zijn	hakwoord			hakwoord-mkm
+uA4dQVPfHQ	gehoorzamen	voorvoegsel
+AIqPmxY2qg	zin	hakwoord			hakwoord-mkm
+BXOPbPimeQ	gehorig	voorvoegsel
+k4oBhtQOEp	zoek	hakwoord			hakwoord-mkm
+Ki92szO7Ki	geknal	voorvoegsel
+nvIn4yKgvf	zoem	hakwoord			hakwoord-mkm
+p6vR4262Wk	geknoei	voorvoegsel
+gfP7IGui4R	zoen	hakwoord			hakwoord-mkm
+SZAx6IqFiY	gekomen	voorvoegsel
+rx76vdwB5c	zoog	hakwoord			hakwoord-mkm
+TsGLAhvNeU	gekregen	voorvoegsel
+1O1byZPhY5	zool	hakwoord			hakwoord-mkm
+rGdkKCM8OF	gekreun	voorvoegsel
+MohRiP5FcK	zoom	hakwoord			hakwoord-mkm
+Pm0Cux2Sgf	gekriebel	voorvoegsel
+OZMJaRJ8bz	zoon	hakwoord			hakwoord-mkm
+RBAuQolABR	gekruid	voorvoegsel
+I1fFyoVNLN	zuig	hakwoord			hakwoord-mkm
+oSbCyTFMof	gelach	voorvoegsel		luchtwoord
+7o5I7TIWvB	zuil	hakwoord			hakwoord-mkm
+rVXqd2U8CO	geleerde	voorvoegsel
+WUmoovaGge	zus	hakwoord			hakwoord-mkm
+rYAVTHav9d	geleidelijk	voorvoegsel
+8hNDuziCnr	zuur	hakwoord			hakwoord-mkm
+V1WlaX8bAt	gelijk	voorvoegsel
+ZWEbFABJmI	gelijkenis	voorvoegsel

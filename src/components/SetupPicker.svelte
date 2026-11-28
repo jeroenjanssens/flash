@@ -1,8 +1,9 @@
 <script lang="ts">
+  import { tagName } from '../lib/deck/items'
   import type { Deck, Template } from '../lib/deck/types'
-  import { cardsInSet, setOptions, type CardSet } from '../lib/study/sets'
+  import { cardsInSet, setOptions, setTags, toggleTag, type CardSet } from '../lib/study/sets'
   import { save } from '../state/app.svelte'
-  import { loc, t } from '../state/i18n.svelte'
+  import { lang, loc, t } from '../state/i18n.svelte'
 
   /** Choose a direction (template) and which cards, for practice, sprint and race. */
   let {
@@ -32,7 +33,9 @@
     ),
   )
   const setLabel = (s: CardSet) =>
-    s === 'all' || s === 'seen' || s === 'learning' || s === 'list' ? t(`set.${s}`) : s.slice(4)
+    s === 'all' || s === 'seen' || s === 'learning' || s === 'list'
+      ? t(`set.${s}`)
+      : tagName(deck, s.slice(4), lang())
 </script>
 
 <div class="stack">
@@ -56,6 +59,15 @@
   {#if sets.length > 1}
     <fieldset>
       <legend>{t('setup.cards')}</legend>
+      {#if sets.filter((x) => x.startsWith('tag:')).length > 1 && setTags(set).length < 2}
+        <p class="muted together">{t('setup.moreTags')}</p>
+      {:else if setTags(set).length > 1}
+        <p class="muted together">
+          {t('setup.together', {
+            count: tpl ? cardsInSet(deck, tpl, set, save(), list).length : 0,
+          })}
+        </p>
+      {/if}
       <div class="row">
         {#if set === 'list'}
           <button class="chip big" type="button" aria-pressed="true"
@@ -63,12 +75,14 @@
           >
         {/if}
         {#each sets as s (s)}
+          {@const tag = s.startsWith('tag:') ? s.slice(4) : undefined}
+          {@const pressed = tag ? setTags(set).includes(tag) : set === s}
           <button
             class="chip big"
             type="button"
-            aria-pressed={set === s}
-            disabled={!counts.get(s) && set !== s}
-            onclick={() => (set = s)}
+            aria-pressed={pressed}
+            disabled={!counts.get(s) && !pressed}
+            onclick={() => (set = tag ? toggleTag(deck, set, tag) : s)}
             >{setLabel(s)} <span class="count">{counts.get(s)}</span></button
           >
         {/each}
@@ -90,6 +104,9 @@
   .count {
     opacity: 0.6;
     font-variant-numeric: tabular-nums;
+  }
+  .together {
+    margin: -4px 0 10px;
   }
   .chip:disabled {
     opacity: 0.4;

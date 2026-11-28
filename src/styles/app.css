@@ -442,3 +442,45 @@ kbd {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Sound blocks ("taal in blokjes"): the colours of the F&L colour key. The text stays dark, also
+   in the dark theme, like coloured paper. */
+:root {
+  --block-k: #9fd0a6;
+  --block-l: #f6e35a;
+  --block-t: #ee6a6f;
+  --block-s: #f5a46b;
+  --block-m: #7fb6e6;
+}
+.t-k,
+.t-l,
+.t-t,
+.t-s,
+.t-m {
+  color: #231f2e;
+}
+.t-k {
+  background: var(--block-k);
+}
+.t-l {
+  background: var(--block-l);
+}
+.t-t {
+  background: var(--block-t);
+}
+.t-s {
+  background: var(--block-s);
+}
+.t-m {
+  background: var(--block-m);
+}
+.t-d {
+  text-decoration: underline double;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 0.06em;
+}
+.t-r {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 0.09em;
+}

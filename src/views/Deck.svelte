@@ -2,7 +2,7 @@
   import Header from '../components/Header.svelte'
   import Icon, { type IconName } from '../components/Icon.svelte'
   import Ring from '../components/Ring.svelte'
-  import { activeTemplates, hasSpokenPrompt } from '../lib/deck/items'
+  import { activeTemplates, hasSpokenPrompt, templatesWithMethod } from '../lib/deck/items'
   import { deckCounts, weakest } from '../lib/srs/queue'
   import { cardLevels, deckProgress, readiness } from '../lib/study/stats'
   import { daysUntil } from '../lib/time'
@@ -21,20 +21,25 @@
   const ready = $derived(readiness(deck, s))
   const testIn = $derived(progress?.testDate ? daysUntil(progress.testDate, Date.now()) : undefined)
   const active = $derived(activeTemplates(deck, progress?.templates))
-  const canListen = $derived(deck.templates.some(hasSpokenPrompt))
+  // Practice modes that have something to ask in this deck (a deck without pictures has no
+  // "listen and choose", a reading deck may have no typing).
+  const canType = $derived(templatesWithMethod(deck, 'type').length > 0)
+  const canChoose = $derived(templatesWithMethod(deck, 'choose').some((t) => !hasSpokenPrompt(t)))
+  const canListen = $derived(templatesWithMethod(deck, 'choose').some(hasSpokenPrompt))
+  const canColour = $derived(templatesWithMethod(deck, 'blocks').length > 0)
   /** Whether an extra round has something to ask (studied, and not asked in the last hour). */
   const studied = $derived(weakest([deck], s, Date.now()).length > 0)
 
   const base = $derived(`deck/${deck.id}`)
   const practice = $derived(
     [
-      {
+      canType && {
         path: 'practice/type',
         icon: 'keyboard',
         title: 'practice.type',
         text: 'practice.typeText',
       },
-      {
+      canChoose && {
         path: 'practice/choose',
         icon: 'grid',
         title: 'practice.choose',
@@ -45,6 +50,12 @@
         icon: 'ear',
         title: 'practice.listen',
         text: 'practice.listenText',
+      },
+      canColour && {
+        path: 'practice/blocks',
+        icon: 'blocks',
+        title: 'practice.blocks',
+        text: 'practice.blocksText',
       },
       { path: 'flip', icon: 'flip', title: 'practice.flip', text: 'practice.flipText' },
       { path: 'sprint', icon: 'stopwatch', title: 'sprint.title', text: 'sprint.text' },

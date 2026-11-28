@@ -22,11 +22,21 @@ pronunciation) and knows which ones you still need to practise.
   with records.
 - **All cards** of a deck with both voices, and **statistics**: what you know, practice per day,
   what's coming up, the hardest words and the most common misspellings.
-- **Pronunciation** in a female and a male American voice (_juf_ and _meester_), made with Kokoro.
+- **Pronunciation** in a female and a male American voice (_juf_ and _meester_), made with Kokoro,
+  and Dutch in a male voice made with Piper.
 - **Profiles** for every child, with a streak and a daily goal, and a **parent area**.
 - **Sync** between iPad, iPhone and laptop through one secret GitHub gist for the family; a
   second device is set up by scanning a QR code.
-- **Decks** come with the app (_Stepping Stones Jr. Theme 1: My Home_ and _Colours_), or from a
+- **Staal spelling groep 5**: 613 Dutch words in Staal's spelling categories (_hakwoord_,
+  _zingwoord_, _langermaakwoord_, …) to read aloud, write down when you hear them, and sort into
+  categories, with each word's rule from the regelkaart and the category's pictogram.
+  Words can be shown in coloured sound blocks (_taal in blokjes_), per exercise or with a
+  button on the card, and _Kleuren_ asks to split a word into blocks and colour them. One small mistake in the dictation is
+  wrong, not "almost". The words come from a groep 5 and a groep 4 list.
+- **Staal spelling groep 4**: Staal's whole word list for groep 4, about 4,000 words, with the
+  same ways of practising and every part of the list (hakwoord mkm, mmkm, …) as a practice set.
+- **Decks** come with the app (_Stepping Stones Jr. Theme 1: My Home_, _Staal spelling groep 5_,
+  _Staal spelling groep 4_ and _Colours_), or from a
   private **deck library** on GitHub, or a zip. See [docs/deck-format.md](docs/deck-format.md).
 - **Works offline** and can be installed as an app.
 
@@ -49,11 +59,12 @@ just e2e       # end-to-end tests (Playwright) on laptop, iPhone and iPad sizes
 just ci        # lint, type-check, unit tests, build and e2e: what CI runs
 ```
 
-Deck tools: `just extract`, `just new-deck`, `just audio`, `just voices`, `just check-deck` and
-`just preview` (see `just --list`).
+Deck tools: `just extract`, `just new-deck`, `just audio`, `just voices`, `just check-deck`,
+`just preview` and `just staal-deck` (see `just --list`).
 
 ## License
 
 The code is MIT licensed. The built-in Colours deck is CC0. Other decks keep the copyright of
-their source, which is recorded in each `deck.json`. Voices: Kokoro-82M (Apache-2.0). Fonts:
+their source, which is recorded in each `deck.json`. Voices: Kokoro-82M (Apache-2.0) and Piper `nl_NL-alex-medium` (CC0). Staal's categories,
+rules and pictograms: © Malmberg. Fonts:
 Nunito and Andika (SIL Open Font License).
