@@ -1,12 +1,11 @@
 <script lang="ts">
   import { onDestroy } from 'svelte'
-  import FieldView from '../components/FieldView.svelte'
+  import CardFace from '../components/CardFace.svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import SessionBar from '../components/SessionBar.svelte'
   import SetupPicker from '../components/SetupPicker.svelte'
   import Summary from '../components/Summary.svelte'
-  import { promptField } from '../lib/deck/parse'
   import type { Card } from '../lib/deck/types'
   import { applyAnswer } from '../lib/study/apply'
   import { shuffle } from '../lib/study/options'
@@ -44,7 +43,7 @@
   let known = $state(0)
   let notYet = $state<Card[]>([])
   let started = 0
-  let answerView = $state<FieldView>()
+  let answerView = $state<CardFace>()
 
   onDestroy(() => (session.active = false))
 
@@ -123,40 +122,28 @@
       {#key index}
         <button class="card" class:flipped onclick={flip} aria-label={t('flip.turn')}>
           <div class="side front">
-            {#each tpl.prompt as item (promptField(item))}
-              <FieldView
-                {loaded}
-                {card}
-                field={promptField(item)}
-                as={typeof item === 'string' ? 'text' : (item.as ?? 'text')}
-                {voice}
-                blocks={showBlocks}
-                groups={showGroups}
-              />
-            {/each}
-            <span class="tap muted small">{t('flip.tap')}</span>
+            <CardFace
+              {loaded}
+              {card}
+              template={tpl}
+              side="front"
+              {voice}
+              blocks={showBlocks}
+              groups={showGroups}
+              hint={t('flip.tap')}
+            />
           </div>
           <div class="side back">
-            <FieldView
+            <CardFace
               bind:this={answerView}
               {loaded}
               {card}
-              field={tpl.answer}
+              template={tpl}
+              side="back"
               {voice}
-              withAudio
               blocks={showBlocks}
               groups={showGroups}
             />
-            {#each tpl.reveal ?? [] as item (promptField(item))}
-              <FieldView
-                {loaded}
-                {card}
-                field={promptField(item)}
-                size="small"
-                blocks={showBlocks}
-                groups={showGroups}
-              />
-            {/each}
           </div>
         </button>
       {/key}
@@ -255,24 +242,9 @@
     inset: 0;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
-    background: var(--surface);
-    border-radius: 28px;
-    box-shadow: var(--shadow-lg);
-    display: grid;
-    place-content: center;
-    justify-items: center;
-    gap: 16px;
-    padding: 24px;
   }
   .back {
     transform: rotateY(180deg);
-    background: color-mix(in srgb, var(--accent) 8%, var(--surface));
-  }
-  .tap {
-    position: absolute;
-    bottom: 16px;
-    left: 0;
-    right: 0;
   }
   .marks {
     justify-content: center;

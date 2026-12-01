@@ -32,13 +32,13 @@
     ).length > 0,
   )
 
-  /** Decks grouped by collection, in order. */
+  /** Decks grouped by collection, in order of each group's first deck (one group per title). */
   const groups = $derived.by(() => {
     const out: { title: string; decks: LoadedDeck[] }[] = []
     for (const d of decks.list) {
       const title = d.deck.collection ? loc(d.deck.collection.title) : t('home.otherDecks')
-      const last = out[out.length - 1]
-      if (last && last.title === title) last.decks.push(d)
+      const group = out.find((g) => g.title === title)
+      if (group) group.decks.push(d)
       else out.push({ title, decks: [d] })
     }
     return out

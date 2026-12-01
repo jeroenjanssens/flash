@@ -28,8 +28,6 @@
   const progress = $derived(s.decks[deck.id])
   const templates = $derived(activeTemplates(deck, progress?.templates))
   const image = $derived(imageField(deck))
-  const word = $derived(mainTextField(deck))
-  const translation = $derived(translationField(deck))
   const tags = $derived(deckTags(deck))
   const typos = $derived(new Map(misspellings(deck, s.log, 999).map((m) => [m.card.id, m.typed])))
 
@@ -100,6 +98,8 @@
   <div class="grid">
     {#each visible as card (card.id)}
       {@const level = cardLevel(card, templates, progress)}
+      {@const word = mainTextField(deck, card)}
+      {@const translation = translationField(deck, card)}
       <button class="card panel" onclick={() => (open = card)}>
         <span class="level {level}" title={levelLabel[level]}>
           {#if level === 'mastered'}<Icon name="star" size={18} filled />{:else}{levelLabel[
@@ -124,6 +124,8 @@
 
 {#if open}
   {@const card = open}
+  {@const word = mainTextField(deck, card)}
+  {@const translation = translationField(deck, card)}
   <div class="backdrop" role="presentation" onclick={() => (open = undefined)}>
     <div
       class="dialog panel"

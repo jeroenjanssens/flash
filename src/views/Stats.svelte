@@ -34,7 +34,6 @@
   const ready = $derived(readiness(deck, s))
   const testIn = $derived(progress?.testDate ? daysUntil(progress.testDate, now) : undefined)
   const image = $derived(imageField(deck))
-  const word = $derived(mainTextField(deck))
   const accuracy = $derived(log.length ? log.filter((e) => e.correct).length / log.length : 0)
 
   const sprintRows = $derived.by(() => {
@@ -137,6 +136,7 @@
         {/if}
       </div>
       {#each hardest(deck, log) as h (h.card.id)}
+        {@const word = mainTextField(deck, h.card)}
         <div class="trouble">
           {#if image && h.card.fields[image]}<div class="thumb">
               <FieldView {loaded} card={h.card} field={image} size="small" />

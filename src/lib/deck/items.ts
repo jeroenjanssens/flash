@@ -97,17 +97,23 @@ export function tagName(deck: Deck, tag: string, lang: string): string {
   return name ? localized(name, lang) : `#${tag}`
 }
 
-/** The text field a card is best known by (for lists): the first spoken text field, or any. */
-export function mainTextField(deck: Deck): string | undefined {
-  return (
-    deck.fields.find((f) => f.type === 'text' && f.speak)?.id ??
-    deck.fields.find((f) => f.type === 'text')?.id
+/**
+ * The text field a card is best known by (for lists): the first spoken text field, or any. With a
+ * card, only the fields that card has (a deck can mix kinds of cards with different fields).
+ */
+export function mainTextField(deck: Deck, card?: Card): string | undefined {
+  const texts = deck.fields.filter(
+    (f) => f.type === 'text' && (!card || card.fields[f.id] !== undefined),
   )
+  return (texts.find((f) => f.speak) ?? texts[0])?.id
 }
 
-export function translationField(deck: Deck): string | undefined {
-  const main = mainTextField(deck)
-  return deck.fields.find((f) => f.type === 'text' && f.id !== main)?.id
+/** The text shown under the main one (a translation, a meaning): the next text field. */
+export function translationField(deck: Deck, card?: Card): string | undefined {
+  const main = mainTextField(deck, card)
+  return deck.fields.find(
+    (f) => f.type === 'text' && f.id !== main && (!card || card.fields[f.id] !== undefined),
+  )?.id
 }
 
 export function imageField(deck: Deck): string | undefined {

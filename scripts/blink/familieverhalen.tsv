@@ -1,0 +1,159 @@
+# Blink Wereld geïntegreerd, groep 7/8, thema Familieverhalen (versie 1.0): the begrippenlijst and the
+# themablad, from six phone photos. Built into public/decks/blink-wereld-familieverhalen by
+# scripts/make_blink_deck.py (pictures: scripts/blink/images.tsv).
+#
+# ref: <les>.<kind><number>, kind b = begrip (word for word from the begrippenlijst), f = feit (a fact
+# from the themablad or the begrippenlijst), t = toetsvraag (an open question with a model answer).
+# front: the begrip, or the question. back: its meaning (begrippenlijst), or the answer.
+# prompt: the meaning with the begrip itself left out, when the meaning gives it away (begrippen only).
+# accept: other answers that count when typing, separated by |. confusable: refs, separated by ,.
+# id: filled in by the script; never change it.
+id	ref	front	back	prompt	accept	confusable
+bRZoW9XdxG	1.b01	afstand doen van de troon	Als een koning of koningin, terwijl diegene nog leeft, zelf besluit om te stoppen met het werk en de macht officieel overdraagt aan de volgende prins of prinses.
+FAvrlMCCiC	1.b02	democratie	Staatsvorm waarbij het volk veel invloed heeft op hoe het land geregeerd wordt, bijvoorbeeld door te stemmen.			1.b06
+iKNvPzgisR	1.b03	grondwet	De belangrijkste wet van een land, met de belangrijkste regels en afspraken. Bijvoorbeeld over hoe het land wordt bestuurd en welke rechten mensen hebben.		Grondwet
+dHAJVE2gba	1.b04	opstand	Wanneer een grote groep mensen in verzet komt tegen degene die de baas is, omdat ze het ergens niet mee eens zijn.			1.b07,4.b07
+SB2IErvRh1	1.b05	parlement	Een groep mensen die via verkiezingen door de bevolking zijn benoemd om samen met de regering het land te besturen.			1.b08,2.b05
+Fb6RpwsRdr	1.b06	regeren	Een land besturen door belangrijke beslissingen te nemen over hoe alles in dat land geregeld moet worden. In Nederland regeert de regering: de koning en alle ministers.	Een land besturen door belangrijke beslissingen te nemen over hoe alles in dat land geregeld moet worden. In Nederland doet de regering dit: de koning en alle ministers.		1.b02
+SNgZS7zNy0	1.b07	revolutie	Een grote, vaak plotselinge opstand waarbij het volk probeert de macht van de leider(s) over te nemen.			1.b04,4.b07
+azfYkPnrfw	1.b08	Tweede Kamer	Een groep van 150 mensen die door het Nederlandse volk zijn gekozen om samen met de regering nieuwe wetten te maken en om te controleren of de regering haar werk goed doet.		tweede kamer	1.b05
+QN8pZBSMuB	1.b09	vrijheid van meningsuiting	Het recht om te zeggen, schrijven of denken wat je wilt, zonder dat degenen die aan de macht zijn je van tevoren tegenhouden of je achteraf straffen.			2.b02
+LCGN5SSFGr	1.f01	Wat laten de familieverhalen van vroeger in dit thema zien?	Wat recht, vrijheid en gelijkheid voor Nederland betekenden.
+1HsSkxVSYh	1.f02	Welke koning wilde de Grondwet veranderen?	Willem II			1.f03
+tFQntNTdKp	1.f03	Welke koning vond dat de koning de baas moest blijven?	Willem III			1.f02
+XrLwpj8S8E	1.f04	Waarom wilde Willem II de Grondwet veranderen?	Hij was bang dat het volk, net als in andere Europese landen, in opstand zou komen tegen de koning.
+CziptaVrJ2	1.f05	Wat overwoog Willem III zelfs te doen?	Afstand doen van de troon.
+34WSJ7P6dQ	1.f06	In welk jaar kwam er een nieuwe Grondwet?	1848			3.f05
+6kBP246NY7	1.f07	Wat veranderde er voor de koning door de nieuwe Grondwet?	Hij kon niet meer alleen regeren: ministers en het parlement kregen meer macht.
+6MQqCEtp41	1.f08	Welk deel van het parlement kreeg door de nieuwe Grondwet vooral meer invloed?	De Tweede Kamer.
+r1fW5mplcx	1.f09	Wie mochten na de nieuwe Grondwet kiezen wie er in de Tweede Kamer kwam?	Mannen die genoeg belasting betaalden.
+GYx65Bk8s2	1.f10	Welke vrijheid kregen mensen door de nieuwe Grondwet bijvoorbeeld?	Vrijheid van meningsuiting.
+4QIs3SfUlL	1.f11	Waar zette Nederland door de aanpassingen in de Grondwet een grote stap naartoe?	Naar democratie.
+6j5Fu4DMkf	1.f12	Uit hoeveel mensen bestaat de Tweede Kamer?	150
+3dKYZgP5qN	1.f13	Wie vormen in Nederland de regering?	De koning en alle ministers.
+wLb9oPyYTf	1.t01	Waarom hadden Willem II en Willem III ruzie over de Grondwet?	Willem II wilde de Grondwet veranderen, omdat hij bang was dat het volk in opstand zou komen tegen de koning, net als in andere Europese landen. Willem III was het daar niet mee eens: hij vond dat de koning de baas moest blijven. Hij overwoog zelfs om afstand te doen van de troon.
+hMfKgQ0YBb	1.t02	Noem twee dingen die veranderden door de nieuwe Grondwet van 1848.	Twee van deze: de koning kon niet meer alleen regeren; ministers en het parlement kregen meer macht; het parlement, en vooral de Tweede Kamer, kreeg meer invloed; mannen die genoeg belasting betaalden mochten kiezen wie er in de Tweede Kamer kwam; mensen kregen meer vrijheid, zoals vrijheid van meningsuiting.
+uGJ0Z4mZ8R	1.t03	Wat is het verschil tussen een opstand en een revolutie?	Bij een opstand komt een grote groep mensen in verzet tegen degene die de baas is, omdat ze het ergens niet mee eens zijn. Een revolutie is een grote, vaak plotselinge opstand waarbij het volk probeert de macht van de leider(s) over te nemen.
+VQPrJjPUtW	1.t04	Leg uit waarom Nederland met de Grondwet van 1848 een grote stap zette richting democratie.	In een democratie heeft het volk veel invloed op hoe het land geregeerd wordt. Door de nieuwe Grondwet kon de koning niet meer alleen regeren, kreeg het parlement (dat namens het volk meebeslist) meer macht, mochten mannen die genoeg belasting betaalden de Tweede Kamer kiezen, en kregen mensen meer vrijheid.
+lslthPk9i6	1.t05	Wat is een grondwet?	De belangrijkste wet van een land, met de belangrijkste regels en afspraken. Bijvoorbeeld over hoe het land wordt bestuurd en welke rechten mensen hebben.
+nTiis0PoeP	1.t06	Wat is de Tweede Kamer en wat doet die?	Een groep van 150 mensen die door het Nederlandse volk zijn gekozen. Ze maken samen met de regering nieuwe wetten en controleren of de regering haar werk goed doet.
+FF6W1WP4bt	1.t07	Mocht na 1848 iedereen kiezen wie er in de Tweede Kamer kwam? Leg uit.	Nee. Alleen mannen die genoeg belasting betaalden mochten kiezen wie er in de Tweede Kamer kwam.
+TnGwtrbaNF	2.b01	erfenis	Geld, bezit of spullen die iemand nalaat als hij of zij doodgaat. Meestal gaat de erfenis naar een familielid.	Geld, bezit of spullen die iemand nalaat als hij of zij doodgaat. Meestal gaat dit naar een familielid.
+Mm47vWYHgD	2.b02	kiesrecht	Het recht om te mogen stemmen, bijvoorbeeld bij verkiezingen.			2.b08,1.b09
+nQLZfremHr	2.b03	onrecht	Alles wat volgens de wet of je eigen gevoel niet eerlijk is.			2.b04
+bJFz4sikco	2.b04	ongelijkheid	Wanneer mensen niet dezelfde rechten of kansen hebben.			2.b03
+nO0iogDwHY	2.b05	politicus	Iemand die door het volk is gekozen om het land te besturen en beslissingen te nemen.		politici	1.b05
+tdALedpbjV	2.b06	rechtszaak	Een bijeenkomst in een rechtbank waarbij een rechter beslist wie er gelijk heeft als mensen ruzie hebben, of welke straf iemand krijgt die de wet heeft overtreden.
+6JI7PjebZ8	2.b07	vereniging	Een groep mensen die zich samen inzet voor hetzelfde doel.
+qbGxG0bZU1	2.b08	vrouwenrechten	De rechten die vrouwen hebben, bijvoorbeeld op het gebied van werk, opleiding of invloed.			2.b02
+2JwcRI2BO8	2.f01	Waarvoor streed Wilhelmina Drucker?	Voor gelijke rechten voor vrouwen.
+ywdySQ52dl	2.f02	Waarom kreeg Wilhelmina Drucker niets uit de erfenis van haar vader?	Omdat ze een buitenechtelijke dochter was.
+m0SP9btHQl	2.f03	Wie kregen wel alles uit de erfenis van de vader van Wilhelmina Drucker?	Haar halfbroers.
+3VRj6jU5DF	2.f04	Zag Wilhelmina Drucker de ongelijkheid alleen in haar eigen familie?	Nee, overal: vrouwen mochten niet stemmen, kregen minder betaald en hadden veel minder te zeggen dan mannen.
+QWjPBhpCsJ	2.f05	Wat richtte Wilhelmina Drucker op?	Een vereniging om voor vrouwenrechten te strijden.
+mUJKSxM9Iz	2.f06	Voor welk recht kwam Wilhelmina Drucker onder andere op?	Kiesrecht voor vrouwen.
+SoLyDde35h	2.f07	Hoe probeerde Wilhelmina Drucker politici te overtuigen om de wetten te veranderen?	Ze schreef artikelen en hield toespraken.
+h0YMmLcDlR	2.t01	Welk onrecht ervoer Wilhelmina Drucker in haar eigen familie?	Omdat ze een buitenechtelijke dochter was, kreeg ze niets uit de erfenis van haar vader. Haar halfbroers kregen alles.
+pZEAZ0eqa3	2.t02	Noem drie voorbeelden van ongelijkheid tussen mannen en vrouwen in de tijd van Wilhelmina Drucker.	Vrouwen mochten niet stemmen, kregen minder betaald en hadden veel minder te zeggen dan mannen.
+1hvBvTiOEg	2.t03	Hoe streed Wilhelmina Drucker voor vrouwenrechten?	Ze richtte een vereniging op, kwam onder andere op voor kiesrecht voor vrouwen, schreef artikelen, hield toespraken en probeerde politici te overtuigen om de wetten te veranderen.
+R0F34bC9YU	2.t04	Wat is het verschil tussen onrecht en ongelijkheid?	Onrecht is alles wat volgens de wet of je eigen gevoel niet eerlijk is. Ongelijkheid is wanneer mensen niet dezelfde rechten of kansen hebben.
+PblAwfO4tw	2.t05	Waarom probeerde Wilhelmina Drucker juist politici te overtuigen?	Politici zijn door het volk gekozen om het land te besturen en beslissingen te nemen. Zij kunnen de wetten veranderen.
+pwU3dvUUEw	2.t06	Wat is kiesrecht, en waarom was het belangrijk voor vrouwen?	Kiesrecht is het recht om te mogen stemmen, bijvoorbeeld bij verkiezingen. Vrouwen mochten niet stemmen en hadden daardoor veel minder te zeggen dan mannen.
+dVRh6QrEMf	3.b01	afschaffing (van de slavernij)	Het bij wet stoppen van iets, bijvoorbeeld van de slavernij in 1863.		afschaffing|afschaffing van de slavernij
+vpYzauN7MV	3.b02	kolonie	Een gebied dat is veroverd door een ander land. Dat land gebruikt het gebied bijvoorbeeld om handel te drijven of grondstoffen weg te halen.		koloniën	3.b03
+viP8ggX5T0	3.b03	plantage	Een groot stuk land waar één soort gewas wordt verbouwd, zoals bananen, koffie, thee of katoen.			3.b02
+6WDvAfuMOM	3.b04	slavernij	Een tijd waarin mensen als eigendom van een ander werden behandeld en gedwongen moesten werken, zonder rechten of vrijheid.			3.b05,3.b08
+S7fixe6E3a	3.b05	tot slaaf gemaakte	Iemand die gezien werd als eigendom van een ander en daardoor geen enkele vrijheid had en gedwongen werd om te werken zonder zelf te mogen beslissen over zijn eigen leven.		tot slaaf gemaakten	3.b08,3.b04
+hqgQ4BQkrX	3.b06	VOC (Verenigde Oost-Indische Compagnie)	Een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. De VOC handelde vooral in specerijen als nootmuskaat, peper en kaneel.	Een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. Het handelde vooral in specerijen als nootmuskaat, peper en kaneel.	VOC|Verenigde Oost-Indische Compagnie
+3W86mebV2s	3.b07	voorouders	Familieleden die vóór jou hebben geleefd, zoals je (over)grootouders.		voorouder
+74sAzsDPmC	3.b08	vrijgemaakte(n)	Iemand die na de afschaffing van de slavernij officieel werd erkend als vrij mens, maar vaak nog steeds te maken had met onderdrukking en ongelijkheid.		vrijgemaakte|vrijgemaakten	3.b05,3.b04
+SAvCV38XUS	3.f01	Wat had Nederland in de tijd van de VOC?	Vele koloniën.
+jVezlNFX4J	3.f02	Welke kolonie van Nederland uit de tijd van de VOC wordt in de les genoemd?	Suriname.
+HS1xnlCQSx	3.f03	Wat gebeurde er met mensen die in de koloniën woonden?	Ze werden tot slaaf gemaakt en leefden in slavernij.
+e7DKr9k0Cp	3.f04	Wat moesten tot slaaf gemaakten doen?	Dwangarbeid verrichten, bijvoorbeeld op een plantage, zonder enige vrijheid.
+biEjvjxEuH	3.f05	In welk jaar werd de slavernij afgeschaft?	1863			1.f06
+J6K7WInhaI	3.f06	Was alles eerlijk voor vrijgemaakten na de afschaffing van de slavernij?	Nee, ze hadden daarna nog lang te maken met onrecht en ongelijkheid.
+38H8s7Ns3V	3.f07	Waar staan de letters VOC voor?	Verenigde Oost-Indische Compagnie.
+xINAVpXcIV	3.f08	Met welk gebied mocht de VOC als enige handel voeren?	Oost-Indië.
+weIMjezzhM	3.f09	Waarin handelde de VOC vooral?	In specerijen, zoals nootmuskaat, peper en kaneel.			3.f10
+Q4R1YPoNRr	3.f10	Welke gewassen worden bijvoorbeeld op een plantage verbouwd?	Bananen, koffie, thee of katoen.			3.f09
+ANjfakNeBP	3.f11	Hoe gaan mensen met voorouders die te maken hadden met slavernij daarmee om?	Verschillend: de een wil erover praten en het verleden onderzoeken, de ander wil juist niks van die geschiedenis weten.
+VqZ8ZAMETX	3.f12	Wat is belangrijk bij een pijnlijk familieverleden?	Erkennen dat er een groot onrecht heeft plaatsgevonden. Er is niet één juiste manier om ermee om te gaan.
+RGoWxi167l	3.t01	Wat is een kolonie? Noem een voorbeeld van een kolonie van Nederland.	Een gebied dat is veroverd door een ander land. Dat land gebruikt het gebied bijvoorbeeld om handel te drijven of grondstoffen weg te halen. Een voorbeeld is Suriname.
+qz0TtIY0m8	3.t02	Hoe leefden tot slaaf gemaakten in Suriname?	Ze werden gezien als eigendom van een ander en moesten dwangarbeid verrichten, bijvoorbeeld op een plantage. Ze hadden geen enkele vrijheid en mochten niet zelf beslissen over hun eigen leven.
+FTS4Yl8J5O	3.t03	Wat is het verschil tussen een tot slaaf gemaakte en een vrijgemaakte?	Een tot slaaf gemaakte werd gezien als eigendom van een ander, had geen enkele vrijheid en werd gedwongen om te werken. Een vrijgemaakte werd na de afschaffing van de slavernij officieel erkend als vrij mens, maar had vaak nog steeds te maken met onderdrukking en ongelijkheid.
+GT3fMoR3tl	3.t04	Wanneer werd de slavernij afgeschaft? Was daarmee alles eerlijk?	In 1863. Nee: vrijgemaakten hadden daarna nog lang te maken met onrecht en ongelijkheid.
+v60gKGRa72	3.t05	Wat was de VOC, en waarin handelde de VOC?	De Verenigde Oost-Indische Compagnie: een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. De VOC handelde vooral in specerijen als nootmuskaat, peper en kaneel.
+0DvYF0wh2L	3.t06	Hoe gaan mensen om met een pijnlijk familieverleden, zoals voorouders die te maken hadden met slavernij?	Verschillend: de een wil erover praten en het verleden onderzoeken, de ander wil juist niks van die geschiedenis weten. Er is niet één juiste manier. Wel is het belangrijk om te erkennen dat er een groot onrecht heeft plaatsgevonden.
+e29clkbiq9	3.t07	Hoe zou jij omgaan met een pijnlijk familieverleden? Leg uit waarom.	Je eigen mening, met een reden. Bijvoorbeeld: erover praten en het verleden onderzoeken, of het juist laten rusten. Er is niet één juiste manier, maar het is wel belangrijk om te erkennen dat er een groot onrecht heeft plaatsgevonden.
+8jSQFh4JNW	4.b01	concentratiekamp	Een bewaakt kamp waar groepen mensen gevangengehouden worden, omdat ze bijvoorbeeld een ander volk zijn of een andere mening of ander geloof hebben, vaak onder erg slechte omstandigheden. In de Tweede Wereldoorlog zaten er vooral joden, maar ook zigeuners en homoseksuelen in concentratiekampen.	Een bewaakt kamp waar groepen mensen gevangengehouden worden, omdat ze bijvoorbeeld een ander volk zijn of een andere mening of ander geloof hebben, vaak onder erg slechte omstandigheden. In de Tweede Wereldoorlog zaten er vooral joden, maar ook zigeuners en homoseksuelen in.
+G1u3RLjhUv	4.b02	erkend worden	Waardering krijgen voor wie je bent of wat je hebt gedaan.		erkend|erkenning
+LKCWH9LXMS	4.b03	oproerkraaier	Iemand die luidruchtig laat merken dat hij het ergens niet mee eens is en daardoor ruzie, onrust of problemen veroorzaakt.
+B4xyu0QopU	4.b04	racisme	Het idee dat mensen met een bepaalde huidskleur of afkomst minder waard zijn dan anderen en dat je ze daarom anders of slechter mag behandelen.
+wIELpaCFQ0	4.b05	uitbuiten	Misbruik maken van andere mensen om er zelf beter van te worden, bijvoorbeeld door mensen hard voor je te laten werken en heel weinig of niets te betalen.		uitgebuit
+YhRSZnaN6k	4.b06	vaderland	Het land waar je van houdt en waar je een sterke band mee voelt, vaak omdat je er geboren bent of familie hebt.
+9Y8JTWYyII	4.b07	verzet	In een oorlog in het geheim in opstand komen tegen de bezetter en stiekem blijven vechten voor de vrijheid.			1.b04,1.b07
+vMc5vTpIkn	4.f01	Waar werd Anton de Kom geboren?	In Suriname, toen een kolonie van Nederland.
+0vfl3OxYpG	4.f02	Waarom ging Anton de Kom naar Nederland?	Om werk te zoeken.
+IsxIAD9fDT	4.f03	Met wie trouwde Anton de Kom in Nederland?	Met Nellie.			4.f10
+cZMasdCIJD	4.f04	Waarom was het huwelijk van Anton de Kom en Nellie bijzonder?	Zij was wit en hij was zwart, en niet iedereen accepteerde dat in die tijd. Dat leidde tot racisme.
+T9eONvGRB9	4.f05	Wat zag Anton de Kom toen het gezin terug was in Suriname?	Dat Surinaamse arbeiders werden uitgebuit.
+4O2k1VfXsB	4.f06	Wat begon Anton de Kom om de Surinaamse arbeiders te helpen?	Een adviesbureau.
+BtyEqFrXmc	4.f07	Hoe zagen de Nederlandse bestuurders Anton de Kom door zijn adviesbureau?	Als oproerkraaier. Het gezin moest terug naar Nederland.
+0caDOIGfkV	4.f08	Wat deed Anton de Kom tijdens de Tweede Wereldoorlog?	Hij kwam in verzet tegen de Duitse bezetter.
+XV9v9H1XzA	4.f09	Hoe kwam Anton de Kom om het leven?	Hij werd door de Duitse politie opgepakt en stierf in een concentratiekamp.
+ytmjOhZr3l	4.f10	Wie bleef het verhaal van Anton de Kom vertellen, ook toen daar weinig aandacht voor was?	Zijn dochter Judith.			4.f03
+IBoqmEF5Lt	4.f11	Wat gebeurde er mede dankzij Judith de Kom?	Haar vader werd jaren later alsnog erkend voor wat hij had gedaan.
+GwqqiVJORy	4.f12	Wie zaten er in de Tweede Wereldoorlog in concentratiekampen?	Vooral joden, maar ook zigeuners en homoseksuelen.
+NdwSfZCHtr	4.t01	Waarom was het huwelijk van Anton de Kom en Nellie in die tijd bijzonder?	Nellie was wit en Anton was zwart. Niet iedereen accepteerde dat in die tijd, wat leidde tot racisme.
+EhqowzmbYl	4.t02	Waarom zagen de Nederlandse bestuurders Anton de Kom als een oproerkraaier?	In Suriname zag hij hoe Surinaamse arbeiders werden uitgebuit, en hij begon een adviesbureau om hen te helpen. Daardoor zagen de bestuurders hem als oproerkraaier, en het gezin moest terug naar Nederland.
+p6Q3RT23n6	4.t03	Wat betekent uitbuiten? Geef een voorbeeld uit de les.	Misbruik maken van andere mensen om er zelf beter van te worden, bijvoorbeeld door mensen hard voor je te laten werken en heel weinig of niets te betalen. In Suriname werden arbeiders uitgebuit.
+vtpIxIImZt	4.t04	Wat deed Anton de Kom in de Tweede Wereldoorlog, en hoe liep dat af?	Hij kwam in verzet tegen de Duitse bezetter. Hij werd door de Duitse politie opgepakt en stierf in een concentratiekamp.
+I71tsnExto	4.t05	Waarom is het belangrijk dat Judith het verhaal van haar vader bleef vertellen?	Er was lang weinig aandacht voor zijn verhaal. Mede dankzij haar werd haar vader jaren later alsnog erkend voor wat hij had gedaan.
+9C5VuFolOg	4.t06	Wat is racisme? Waar kreeg Anton de Kom ermee te maken?	Het idee dat mensen met een bepaalde huidskleur of afkomst minder waard zijn dan anderen en dat je ze daarom anders of slechter mag behandelen. Anton (zwart) trouwde met Nellie (wit), en niet iedereen accepteerde dat.
+RTJ7wtt8bZ	4.t07	Wat is het verschil tussen verzet en een opstand?	Verzet is in een oorlog in het geheim in opstand komen tegen de bezetter en stiekem blijven vechten voor de vrijheid. Bij een opstand komt een grote groep mensen in verzet tegen degene die de baas is, omdat ze het ergens niet mee eens zijn.
+Q1iuLDttUx	5.b01	consumptiemaatschappij	Een samenleving waarin alles draait om dingen kopen en gebruiken. Mensen worden voortdurend aangemoedigd om de nieuwste spullen te kopen, ook al hebben ze die niet echt nodig.			5.b04
+q3wt9QEx2V	5.b02	jongerencultuur	Een groep jongeren met dezelfde interesses, manier van kleden en muzieksmaak. Ze hebben hun eigen regels en gebruiken. Vaak zijn die heel anders dan die van hun ouders.			5.b03
+3cIXVDG5WZ	5.b03	nozem	Een bijnaam voor stoere, opstandige jongeren in de jaren 50. Zij vielen op door hun kleding en brommers, en gingen in tegen de regels van hun ouders.		nozems	5.b02
+YXU0ez4wVt	5.b04	welvaart	Als mensen in een land steeds meer geld en spullen krijgen en het daardoor beter hebben.			5.b01
+oCBHX0dxka	5.f01	Hoe ging het in de jaren 50 met Nederland?	Steeds beter: er kwam meer welvaart.
+G4vfflaiLs	5.f02	In welke tijd waren de ouders van de jongeren uit de jaren 50 opgegroeid?	In een tijd van oorlog en armoede.			5.f04
+7tJfAfDGE8	5.f03	Wat vonden ouders in de jaren 50 belangrijk?	Gehoorzaamheid en zuinig zijn.
+3rJ39C0ofx	5.f04	In wat voor tijd groeiden de jongeren in de jaren 50 op?	In een tijd van meer geld en spullen: een consumptiemaatschappij.			5.f02
+bsL6EUAS8a	5.f05	Wat wilden jongeren in de jaren 50?	Meer vrijheid: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren of hun eigen geld uitgeven zoals zij wilden.
+JFRd4uanbO	5.f06	Wat had de jongerencultuur van de jaren 50 eigen?	Eigen kleding, muziek en regels.
+Ump5c70yza	5.f07	Wat was de bekendste groep jongeren uit de jaren 50?	De nozems.
+oNhm6aIpaR	5.f08	Waardoor vielen nozems op?	Door hun kleding en brommers.
+Wg9AnwhFWl	5.f09	Waar gingen nozems tegenin?	Tegen de regels van hun ouders.
+mGhgAjw5xJ	5.t01	Waarom botsten ouders en jongeren in de jaren 50 met elkaar?	De ouders waren opgegroeid in oorlog en armoede en vonden gehoorzaamheid en zuinig zijn belangrijk. Hun kinderen groeiden op in een tijd van meer geld en spullen (een consumptiemaatschappij) en wilden meer vrijheid: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren en hun eigen geld uitgeven.
+erB503wl7E	5.t02	Wat is welvaart? Hoe ging het daarmee in de jaren 50?	Als mensen in een land steeds meer geld en spullen krijgen en het daardoor beter hebben. In de jaren 50 kwam er in Nederland steeds meer welvaart.
+2LbukWe9qy	5.t03	Wat is een consumptiemaatschappij?	Een samenleving waarin alles draait om dingen kopen en gebruiken. Mensen worden voortdurend aangemoedigd om de nieuwste spullen te kopen, ook al hebben ze die niet echt nodig.
+DVYkGn60K8	5.t04	Wat is een jongerencultuur? Hoe zag die eruit in de jaren 50?	Een groep jongeren met dezelfde interesses, manier van kleden en muzieksmaak, met eigen regels en gebruiken, vaak heel anders dan die van hun ouders. In de jaren 50 ontstond een eigen jongerencultuur met eigen kleding, muziek en regels.
+T2NJQR0R7D	5.t05	Wie waren de nozems?	De bekendste groep jongeren uit de jaren 50: stoere, opstandige jongeren die opvielen door hun kleding en brommers, en die ingingen tegen de regels van hun ouders.
+BU0ZMpEWPv	5.t06	Noem drie dingen die jongeren in de jaren 50 zelf wilden doen of kiezen.	Drie van deze: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren, hun eigen geld uitgeven zoals zij wilden.
+UPFr8ftqoG	6.b01	gender	Of je jezelf jongen, meisje of iets daartussenin voelt.			6.b04
+SoT6IusV35	6.b02	Gay Pride	Een groot feest en optocht waarbij mensen laten zien dat ze trots zijn op wie ze zijn en op wie ze verliefd worden.		gay pride
+544XfTn3YL	6.b03	heteroseksueel	Als je een seksuele voorkeur hebt voor mensen van het andere geslacht.			6.b06
+0w1HHhKUdh	6.b04	geslacht	De lichamelijke kenmerken waarmee je geboren wordt; het geeft aan of je bij je geboorte een jongen of een meisje bent.			6.b01
+dEVT68fkHE	6.b05	homo-emancipatie	Wanneer homoseksuele mensen strijden om dezelfde rechten te krijgen als anderen en om geaccepteerd te worden.		homoemancipatie	6.b09
+UrDoY6yrWQ	6.b06	homoseksueel	Als je een seksuele voorkeur hebt voor mensen van hetzelfde geslacht.			6.b03
+nA0A4MZQ2H	6.b07	LHBTIQ+	Letters die staan voor verschillende manieren waarop mensen liefhebben, zich voelen of eruitzien.		LHBTIQ|lhbtiq+|lhbtiq
+lsZTWrTCfd	6.b08	regenbooggezin	Een gezin dat er anders uitziet dan een gezin met een vader en een moeder en kinderen, bijvoorbeeld een gezin met twee vaders of twee moeders en kinderen.		regenbooggezinnen
+CZ9AF0IfrS	6.b09	roze beweging	Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijdt de roze beweging ook voor LHBTIQ+-rechten.	Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijden ze ook voor LHBTIQ+-rechten.		6.b05
+cNr1tPDHJy	6.b10	taboe	Iets waarvan mensen vinden dat je het niet mag doen of niet mag gebruiken, of dat je er niet over mag praten, omdat het als ongepast of gevoelig wordt gezien.
+Z7WFl47eQd	6.f01	Hoe werd er vroeger over homoseksualiteit gedacht?	Het was een taboe: mensen die zich aangetrokken voelden tot iemand van hetzelfde geslacht durfden dat vaak niet hardop te zeggen.
+k3FUK4g34j	6.f02	Vanaf wanneer kwam de roze beweging op?	Vanaf de jaren 70.
+TzIqbSU1OH	6.f03	Waarvoor streden de mensen van de roze beweging?	Voor homo-emancipatie en gelijke rechten voor homoseksuele mensen.
+MNoJ7YOUGL	6.f04	Wat veranderde er door de strijd van de roze beweging?	Er kwamen nieuwe wetten, en steeds meer mensen durfden zichzelf te zijn.
+IRzSfH9oLJ	6.f05	Waar wordt elk jaar gevierd dat mensen zichzelf durven te zijn?	Tijdens de jaarlijkse Gay Pride.
+fBhYWVendG	6.f06	Wat was een wereldprimeur in de rechten van homoseksuele mensen?	Het eerste homohuwelijk ter wereld.
+Wo4vtGZDXt	6.f07	Noem een voorbeeld van een regenbooggezin.	Een gezin met twee vaders of twee moeders.
+xDeZIA2F6l	6.f08	Waarover wordt er tegenwoordig meer gesproken?	Over gender: of je jezelf jongen, meisje of iets daartussenin voelt.
+fxDpZCP4ry	6.f09	Waardoor zijn er nu veel meer verschillende soorten gezinnen dan vroeger?	Doordat de rechten van homoseksuele mensen zijn veranderd: van een taboe tot het eerste homohuwelijk ter wereld.
+RHCSyc1a2j	6.t01	Hoe zijn de rechten van homoseksuele mensen veranderd?	Vroeger was homoseksualiteit een taboe. Vanaf de jaren 70 streed de roze beweging voor homo-emancipatie en gelijke rechten. Er kwamen nieuwe wetten, steeds meer mensen durfden zichzelf te zijn, en er kwam het eerste homohuwelijk ter wereld.
+S1S5FsxB3B	6.t02	Wat is het verschil tussen gender en geslacht?	Geslacht zijn de lichamelijke kenmerken waarmee je geboren wordt: of je bij je geboorte een jongen of een meisje bent. Gender is of je jezelf jongen, meisje of iets daartussenin voelt.
+pSjunm2Idt	6.t03	Wat is het verschil tussen homoseksueel en heteroseksueel?	Homoseksueel: je hebt een seksuele voorkeur voor mensen van hetzelfde geslacht. Heteroseksueel: je hebt een seksuele voorkeur voor mensen van het andere geslacht.
+WqfsEtqjsT	6.t04	Wat is de roze beweging, en waarvoor strijdt die tegenwoordig?	Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijdt de roze beweging ook voor LHBTIQ+-rechten.
+bzBBjIK3ly	6.t05	Wat is een regenbooggezin?	Een gezin dat er anders uitziet dan een gezin met een vader en een moeder en kinderen, bijvoorbeeld een gezin met twee vaders of twee moeders en kinderen.
+NunnSfi6k7	6.t06	Waarom zijn er nu meer verschillende soorten gezinnen dan vroeger?	Doordat de rechten van homoseksuele mensen zijn veranderd: van een taboe naar nieuwe wetten en het eerste homohuwelijk ter wereld. Zo zijn er nu bijvoorbeeld regenbooggezinnen met twee vaders of twee moeders.
+8xWM6RYiPG	6.t07	Wat betekent het als iets een taboe is? Geef een voorbeeld uit de les.	Iets waarvan mensen vinden dat je het niet mag doen of gebruiken, of dat je er niet over mag praten, omdat het als ongepast of gevoelig wordt gezien. Vroeger was homoseksualiteit een taboe.

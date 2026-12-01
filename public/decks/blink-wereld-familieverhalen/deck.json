@@ -1,0 +1,3921 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jeroenjanssens/flash/main/schema/deck.schema.json",
+  "format": "flash-deck",
+  "formatVersion": 1,
+  "id": "5c8e1f0a-2b7d-4c39-9e64-1a3f7b2d8c50",
+  "revision": 6,
+  "createdAt": "2026-11-30T22:36:02+01:00",
+  "updatedAt": "2026-12-01T07:20:04+01:00",
+  "title": {
+    "nl": "Blink Wereld – Familieverhalen",
+    "en": "Blink Wereld – Family stories"
+  },
+  "description": {
+    "nl": "De begrippen, de feiten en toetsvragen van het thema Familieverhalen (groep 7/8): de Grondwet van 1848, Wilhelmina Drucker, het slavernijverleden, Anton de Kom, de nozems en nieuwe gezinnen.",
+    "en": "The concepts, facts and test questions of the theme Familieverhalen (group 7/8, Dutch history): the 1848 constitution, Wilhelmina Drucker, slavery, Anton de Kom, the nozems and new families."
+  },
+  "color": "#e07b39",
+  "collection": {
+    "id": "blink-wereld-groep-7-8",
+    "title": {
+      "nl": "Blink Wereld groep 7/8",
+      "en": "Blink Wereld groep 7/8"
+    },
+    "position": 1
+  },
+  "language": "nl-NL",
+  "tags": [
+    "wereldorientatie",
+    "geschiedenis",
+    "burgerschap"
+  ],
+  "tagNames": {
+    "les-1": {
+      "nl": "Les 1 · Een koninklijke ruzie",
+      "en": "Les 1 · Een koninklijke ruzie"
+    },
+    "les-2": {
+      "nl": "Les 2 · Dappere Drucker",
+      "en": "Les 2 · Dappere Drucker"
+    },
+    "les-3": {
+      "nl": "Les 3 · Ons verleden",
+      "en": "Les 3 · Ons verleden"
+    },
+    "les-4": {
+      "nl": "Les 4 · Kom in verzet",
+      "en": "Les 4 · Kom in verzet"
+    },
+    "les-5": {
+      "nl": "Les 5 · Rebelse jongeren",
+      "en": "Les 5 · Rebelse jongeren"
+    },
+    "les-6": {
+      "nl": "Les 6 · Nieuwe gezinnen",
+      "en": "Les 6 · Nieuwe gezinnen"
+    },
+    "begrip": {
+      "nl": "Begrippen",
+      "en": "Concepts"
+    },
+    "feit": {
+      "nl": "Feiten",
+      "en": "Facts"
+    },
+    "toetsvraag": {
+      "nl": "Toetsvragen",
+      "en": "Test questions"
+    }
+  },
+  "source": {
+    "title": "Blink Wereld geïntegreerd, groep 7/8, thema Familieverhalen: themablad en begrippenlijst (versie 1.0)",
+    "publisher": "Blink",
+    "copyright": "Begrippenlijst en themablad: © Blink",
+    "notes": "Begrippen word for word from the begrippenlijst; facts and test questions written from the themablad and the begrippenlijst (see scripts/blink/familieverhalen.tsv). Pictures from Wikimedia Commons, with their credit and licence on each picture."
+  },
+  "fields": [
+    {
+      "id": "image",
+      "type": "image",
+      "optional": true,
+      "name": {
+        "nl": "Plaatje",
+        "en": "Picture"
+      }
+    },
+    {
+      "id": "begrip",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Begrip",
+        "en": "Concept"
+      }
+    },
+    {
+      "id": "betekenis",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Betekenis",
+        "en": "Meaning"
+      }
+    },
+    {
+      "id": "omschrijving",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Omschrijving",
+        "en": "Description"
+      }
+    },
+    {
+      "id": "vraag",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Vraag",
+        "en": "Question"
+      }
+    },
+    {
+      "id": "antwoord",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Antwoord",
+        "en": "Answer"
+      }
+    },
+    {
+      "id": "toetsvraag",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Toetsvraag",
+        "en": "Test question"
+      }
+    },
+    {
+      "id": "modelantwoord",
+      "type": "text",
+      "lang": "nl-NL",
+      "optional": true,
+      "name": {
+        "nl": "Antwoord",
+        "en": "Answer"
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "concept-to-meaning",
+      "name": {
+        "nl": "Wat betekent het?",
+        "en": "What does it mean?"
+      },
+      "description": {
+        "nl": "Zie het begrip en zeg of kies wat het betekent.",
+        "en": "See the concept and say or choose what it means."
+      },
+      "prompt": [
+        "begrip",
+        "image"
+      ],
+      "answer": "betekenis",
+      "methods": [
+        "flip",
+        "choose"
+      ]
+    },
+    {
+      "id": "meaning-to-concept",
+      "name": {
+        "nl": "Welk begrip?",
+        "en": "Which concept?"
+      },
+      "description": {
+        "nl": "Lees de betekenis en kies of typ het begrip.",
+        "en": "Read the meaning and choose or type the concept."
+      },
+      "prompt": [
+        "omschrijving",
+        "image"
+      ],
+      "answer": "begrip",
+      "reveal": [
+        "betekenis"
+      ],
+      "methods": [
+        "choose",
+        "type",
+        "flip"
+      ]
+    },
+    {
+      "id": "picture-to-concept",
+      "name": {
+        "nl": "Plaatje → begrip",
+        "en": "Picture → concept"
+      },
+      "description": {
+        "nl": "Welk begrip hoort bij het plaatje?",
+        "en": "Which concept goes with the picture?"
+      },
+      "prompt": [
+        "image"
+      ],
+      "answer": "begrip",
+      "reveal": [
+        "betekenis"
+      ],
+      "methods": [
+        "choose",
+        "type"
+      ],
+      "enabled": false
+    },
+    {
+      "id": "fact",
+      "name": {
+        "nl": "Feiten",
+        "en": "Facts"
+      },
+      "description": {
+        "nl": "Beantwoord een vraag over de les.",
+        "en": "Answer a question about the lesson."
+      },
+      "prompt": [
+        "vraag",
+        "image"
+      ],
+      "answer": "antwoord",
+      "methods": [
+        "choose",
+        "flip"
+      ]
+    },
+    {
+      "id": "test-question",
+      "name": {
+        "nl": "Toetsvragen",
+        "en": "Test questions"
+      },
+      "description": {
+        "nl": "Geef antwoord (hardop of op papier), draai de kaart om en kijk of het goed was.",
+        "en": "Answer aloud or on paper, turn the card and check whether you were right."
+      },
+      "prompt": [
+        "toetsvraag"
+      ],
+      "answer": "modelantwoord",
+      "methods": [
+        "flip"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "bRZoW9XdxG",
+      "ref": "1.b01",
+      "fields": {
+        "image": {
+          "src": "media/1.b01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 620,
+          "credit": "Fotograaf Onbekend / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Troonsafstand_koningin_Wilhelmina._Balkonscene._De_nieuwe_koningin_met_haar_gezi,_Bestanddeelnr_900-0144.jpg"
+        },
+        "begrip": {
+          "text": "afstand doen van de troon"
+        },
+        "betekenis": {
+          "text": "Als een koning of koningin, terwijl diegene nog leeft, zelf besluit om te stoppen met het werk en de macht officieel overdraagt aan de volgende prins of prinses."
+        },
+        "omschrijving": {
+          "text": "Als een koning of koningin, terwijl diegene nog leeft, zelf besluit om te stoppen met het werk en de macht officieel overdraagt aan de volgende prins of prinses."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ]
+    },
+    {
+      "id": "FAvrlMCCiC",
+      "ref": "1.b02",
+      "fields": {
+        "image": {
+          "src": "media/1.b02.webp",
+          "type": "image/webp",
+          "width": 600,
+          "height": 800,
+          "credit": "Ciell",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stemhokje.jpg"
+        },
+        "begrip": {
+          "text": "democratie"
+        },
+        "betekenis": {
+          "text": "Staatsvorm waarbij het volk veel invloed heeft op hoe het land geregeerd wordt, bijvoorbeeld door te stemmen."
+        },
+        "omschrijving": {
+          "text": "Staatsvorm waarbij het volk veel invloed heeft op hoe het land geregeerd wordt, bijvoorbeeld door te stemmen."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "Fb6RpwsRdr"
+      ]
+    },
+    {
+      "id": "iKNvPzgisR",
+      "ref": "1.b03",
+      "fields": {
+        "image": {
+          "src": "media/1.b03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Vera de Kok",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Grondwet_1848_(3).JPG"
+        },
+        "begrip": {
+          "text": "grondwet",
+          "accept": [
+            "Grondwet"
+          ]
+        },
+        "betekenis": {
+          "text": "De belangrijkste wet van een land, met de belangrijkste regels en afspraken. Bijvoorbeeld over hoe het land wordt bestuurd en welke rechten mensen hebben."
+        },
+        "omschrijving": {
+          "text": "De belangrijkste wet van een land, met de belangrijkste regels en afspraken. Bijvoorbeeld over hoe het land wordt bestuurd en welke rechten mensen hebben."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ]
+    },
+    {
+      "id": "dHAJVE2gba",
+      "ref": "1.b04",
+      "fields": {
+        "image": {
+          "src": "media/1.b04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 628,
+          "credit": "Horace Vernet",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Horace_Vernet-Barricade_rue_Soufflot.jpg"
+        },
+        "begrip": {
+          "text": "opstand"
+        },
+        "betekenis": {
+          "text": "Wanneer een grote groep mensen in verzet komt tegen degene die de baas is, omdat ze het ergens niet mee eens zijn."
+        },
+        "omschrijving": {
+          "text": "Wanneer een grote groep mensen in verzet komt tegen degene die de baas is, omdat ze het ergens niet mee eens zijn."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "SNgZS7zNy0",
+        "9Y8JTWYyII"
+      ]
+    },
+    {
+      "id": "SB2IErvRh1",
+      "ref": "1.b05",
+      "fields": {
+        "image": {
+          "src": "media/1.b05.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 562,
+          "credit": "Unknown photographerUnknown photographer",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:NIMH_-_2011_-_0161_-_Aerial_photograph_of_The_Hague,_The_Netherlands_-_1920_-_1940_(Binnenhof).jpg"
+        },
+        "begrip": {
+          "text": "parlement"
+        },
+        "betekenis": {
+          "text": "Een groep mensen die via verkiezingen door de bevolking zijn benoemd om samen met de regering het land te besturen."
+        },
+        "omschrijving": {
+          "text": "Een groep mensen die via verkiezingen door de bevolking zijn benoemd om samen met de regering het land te besturen."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "azfYkPnrfw",
+        "nO0iogDwHY"
+      ]
+    },
+    {
+      "id": "Fb6RpwsRdr",
+      "ref": "1.b06",
+      "fields": {
+        "image": {
+          "src": "media/1.b06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "mindef",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:De_gouden_koets_tijdens_de_rijtoer_naar_de_ridderzaal.jpg"
+        },
+        "begrip": {
+          "text": "regeren"
+        },
+        "betekenis": {
+          "text": "Een land besturen door belangrijke beslissingen te nemen over hoe alles in dat land geregeld moet worden. In Nederland regeert de regering: de koning en alle ministers."
+        },
+        "omschrijving": {
+          "text": "Een land besturen door belangrijke beslissingen te nemen over hoe alles in dat land geregeld moet worden. In Nederland doet de regering dit: de koning en alle ministers."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "FAvrlMCCiC"
+      ]
+    },
+    {
+      "id": "SNgZS7zNy0",
+      "ref": "1.b07",
+      "fields": {
+        "image": {
+          "src": "media/1.b07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 665,
+          "credit": "Theodor Josef Hubert Hoffbauer",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:M._de_Lamartine,_haranguant_le_peuple_%C3%A0_l%27H%C3%B4tel_de_Ville,_26_f%C3%A9vrier_1848.jpg"
+        },
+        "begrip": {
+          "text": "revolutie"
+        },
+        "betekenis": {
+          "text": "Een grote, vaak plotselinge opstand waarbij het volk probeert de macht van de leider(s) over te nemen."
+        },
+        "omschrijving": {
+          "text": "Een grote, vaak plotselinge opstand waarbij het volk probeert de macht van de leider(s) over te nemen."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "dHAJVE2gba",
+        "9Y8JTWYyII"
+      ]
+    },
+    {
+      "id": "azfYkPnrfw",
+      "ref": "1.b08",
+      "fields": {
+        "image": {
+          "src": "media/1.b08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 326,
+          "credit": "-JvL-",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tweede_Kamer_2_(cropped)_-_De_oneindige_ruimte_by_Rudi_van_de_Wint_(cropped).jpg"
+        },
+        "begrip": {
+          "text": "Tweede Kamer",
+          "accept": [
+            "tweede kamer"
+          ]
+        },
+        "betekenis": {
+          "text": "Een groep van 150 mensen die door het Nederlandse volk zijn gekozen om samen met de regering nieuwe wetten te maken en om te controleren of de regering haar werk goed doet."
+        },
+        "omschrijving": {
+          "text": "Een groep van 150 mensen die door het Nederlandse volk zijn gekozen om samen met de regering nieuwe wetten te maken en om te controleren of de regering haar werk goed doet."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "SB2IErvRh1"
+      ]
+    },
+    {
+      "id": "QN8pZBSMuB",
+      "ref": "1.b09",
+      "fields": {
+        "image": {
+          "src": "media/1.b09.webp",
+          "type": "image/webp",
+          "width": 621,
+          "height": 800,
+          "credit": "Jost Amman",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png"
+        },
+        "begrip": {
+          "text": "vrijheid van meningsuiting"
+        },
+        "betekenis": {
+          "text": "Het recht om te zeggen, schrijven of denken wat je wilt, zonder dat degenen die aan de macht zijn je van tevoren tegenhouden of je achteraf straffen."
+        },
+        "omschrijving": {
+          "text": "Het recht om te zeggen, schrijven of denken wat je wilt, zonder dat degenen die aan de macht zijn je van tevoren tegenhouden of je achteraf straffen."
+        }
+      },
+      "tags": [
+        "les-1",
+        "begrip"
+      ],
+      "confusable": [
+        "Mm47vWYHgD"
+      ]
+    },
+    {
+      "id": "LCGN5SSFGr",
+      "ref": "1.f01",
+      "fields": {
+        "image": {
+          "src": "media/1.f01.webp",
+          "type": "image/webp",
+          "width": 530,
+          "height": 800,
+          "credit": "Albert Neuhuys",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Albert_Neuhuys_-_Moeder_en_kind.jpg"
+        },
+        "vraag": {
+          "text": "Wat laten de familieverhalen van vroeger in dit thema zien?"
+        },
+        "antwoord": {
+          "text": "Wat recht, vrijheid en gelijkheid voor Nederland betekenden."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "1HsSkxVSYh",
+      "ref": "1.f02",
+      "fields": {
+        "image": {
+          "src": "media/1.f02.webp",
+          "type": "image/webp",
+          "width": 620,
+          "height": 800,
+          "credit": "Jan Adam Kruseman",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Willem_II,_koning_der_Nederlanden_Rijksmuseum_SK-C-170.jpeg"
+        },
+        "vraag": {
+          "text": "Welke koning wilde de Grondwet veranderen?"
+        },
+        "antwoord": {
+          "text": "Willem II"
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ],
+      "confusable": [
+        "tFQntNTdKp"
+      ]
+    },
+    {
+      "id": "tFQntNTdKp",
+      "ref": "1.f03",
+      "fields": {
+        "image": {
+          "src": "media/1.f03.webp",
+          "type": "image/webp",
+          "width": 542,
+          "height": 800,
+          "credit": "Nicolaas Pieneman",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Willem_III_(1817-90),_koning_der_Nederlanden,_Nicolaas_Pieneman,_1856_-_Rijksmuseum.jpg"
+        },
+        "vraag": {
+          "text": "Welke koning vond dat de koning de baas moest blijven?"
+        },
+        "antwoord": {
+          "text": "Willem III"
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ],
+      "confusable": [
+        "1HsSkxVSYh"
+      ]
+    },
+    {
+      "id": "XrLwpj8S8E",
+      "ref": "1.f04",
+      "fields": {
+        "image": {
+          "src": "media/1.f04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "https://www.parismuseescollections.paris.fr/en/node/402424",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Philippoteaux_-_Lamartine_in_front_of_the_Town_Hall_of_Paris_rejects_the_red_flag_(cropped_3x2).jpg"
+        },
+        "vraag": {
+          "text": "Waarom wilde Willem II de Grondwet veranderen?"
+        },
+        "antwoord": {
+          "text": "Hij was bang dat het volk, net als in andere Europese landen, in opstand zou komen tegen de koning."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "CziptaVrJ2",
+      "ref": "1.f05",
+      "fields": {
+        "image": {
+          "src": "media/1.f05.webp",
+          "type": "image/webp",
+          "width": 530,
+          "height": 800,
+          "credit": "Rob Croes for Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Troon_in_de_Ridderzaal_in_Den_Haag,_voorzien_van_een_B_ter_gelegenheid_van_de_,_Bestanddeelnr_931-0116.jpg"
+        },
+        "vraag": {
+          "text": "Wat overwoog Willem III zelfs te doen?"
+        },
+        "antwoord": {
+          "text": "Afstand doen van de troon."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "34WSJ7P6dQ",
+      "ref": "1.f06",
+      "fields": {
+        "image": {
+          "src": "media/1.f06.webp",
+          "type": "image/webp",
+          "width": 576,
+          "height": 800,
+          "credit": "Rijksmuseum",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Portret_van_Johan_Rudolf_Thorbecke,_RP-P-1905-3131.jpg"
+        },
+        "vraag": {
+          "text": "In welk jaar kwam er een nieuwe Grondwet?"
+        },
+        "antwoord": {
+          "text": "1848"
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ],
+      "confusable": [
+        "biEjvjxEuH"
+      ]
+    },
+    {
+      "id": "6kBP246NY7",
+      "ref": "1.f07",
+      "fields": {
+        "image": {
+          "src": "media/1.f07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 598,
+          "credit": "Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Koningin_Wilhelmina_op_de_troon,_Bestanddeelnr_901-0969.jpg"
+        },
+        "vraag": {
+          "text": "Wat veranderde er voor de koning door de nieuwe Grondwet?"
+        },
+        "antwoord": {
+          "text": "Hij kon niet meer alleen regeren: ministers en het parlement kregen meer macht."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "6MQqCEtp41",
+      "ref": "1.f08",
+      "fields": {
+        "image": {
+          "src": "media/1.f08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 326,
+          "credit": "-JvL-",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tweede_Kamer_2_(cropped)_-_De_oneindige_ruimte_by_Rudi_van_de_Wint_(cropped).jpg"
+        },
+        "vraag": {
+          "text": "Welk deel van het parlement kreeg door de nieuwe Grondwet vooral meer invloed?"
+        },
+        "antwoord": {
+          "text": "De Tweede Kamer."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "r1fW5mplcx",
+      "ref": "1.f09",
+      "fields": {
+        "image": {
+          "src": "media/1.f09.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 609,
+          "credit": "Melbourne : David Syme and Co.",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Interior_of_polling_booth%22_-_David_Syne_and_Co_(1880).jpg"
+        },
+        "vraag": {
+          "text": "Wie mochten na de nieuwe Grondwet kiezen wie er in de Tweede Kamer kwam?"
+        },
+        "antwoord": {
+          "text": "Mannen die genoeg belasting betaalden."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "GYx65Bk8s2",
+      "ref": "1.f10",
+      "fields": {
+        "image": {
+          "src": "media/1.f10.webp",
+          "type": "image/webp",
+          "width": 621,
+          "height": 800,
+          "credit": "Jost Amman",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png"
+        },
+        "vraag": {
+          "text": "Welke vrijheid kregen mensen door de nieuwe Grondwet bijvoorbeeld?"
+        },
+        "antwoord": {
+          "text": "Vrijheid van meningsuiting."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "4QIs3SfUlL",
+      "ref": "1.f11",
+      "fields": {
+        "image": {
+          "src": "media/1.f11.webp",
+          "type": "image/webp",
+          "width": 208,
+          "height": 148,
+          "credit": "Stevie Benton (WMUK)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ballot_box.jpg"
+        },
+        "vraag": {
+          "text": "Waar zette Nederland door de aanpassingen in de Grondwet een grote stap naartoe?"
+        },
+        "antwoord": {
+          "text": "Naar democratie."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "6j5Fu4DMkf",
+      "ref": "1.f12",
+      "fields": {
+        "image": {
+          "src": "media/1.f12.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Husky",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plenaire_zaal_Tweede_Kamer_-_landschap.jpg"
+        },
+        "vraag": {
+          "text": "Uit hoeveel mensen bestaat de Tweede Kamer?"
+        },
+        "antwoord": {
+          "text": "150"
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "3dKYZgP5qN",
+      "ref": "1.f13",
+      "fields": {
+        "image": {
+          "src": "media/1.f13.webp",
+          "type": "image/webp",
+          "width": 480,
+          "height": 640,
+          "credit": "Jason van der Helm",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Het_Torentje.jpg"
+        },
+        "vraag": {
+          "text": "Wie vormen in Nederland de regering?"
+        },
+        "antwoord": {
+          "text": "De koning en alle ministers."
+        }
+      },
+      "tags": [
+        "les-1",
+        "feit"
+      ]
+    },
+    {
+      "id": "wLb9oPyYTf",
+      "ref": "1.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom hadden Willem II en Willem III ruzie over de Grondwet?"
+        },
+        "modelantwoord": {
+          "text": "Willem II wilde de Grondwet veranderen, omdat hij bang was dat het volk in opstand zou komen tegen de koning, net als in andere Europese landen. Willem III was het daar niet mee eens: hij vond dat de koning de baas moest blijven. Hij overwoog zelfs om afstand te doen van de troon."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "hMfKgQ0YBb",
+      "ref": "1.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Noem twee dingen die veranderden door de nieuwe Grondwet van 1848."
+        },
+        "modelantwoord": {
+          "text": "Twee van deze: de koning kon niet meer alleen regeren; ministers en het parlement kregen meer macht; het parlement, en vooral de Tweede Kamer, kreeg meer invloed; mannen die genoeg belasting betaalden mochten kiezen wie er in de Tweede Kamer kwam; mensen kregen meer vrijheid, zoals vrijheid van meningsuiting."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "uGJ0Z4mZ8R",
+      "ref": "1.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen een opstand en een revolutie?"
+        },
+        "modelantwoord": {
+          "text": "Bij een opstand komt een grote groep mensen in verzet tegen degene die de baas is, omdat ze het ergens niet mee eens zijn. Een revolutie is een grote, vaak plotselinge opstand waarbij het volk probeert de macht van de leider(s) over te nemen."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "VQPrJjPUtW",
+      "ref": "1.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Leg uit waarom Nederland met de Grondwet van 1848 een grote stap zette richting democratie."
+        },
+        "modelantwoord": {
+          "text": "In een democratie heeft het volk veel invloed op hoe het land geregeerd wordt. Door de nieuwe Grondwet kon de koning niet meer alleen regeren, kreeg het parlement (dat namens het volk meebeslist) meer macht, mochten mannen die genoeg belasting betaalden de Tweede Kamer kiezen, en kregen mensen meer vrijheid."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "lslthPk9i6",
+      "ref": "1.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is een grondwet?"
+        },
+        "modelantwoord": {
+          "text": "De belangrijkste wet van een land, met de belangrijkste regels en afspraken. Bijvoorbeeld over hoe het land wordt bestuurd en welke rechten mensen hebben."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "nTiis0PoeP",
+      "ref": "1.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is de Tweede Kamer en wat doet die?"
+        },
+        "modelantwoord": {
+          "text": "Een groep van 150 mensen die door het Nederlandse volk zijn gekozen. Ze maken samen met de regering nieuwe wetten en controleren of de regering haar werk goed doet."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "FF6W1WP4bt",
+      "ref": "1.t07",
+      "fields": {
+        "toetsvraag": {
+          "text": "Mocht na 1848 iedereen kiezen wie er in de Tweede Kamer kwam? Leg uit."
+        },
+        "modelantwoord": {
+          "text": "Nee. Alleen mannen die genoeg belasting betaalden mochten kiezen wie er in de Tweede Kamer kwam."
+        }
+      },
+      "tags": [
+        "les-1",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "TnGwtrbaNF",
+      "ref": "2.b01",
+      "fields": {
+        "image": {
+          "src": "media/2.b01.webp",
+          "type": "image/webp",
+          "width": 527,
+          "height": 800,
+          "credit": "Clark, George Rogers, 1752-1818",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Document_signed_by_George_R._Clark_(signed_with_%22X%22_mark),_last_will_and_testament,_ca._1830_-_DPLA_-_6f1cb1df96a16545d2c6d7c2dd1fad21_(page_2).jpg"
+        },
+        "begrip": {
+          "text": "erfenis"
+        },
+        "betekenis": {
+          "text": "Geld, bezit of spullen die iemand nalaat als hij of zij doodgaat. Meestal gaat de erfenis naar een familielid."
+        },
+        "omschrijving": {
+          "text": "Geld, bezit of spullen die iemand nalaat als hij of zij doodgaat. Meestal gaat dit naar een familielid."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ]
+    },
+    {
+      "id": "Mm47vWYHgD",
+      "ref": "2.b02",
+      "fields": {
+        "image": {
+          "src": "media/2.b02.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 453,
+          "credit": "Fotograaf Onbekend / N.V. Polygoon / Spaarnestad Photo (05887)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Enkhuizer_vrouwen_bij_de_demonstratie_voor_vrouwenkiesrecht_in_1916_in_Amsterdam.jpg"
+        },
+        "begrip": {
+          "text": "kiesrecht"
+        },
+        "betekenis": {
+          "text": "Het recht om te mogen stemmen, bijvoorbeeld bij verkiezingen."
+        },
+        "omschrijving": {
+          "text": "Het recht om te mogen stemmen, bijvoorbeeld bij verkiezingen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ],
+      "confusable": [
+        "qbGxG0bZU1",
+        "QN8pZBSMuB"
+      ]
+    },
+    {
+      "id": "nQLZfremHr",
+      "ref": "2.b03",
+      "fields": {
+        "image": {
+          "src": "media/2.b03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 468,
+          "credit": "NoName_13",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Themis.jpg"
+        },
+        "begrip": {
+          "text": "onrecht"
+        },
+        "betekenis": {
+          "text": "Alles wat volgens de wet of je eigen gevoel niet eerlijk is."
+        },
+        "omschrijving": {
+          "text": "Alles wat volgens de wet of je eigen gevoel niet eerlijk is."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ],
+      "confusable": [
+        "bJFz4sikco"
+      ]
+    },
+    {
+      "id": "bJFz4sikco",
+      "ref": "2.b04",
+      "fields": {
+        "image": {
+          "src": "media/2.b04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 229,
+          "credit": "Joepbc uploaded this image from http://vrij-zinnig.nl/wp/2015/06/30/behind-every-great-man/",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gender_inequality_cropped.jpg"
+        },
+        "begrip": {
+          "text": "ongelijkheid"
+        },
+        "betekenis": {
+          "text": "Wanneer mensen niet dezelfde rechten of kansen hebben."
+        },
+        "omschrijving": {
+          "text": "Wanneer mensen niet dezelfde rechten of kansen hebben."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ],
+      "confusable": [
+        "nQLZfremHr"
+      ]
+    },
+    {
+      "id": "nO0iogDwHY",
+      "ref": "2.b05",
+      "fields": {
+        "image": {
+          "src": "media/2.b05.webp",
+          "type": "image/webp",
+          "width": 695,
+          "height": 800,
+          "credit": "Martijn Beekman",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rob_Jetten_D66_(cropped).jpg"
+        },
+        "begrip": {
+          "text": "politicus",
+          "accept": [
+            "politici"
+          ]
+        },
+        "betekenis": {
+          "text": "Iemand die door het volk is gekozen om het land te besturen en beslissingen te nemen."
+        },
+        "omschrijving": {
+          "text": "Iemand die door het volk is gekozen om het land te besturen en beslissingen te nemen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ],
+      "confusable": [
+        "SB2IErvRh1"
+      ]
+    },
+    {
+      "id": "tdALedpbjV",
+      "ref": "2.b06",
+      "fields": {
+        "image": {
+          "src": "media/2.b06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 651,
+          "credit": "Thomas Wolf, www.foto-tw.de",
+          "license": "CC BY-SA 3.0 de",
+          "source": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg"
+        },
+        "begrip": {
+          "text": "rechtszaak"
+        },
+        "betekenis": {
+          "text": "Een bijeenkomst in een rechtbank waarbij een rechter beslist wie er gelijk heeft als mensen ruzie hebben, of welke straf iemand krijgt die de wet heeft overtreden."
+        },
+        "omschrijving": {
+          "text": "Een bijeenkomst in een rechtbank waarbij een rechter beslist wie er gelijk heeft als mensen ruzie hebben, of welke straf iemand krijgt die de wet heeft overtreden."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ]
+    },
+    {
+      "id": "6JI7PjebZ8",
+      "ref": "2.b07",
+      "fields": {
+        "image": {
+          "src": "media/2.b07.webp",
+          "type": "image/webp",
+          "width": 512,
+          "height": 800,
+          "credit": "Unknown authorUnknown author",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vereeniging_voor_Vrouwenkiesrecht.jpg"
+        },
+        "begrip": {
+          "text": "vereniging"
+        },
+        "betekenis": {
+          "text": "Een groep mensen die zich samen inzet voor hetzelfde doel."
+        },
+        "omschrijving": {
+          "text": "Een groep mensen die zich samen inzet voor hetzelfde doel."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ]
+    },
+    {
+      "id": "qbGxG0bZU1",
+      "ref": "2.b08",
+      "fields": {
+        "image": {
+          "src": "media/2.b08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "Anefo, Rob Mieremet",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bord_waardoor_mensen_zich_kunenn_laten_fotograferen_als_Dolle_Mina,_Bestanddeelnr_923-4842.jpg"
+        },
+        "begrip": {
+          "text": "vrouwenrechten"
+        },
+        "betekenis": {
+          "text": "De rechten die vrouwen hebben, bijvoorbeeld op het gebied van werk, opleiding of invloed."
+        },
+        "omschrijving": {
+          "text": "De rechten die vrouwen hebben, bijvoorbeeld op het gebied van werk, opleiding of invloed."
+        }
+      },
+      "tags": [
+        "les-2",
+        "begrip"
+      ],
+      "confusable": [
+        "Mm47vWYHgD"
+      ]
+    },
+    {
+      "id": "2JwcRI2BO8",
+      "ref": "2.f01",
+      "fields": {
+        "image": {
+          "src": "media/2.f01.webp",
+          "type": "image/webp",
+          "width": 476,
+          "height": 800,
+          "credit": "Unknown authorUnknown author",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Wilhelmina_Drucker_portrait.jpg"
+        },
+        "vraag": {
+          "text": "Waarvoor streed Wilhelmina Drucker?"
+        },
+        "antwoord": {
+          "text": "Voor gelijke rechten voor vrouwen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "ywdySQ52dl",
+      "ref": "2.f02",
+      "fields": {
+        "image": {
+          "src": "media/2.f02.webp",
+          "type": "image/webp",
+          "width": 533,
+          "height": 800,
+          "credit": "Unknown authorUnknown author",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Wilhelmina_Drucker_IMG0020.tif"
+        },
+        "vraag": {
+          "text": "Waarom kreeg Wilhelmina Drucker niets uit de erfenis van haar vader?"
+        },
+        "antwoord": {
+          "text": "Omdat ze een buitenechtelijke dochter was."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "m0SP9btHQl",
+      "ref": "2.f03",
+      "fields": {
+        "image": {
+          "src": "media/2.f03.webp",
+          "type": "image/webp",
+          "width": 632,
+          "height": 800,
+          "credit": "Eugène Devéria",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fran%C3%A7ois_Marie_Joseph_Dev%C3%A9ria_-_Portrait_of_Laurence_Davidson_and_His_Three_Sons,_1850.jpg"
+        },
+        "vraag": {
+          "text": "Wie kregen wel alles uit de erfenis van de vader van Wilhelmina Drucker?"
+        },
+        "antwoord": {
+          "text": "Haar halfbroers."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "3VRj6jU5DF",
+      "ref": "2.f04",
+      "fields": {
+        "image": {
+          "src": "media/2.f04.webp",
+          "type": "image/webp",
+          "width": 717,
+          "height": 538,
+          "credit": "Max Liebermann",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_Canning_factory.jpg"
+        },
+        "vraag": {
+          "text": "Zag Wilhelmina Drucker de ongelijkheid alleen in haar eigen familie?"
+        },
+        "antwoord": {
+          "text": "Nee, overal: vrouwen mochten niet stemmen, kregen minder betaald en hadden veel minder te zeggen dan mannen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "QWjPBhpCsJ",
+      "ref": "2.f05",
+      "fields": {
+        "image": {
+          "src": "media/2.f05.webp",
+          "type": "image/webp",
+          "width": 512,
+          "height": 800,
+          "credit": "Unknown authorUnknown author",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vereeniging_voor_Vrouwenkiesrecht.jpg"
+        },
+        "vraag": {
+          "text": "Wat richtte Wilhelmina Drucker op?"
+        },
+        "antwoord": {
+          "text": "Een vereniging om voor vrouwenrechten te strijden."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "mUJKSxM9Iz",
+      "ref": "2.f06",
+      "fields": {
+        "image": {
+          "src": "media/2.f06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 563,
+          "credit": "Kees Hofker",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Optocht_voor_het_vrouwenkiesrecht_Amsterdam_1916,_in_de_bocht_van_de_Rozengracht-Marnixstraat,_SFA022823096.jpg"
+        },
+        "vraag": {
+          "text": "Voor welk recht kwam Wilhelmina Drucker onder andere op?"
+        },
+        "antwoord": {
+          "text": "Kiesrecht voor vrouwen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "SoLyDde35h",
+      "ref": "2.f07",
+      "fields": {
+        "image": {
+          "src": "media/2.f07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 584,
+          "credit": "Unknown authorUnknown author",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Wilhelmina_Drucker_1917.jpg"
+        },
+        "vraag": {
+          "text": "Hoe probeerde Wilhelmina Drucker politici te overtuigen om de wetten te veranderen?"
+        },
+        "antwoord": {
+          "text": "Ze schreef artikelen en hield toespraken."
+        }
+      },
+      "tags": [
+        "les-2",
+        "feit"
+      ]
+    },
+    {
+      "id": "h0YMmLcDlR",
+      "ref": "2.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Welk onrecht ervoer Wilhelmina Drucker in haar eigen familie?"
+        },
+        "modelantwoord": {
+          "text": "Omdat ze een buitenechtelijke dochter was, kreeg ze niets uit de erfenis van haar vader. Haar halfbroers kregen alles."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "pZEAZ0eqa3",
+      "ref": "2.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Noem drie voorbeelden van ongelijkheid tussen mannen en vrouwen in de tijd van Wilhelmina Drucker."
+        },
+        "modelantwoord": {
+          "text": "Vrouwen mochten niet stemmen, kregen minder betaald en hadden veel minder te zeggen dan mannen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "1hvBvTiOEg",
+      "ref": "2.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Hoe streed Wilhelmina Drucker voor vrouwenrechten?"
+        },
+        "modelantwoord": {
+          "text": "Ze richtte een vereniging op, kwam onder andere op voor kiesrecht voor vrouwen, schreef artikelen, hield toespraken en probeerde politici te overtuigen om de wetten te veranderen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "R0F34bC9YU",
+      "ref": "2.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen onrecht en ongelijkheid?"
+        },
+        "modelantwoord": {
+          "text": "Onrecht is alles wat volgens de wet of je eigen gevoel niet eerlijk is. Ongelijkheid is wanneer mensen niet dezelfde rechten of kansen hebben."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "PblAwfO4tw",
+      "ref": "2.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom probeerde Wilhelmina Drucker juist politici te overtuigen?"
+        },
+        "modelantwoord": {
+          "text": "Politici zijn door het volk gekozen om het land te besturen en beslissingen te nemen. Zij kunnen de wetten veranderen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "pwU3dvUUEw",
+      "ref": "2.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is kiesrecht, en waarom was het belangrijk voor vrouwen?"
+        },
+        "modelantwoord": {
+          "text": "Kiesrecht is het recht om te mogen stemmen, bijvoorbeeld bij verkiezingen. Vrouwen mochten niet stemmen en hadden daardoor veel minder te zeggen dan mannen."
+        }
+      },
+      "tags": [
+        "les-2",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "dVRh6QrEMf",
+      "ref": "3.b01",
+      "fields": {
+        "image": {
+          "src": "media/3.b01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 794,
+          "credit": "Unknown authorUnknown author",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keti_Koti,_Oosterpark,_Amsterdam_2013.jpg"
+        },
+        "begrip": {
+          "text": "afschaffing (van de slavernij)",
+          "accept": [
+            "afschaffing",
+            "afschaffing van de slavernij"
+          ]
+        },
+        "betekenis": {
+          "text": "Het bij wet stoppen van iets, bijvoorbeeld van de slavernij in 1863."
+        },
+        "omschrijving": {
+          "text": "Het bij wet stoppen van iets, bijvoorbeeld van de slavernij in 1863."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ]
+    },
+    {
+      "id": "vpYzauN7MV",
+      "ref": "3.b02",
+      "fields": {
+        "image": {
+          "src": "media/3.b02.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 434,
+          "credit": "Gabriel Ziegler",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dutch_Colonial_Empire.png"
+        },
+        "begrip": {
+          "text": "kolonie",
+          "accept": [
+            "koloniën"
+          ]
+        },
+        "betekenis": {
+          "text": "Een gebied dat is veroverd door een ander land. Dat land gebruikt het gebied bijvoorbeeld om handel te drijven of grondstoffen weg te halen."
+        },
+        "omschrijving": {
+          "text": "Een gebied dat is veroverd door een ander land. Dat land gebruikt het gebied bijvoorbeeld om handel te drijven of grondstoffen weg te halen."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ],
+      "confusable": [
+        "viP8ggX5T0"
+      ]
+    },
+    {
+      "id": "viP8ggX5T0",
+      "ref": "3.b03",
+      "fields": {
+        "image": {
+          "src": "media/3.b03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 619,
+          "credit": "Rijksmuseum",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_koffieplantage_Marienbosch_in_Suriname,_SK-A-4087.jpg"
+        },
+        "begrip": {
+          "text": "plantage"
+        },
+        "betekenis": {
+          "text": "Een groot stuk land waar één soort gewas wordt verbouwd, zoals bananen, koffie, thee of katoen."
+        },
+        "omschrijving": {
+          "text": "Een groot stuk land waar één soort gewas wordt verbouwd, zoals bananen, koffie, thee of katoen."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ],
+      "confusable": [
+        "vpYzauN7MV"
+      ]
+    },
+    {
+      "id": "6WDvAfuMOM",
+      "ref": "3.b04",
+      "fields": {
+        "image": {
+          "src": "media/3.b04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Klaas `Z4us` van B. V",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Slavernijmonument_in_Oosterpark_Amsterdam.jpg"
+        },
+        "begrip": {
+          "text": "slavernij"
+        },
+        "betekenis": {
+          "text": "Een tijd waarin mensen als eigendom van een ander werden behandeld en gedwongen moesten werken, zonder rechten of vrijheid."
+        },
+        "omschrijving": {
+          "text": "Een tijd waarin mensen als eigendom van een ander werden behandeld en gedwongen moesten werken, zonder rechten of vrijheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ],
+      "confusable": [
+        "S7fixe6E3a",
+        "74sAzsDPmC"
+      ]
+    },
+    {
+      "id": "S7fixe6E3a",
+      "ref": "3.b05",
+      "fields": {
+        "image": {
+          "src": "media/3.b05.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 547,
+          "credit": "anonymous",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_koffieplantage_Leeverpoel_in_Suriname_Plantagie_Leeverpoel_Geleegen_Rievier_Cottica_linksop_vaarende_(titel_op_object),_RP-T-1959-119.jpg"
+        },
+        "begrip": {
+          "text": "tot slaaf gemaakte",
+          "accept": [
+            "tot slaaf gemaakten"
+          ]
+        },
+        "betekenis": {
+          "text": "Iemand die gezien werd als eigendom van een ander en daardoor geen enkele vrijheid had en gedwongen werd om te werken zonder zelf te mogen beslissen over zijn eigen leven."
+        },
+        "omschrijving": {
+          "text": "Iemand die gezien werd als eigendom van een ander en daardoor geen enkele vrijheid had en gedwongen werd om te werken zonder zelf te mogen beslissen over zijn eigen leven."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ],
+      "confusable": [
+        "74sAzsDPmC",
+        "6WDvAfuMOM"
+      ]
+    },
+    {
+      "id": "hqgQ4BQkrX",
+      "ref": "3.b06",
+      "fields": {
+        "image": {
+          "src": "media/3.b06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 675,
+          "credit": "Johannes Vingboons",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:VOC_ships_Mauritius_and_Zuid-Holland,_1628.jpg"
+        },
+        "begrip": {
+          "text": "VOC (Verenigde Oost-Indische Compagnie)",
+          "accept": [
+            "VOC",
+            "Verenigde Oost-Indische Compagnie"
+          ]
+        },
+        "betekenis": {
+          "text": "Een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. De VOC handelde vooral in specerijen als nootmuskaat, peper en kaneel."
+        },
+        "omschrijving": {
+          "text": "Een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. Het handelde vooral in specerijen als nootmuskaat, peper en kaneel."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ]
+    },
+    {
+      "id": "3W86mebV2s",
+      "ref": "3.b07",
+      "fields": {
+        "image": {
+          "src": "media/3.b07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 576,
+          "credit": "Félix Arnaudin",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_famille.jpg"
+        },
+        "begrip": {
+          "text": "voorouders",
+          "accept": [
+            "voorouder"
+          ]
+        },
+        "betekenis": {
+          "text": "Familieleden die vóór jou hebben geleefd, zoals je (over)grootouders."
+        },
+        "omschrijving": {
+          "text": "Familieleden die vóór jou hebben geleefd, zoals je (over)grootouders."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ]
+    },
+    {
+      "id": "74sAzsDPmC",
+      "ref": "3.b08",
+      "fields": {
+        "image": {
+          "src": "media/3.b08.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 499,
+          "credit": "Fotostudio 'Augusta Curiel' (Fotograaf/photographer).",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_60046983_Portret_van_een_groep_Creoolse_vrouwe.jpg"
+        },
+        "begrip": {
+          "text": "vrijgemaakte(n)",
+          "accept": [
+            "vrijgemaakte",
+            "vrijgemaakten"
+          ]
+        },
+        "betekenis": {
+          "text": "Iemand die na de afschaffing van de slavernij officieel werd erkend als vrij mens, maar vaak nog steeds te maken had met onderdrukking en ongelijkheid."
+        },
+        "omschrijving": {
+          "text": "Iemand die na de afschaffing van de slavernij officieel werd erkend als vrij mens, maar vaak nog steeds te maken had met onderdrukking en ongelijkheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "begrip"
+      ],
+      "confusable": [
+        "S7fixe6E3a",
+        "6WDvAfuMOM"
+      ]
+    },
+    {
+      "id": "SAvCV38XUS",
+      "ref": "3.f01",
+      "fields": {
+        "image": {
+          "src": "media/3.f01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 370,
+          "credit": "unknown",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:DutchEmpire.png"
+        },
+        "vraag": {
+          "text": "Wat had Nederland in de tijd van de VOC?"
+        },
+        "antwoord": {
+          "text": "Vele koloniën."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "jVezlNFX4J",
+      "ref": "3.f02",
+      "fields": {
+        "image": {
+          "src": "media/3.f02.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Forrestjunky",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Waterkant_Paramaribo.jpg"
+        },
+        "vraag": {
+          "text": "Welke kolonie van Nederland uit de tijd van de VOC wordt in de les genoemd?"
+        },
+        "antwoord": {
+          "text": "Suriname."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "HS1xnlCQSx",
+      "ref": "3.f03",
+      "fields": {
+        "image": {
+          "src": "media/3.f03.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 407,
+          "credit": "Gerrit Schouten",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_3290-281_Diorama_van_de_suikerplantage_Merveil.jpg"
+        },
+        "vraag": {
+          "text": "Wat gebeurde er met mensen die in de koloniën woonden?"
+        },
+        "antwoord": {
+          "text": "Ze werden tot slaaf gemaakt en leefden in slavernij."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "e7DKr9k0Cp",
+      "ref": "3.f04",
+      "fields": {
+        "image": {
+          "src": "media/3.f04.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 511,
+          "credit": "Augusta Curiel",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_60006285_Sluis_en_steiger_op_plantage_Mariburg.jpg"
+        },
+        "vraag": {
+          "text": "Wat moesten tot slaaf gemaakten doen?"
+        },
+        "antwoord": {
+          "text": "Dwangarbeid verrichten, bijvoorbeeld op een plantage, zonder enige vrijheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "biEjvjxEuH",
+      "ref": "3.f05",
+      "fields": {
+        "image": {
+          "src": "media/3.f05.webp",
+          "type": "image/webp",
+          "width": 428,
+          "height": 800,
+          "credit": "Undisclosed by Public Domain Pictures",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keti-kotie-19.jpg"
+        },
+        "vraag": {
+          "text": "In welk jaar werd de slavernij afgeschaft?"
+        },
+        "antwoord": {
+          "text": "1863"
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ],
+      "confusable": [
+        "34WSJ7P6dQ"
+      ]
+    },
+    {
+      "id": "J6K7WInhaI",
+      "ref": "3.f06",
+      "fields": {
+        "image": {
+          "src": "media/3.f06.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 480,
+          "credit": "Augusta Curiel",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_10019005_Immigrantenhuizen_en_een_loods_op_pla.jpg"
+        },
+        "vraag": {
+          "text": "Was alles eerlijk voor vrijgemaakten na de afschaffing van de slavernij?"
+        },
+        "antwoord": {
+          "text": "Nee, ze hadden daarna nog lang te maken met onrecht en ongelijkheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "38H8s7Ns3V",
+      "ref": "3.f07",
+      "fields": {
+        "image": {
+          "src": "media/3.f07.webp",
+          "type": "image/webp",
+          "width": 635,
+          "height": 800,
+          "credit": "anonymous",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Binnenplaats_van_het_Oost_Indisch_Huis_te_Amsterdam_-_SK-C-1576_-_Rijksmuseum.jpg"
+        },
+        "vraag": {
+          "text": "Waar staan de letters VOC voor?"
+        },
+        "antwoord": {
+          "text": "Verenigde Oost-Indische Compagnie."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "xINAVpXcIV",
+      "ref": "3.f08",
+      "fields": {
+        "image": {
+          "src": "media/3.f08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 676,
+          "credit": "Pieter Goos",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_East_Indies_on_a_Dutch_map_of_1677.jpg"
+        },
+        "vraag": {
+          "text": "Met welk gebied mocht de VOC als enige handel voeren?"
+        },
+        "antwoord": {
+          "text": "Oost-Indië."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "weIMjezzhM",
+      "ref": "3.f09",
+      "fields": {
+        "image": {
+          "src": "media/3.f09.webp",
+          "type": "image/webp",
+          "width": 482,
+          "height": 298,
+          "credit": "Unknown authorUnknown author (anonymous Chinese artist).",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Booa_Palla;_Nutmeg;_Myristica_moschata_(William_Farquhar_Collection,_1819%E2%80%931823).jpg"
+        },
+        "vraag": {
+          "text": "Waarin handelde de VOC vooral?"
+        },
+        "antwoord": {
+          "text": "In specerijen, zoals nootmuskaat, peper en kaneel."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ],
+      "confusable": [
+        "Q4R1YPoNRr"
+      ]
+    },
+    {
+      "id": "Q4R1YPoNRr",
+      "ref": "3.f10",
+      "fields": {
+        "image": {
+          "src": "media/3.f10.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 509,
+          "credit": "Rijksmuseum",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plantage_Visserszorg_met_bananenveld_Bananen_Grond_Visserszorg_(titel_op_object)_Album_met_tekeningen_van_Suriname,_p.9_(50)_(serietitel),_RP-T-1994-281-9.jpg"
+        },
+        "vraag": {
+          "text": "Welke gewassen worden bijvoorbeeld op een plantage verbouwd?"
+        },
+        "antwoord": {
+          "text": "Bananen, koffie, thee of katoen."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ],
+      "confusable": [
+        "weIMjezzhM"
+      ]
+    },
+    {
+      "id": "ANjfakNeBP",
+      "ref": "3.f11",
+      "fields": {
+        "image": {
+          "src": "media/3.f11.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 445,
+          "credit": "Fotostudio 'Augusta Curiel' (Fotograaf/photographer). niet bekend / unknown (Fotograaf/photographer).",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_60005962_Creoolse_vrouwen_gekleed_in_kotomisi.jpg"
+        },
+        "vraag": {
+          "text": "Hoe gaan mensen met voorouders die te maken hadden met slavernij daarmee om?"
+        },
+        "antwoord": {
+          "text": "Verschillend: de een wil erover praten en het verleden onderzoeken, de ander wil juist niks van die geschiedenis weten."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "VqZ8ZAMETX",
+      "ref": "3.f12",
+      "fields": {
+        "image": {
+          "src": "media/3.f12.webp",
+          "type": "image/webp",
+          "width": 773,
+          "height": 800,
+          "credit": "Undisclosed by Public Domain Pictures",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Keti-kotie-12.jpg"
+        },
+        "vraag": {
+          "text": "Wat is belangrijk bij een pijnlijk familieverleden?"
+        },
+        "antwoord": {
+          "text": "Erkennen dat er een groot onrecht heeft plaatsgevonden. Er is niet één juiste manier om ermee om te gaan."
+        }
+      },
+      "tags": [
+        "les-3",
+        "feit"
+      ]
+    },
+    {
+      "id": "RGoWxi167l",
+      "ref": "3.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is een kolonie? Noem een voorbeeld van een kolonie van Nederland."
+        },
+        "modelantwoord": {
+          "text": "Een gebied dat is veroverd door een ander land. Dat land gebruikt het gebied bijvoorbeeld om handel te drijven of grondstoffen weg te halen. Een voorbeeld is Suriname."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "qz0TtIY0m8",
+      "ref": "3.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Hoe leefden tot slaaf gemaakten in Suriname?"
+        },
+        "modelantwoord": {
+          "text": "Ze werden gezien als eigendom van een ander en moesten dwangarbeid verrichten, bijvoorbeeld op een plantage. Ze hadden geen enkele vrijheid en mochten niet zelf beslissen over hun eigen leven."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "FTS4Yl8J5O",
+      "ref": "3.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen een tot slaaf gemaakte en een vrijgemaakte?"
+        },
+        "modelantwoord": {
+          "text": "Een tot slaaf gemaakte werd gezien als eigendom van een ander, had geen enkele vrijheid en werd gedwongen om te werken. Een vrijgemaakte werd na de afschaffing van de slavernij officieel erkend als vrij mens, maar had vaak nog steeds te maken met onderdrukking en ongelijkheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "GT3fMoR3tl",
+      "ref": "3.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wanneer werd de slavernij afgeschaft? Was daarmee alles eerlijk?"
+        },
+        "modelantwoord": {
+          "text": "In 1863. Nee: vrijgemaakten hadden daarna nog lang te maken met onrecht en ongelijkheid."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "v60gKGRa72",
+      "ref": "3.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat was de VOC, en waarin handelde de VOC?"
+        },
+        "modelantwoord": {
+          "text": "De Verenigde Oost-Indische Compagnie: een Nederlands bedrijf dat als enige handel mocht voeren met Oost-Indië. De VOC handelde vooral in specerijen als nootmuskaat, peper en kaneel."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "0DvYF0wh2L",
+      "ref": "3.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Hoe gaan mensen om met een pijnlijk familieverleden, zoals voorouders die te maken hadden met slavernij?"
+        },
+        "modelantwoord": {
+          "text": "Verschillend: de een wil erover praten en het verleden onderzoeken, de ander wil juist niks van die geschiedenis weten. Er is niet één juiste manier. Wel is het belangrijk om te erkennen dat er een groot onrecht heeft plaatsgevonden."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "e29clkbiq9",
+      "ref": "3.t07",
+      "fields": {
+        "toetsvraag": {
+          "text": "Hoe zou jij omgaan met een pijnlijk familieverleden? Leg uit waarom."
+        },
+        "modelantwoord": {
+          "text": "Je eigen mening, met een reden. Bijvoorbeeld: erover praten en het verleden onderzoeken, of het juist laten rusten. Er is niet één juiste manier, maar het is wel belangrijk om te erkennen dat er een groot onrecht heeft plaatsgevonden."
+        }
+      },
+      "tags": [
+        "les-3",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "8jSQFh4JNW",
+      "ref": "4.b01",
+      "fields": {
+        "image": {
+          "src": "media/4.b01.webp",
+          "type": "image/webp",
+          "width": 635,
+          "height": 800,
+          "credit": "Frits Pentenga",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Herinneringscentrum_Kamp_Westerbork.jpg"
+        },
+        "begrip": {
+          "text": "concentratiekamp"
+        },
+        "betekenis": {
+          "text": "Een bewaakt kamp waar groepen mensen gevangengehouden worden, omdat ze bijvoorbeeld een ander volk zijn of een andere mening of ander geloof hebben, vaak onder erg slechte omstandigheden. In de Tweede Wereldoorlog zaten er vooral joden, maar ook zigeuners en homoseksuelen in concentratiekampen."
+        },
+        "omschrijving": {
+          "text": "Een bewaakt kamp waar groepen mensen gevangengehouden worden, omdat ze bijvoorbeeld een ander volk zijn of een andere mening of ander geloof hebben, vaak onder erg slechte omstandigheden. In de Tweede Wereldoorlog zaten er vooral joden, maar ook zigeuners en homoseksuelen in."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "G1u3RLjhUv",
+      "ref": "4.b02",
+      "fields": {
+        "image": {
+          "src": "media/4.b02.webp",
+          "type": "image/webp",
+          "width": 533,
+          "height": 800,
+          "credit": "Loek Tangel",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Beeld_Anton_de_Kom_-_Paramaribo_-_20418162_-_RCE.jpg"
+        },
+        "begrip": {
+          "text": "erkend worden",
+          "accept": [
+            "erkend",
+            "erkenning"
+          ]
+        },
+        "betekenis": {
+          "text": "Waardering krijgen voor wie je bent of wat je hebt gedaan."
+        },
+        "omschrijving": {
+          "text": "Waardering krijgen voor wie je bent of wat je hebt gedaan."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "LKCWH9LXMS",
+      "ref": "4.b03",
+      "fields": {
+        "image": {
+          "src": "media/4.b03.webp",
+          "type": "image/webp",
+          "width": 344,
+          "height": 474,
+          "credit": "Gustav Adolph Rheingans",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:DeKom1924_(cropped,_altered).jpg"
+        },
+        "begrip": {
+          "text": "oproerkraaier"
+        },
+        "betekenis": {
+          "text": "Iemand die luidruchtig laat merken dat hij het ergens niet mee eens is en daardoor ruzie, onrust of problemen veroorzaakt."
+        },
+        "omschrijving": {
+          "text": "Iemand die luidruchtig laat merken dat hij het ergens niet mee eens is en daardoor ruzie, onrust of problemen veroorzaakt."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "B4xyu0QopU",
+      "ref": "4.b04",
+      "fields": {
+        "image": {
+          "src": "media/4.b04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "Karen Eliot",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:BLM_protest_in_Amsterdam_on_June_10,_2020_-_DSC03156.jpg"
+        },
+        "begrip": {
+          "text": "racisme"
+        },
+        "betekenis": {
+          "text": "Het idee dat mensen met een bepaalde huidskleur of afkomst minder waard zijn dan anderen en dat je ze daarom anders of slechter mag behandelen."
+        },
+        "omschrijving": {
+          "text": "Het idee dat mensen met een bepaalde huidskleur of afkomst minder waard zijn dan anderen en dat je ze daarom anders of slechter mag behandelen."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "wIELpaCFQ0",
+      "ref": "4.b05",
+      "fields": {
+        "image": {
+          "src": "media/4.b05.webp",
+          "type": "image/webp",
+          "width": 693,
+          "height": 800,
+          "credit": "Rijksmuseum",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plantage_Marienburg_Malen_van_suikerriet_(titel_op_object),_NG-1994-32-4.jpg"
+        },
+        "begrip": {
+          "text": "uitbuiten",
+          "accept": [
+            "uitgebuit"
+          ]
+        },
+        "betekenis": {
+          "text": "Misbruik maken van andere mensen om er zelf beter van te worden, bijvoorbeeld door mensen hard voor je te laten werken en heel weinig of niets te betalen."
+        },
+        "omschrijving": {
+          "text": "Misbruik maken van andere mensen om er zelf beter van te worden, bijvoorbeeld door mensen hard voor je te laten werken en heel weinig of niets te betalen."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "YhRSZnaN6k",
+      "ref": "4.b06",
+      "fields": {
+        "image": {
+          "src": "media/4.b06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "See File history below for details.",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg"
+        },
+        "begrip": {
+          "text": "vaderland"
+        },
+        "betekenis": {
+          "text": "Het land waar je van houdt en waar je een sterke band mee voelt, vaak omdat je er geboren bent of familie hebt."
+        },
+        "omschrijving": {
+          "text": "Het land waar je van houdt en waar je een sterke band mee voelt, vaak omdat je er geboren bent of familie hebt."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ]
+    },
+    {
+      "id": "9Y8JTWYyII",
+      "ref": "4.b07",
+      "fields": {
+        "image": {
+          "src": "media/4.b07.webp",
+          "type": "image/webp",
+          "width": 533,
+          "height": 800,
+          "credit": "Thomas Quine",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Badge_of_the_Dutch_Resistance_(40061228751).jpg"
+        },
+        "begrip": {
+          "text": "verzet"
+        },
+        "betekenis": {
+          "text": "In een oorlog in het geheim in opstand komen tegen de bezetter en stiekem blijven vechten voor de vrijheid."
+        },
+        "omschrijving": {
+          "text": "In een oorlog in het geheim in opstand komen tegen de bezetter en stiekem blijven vechten voor de vrijheid."
+        }
+      },
+      "tags": [
+        "les-4",
+        "begrip"
+      ],
+      "confusable": [
+        "dHAJVE2gba",
+        "SNgZS7zNy0"
+      ]
+    },
+    {
+      "id": "vMc5vTpIkn",
+      "ref": "4.f01",
+      "fields": {
+        "image": {
+          "src": "media/4.f01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "WBSAM",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fort_Zeelandia_Paramaribo.jpg"
+        },
+        "vraag": {
+          "text": "Waar werd Anton de Kom geboren?"
+        },
+        "antwoord": {
+          "text": "In Suriname, toen een kolonie van Nederland."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "0vfl3OxYpG",
+      "ref": "4.f02",
+      "fields": {
+        "image": {
+          "src": "media/4.f02.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 604,
+          "credit": "Gustav Adolph Rheingans",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Anton_de_Kom_(cropped).jpg"
+        },
+        "vraag": {
+          "text": "Waarom ging Anton de Kom naar Nederland?"
+        },
+        "antwoord": {
+          "text": "Om werk te zoeken."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "IsxIAD9fDT",
+      "ref": "4.f03",
+      "fields": {
+        "image": {
+          "src": "media/4.f03.webp",
+          "type": "image/webp",
+          "width": 344,
+          "height": 474,
+          "credit": "Gustav Adolph Rheingans",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:DeKom1924_(cropped,_altered).jpg"
+        },
+        "vraag": {
+          "text": "Met wie trouwde Anton de Kom in Nederland?"
+        },
+        "antwoord": {
+          "text": "Met Nellie."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ],
+      "confusable": [
+        "ytmjOhZr3l"
+      ]
+    },
+    {
+      "id": "cZMasdCIJD",
+      "ref": "4.f04",
+      "fields": {
+        "image": {
+          "src": "media/4.f04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 343,
+          "credit": "Gustav Adolph Rheingans",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Anton_de_Kom.jpg"
+        },
+        "vraag": {
+          "text": "Waarom was het huwelijk van Anton de Kom en Nellie bijzonder?"
+        },
+        "antwoord": {
+          "text": "Zij was wit en hij was zwart, en niet iedereen accepteerde dat in die tijd. Dat leidde tot racisme."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "T9eONvGRB9",
+      "ref": "4.f05",
+      "fields": {
+        "image": {
+          "src": "media/4.f05.webp",
+          "type": "image/webp",
+          "width": 700,
+          "height": 540,
+          "credit": "Julius Eduard Muller",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tropenmuseum_Royal_Tropical_Institute_Objectnumber_60008996_De_onderneming_%27Mon_Souci%27_in_het_Com.jpg"
+        },
+        "vraag": {
+          "text": "Wat zag Anton de Kom toen het gezin terug was in Suriname?"
+        },
+        "antwoord": {
+          "text": "Dat Surinaamse arbeiders werden uitgebuit."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "4O2k1VfXsB",
+      "ref": "4.f06",
+      "fields": {
+        "image": {
+          "src": "media/4.f06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 509,
+          "credit": "Bibliothèque nationale de France",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Album_de_13_phot._de_Paramaribo_(Guyane_n%C3%A9erlandaise)_%C3%A0_la_fin_du_XIXe_si%C3%A8cle._Des_collections_du_prince_R._Bonaparte._Enregistr%C3%A9_en_1930_-_btv1b53263748j_(13_of_47).jpg"
+        },
+        "vraag": {
+          "text": "Wat begon Anton de Kom om de Surinaamse arbeiders te helpen?"
+        },
+        "antwoord": {
+          "text": "Een adviesbureau."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "BtyEqFrXmc",
+      "ref": "4.f07",
+      "fields": {
+        "image": {
+          "src": "media/4.f07.webp",
+          "type": "image/webp",
+          "width": 610,
+          "height": 800,
+          "credit": "Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Prof.Mr._J.C.Kielstra,_gouverneur_van_Suriname,_Bestanddeelnr_935-0754.jpg"
+        },
+        "vraag": {
+          "text": "Hoe zagen de Nederlandse bestuurders Anton de Kom door zijn adviesbureau?"
+        },
+        "antwoord": {
+          "text": "Als oproerkraaier. Het gezin moest terug naar Nederland."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "0caDOIGfkV",
+      "ref": "4.f08",
+      "fields": {
+        "image": {
+          "src": "media/4.f08.webp",
+          "type": "image/webp",
+          "width": 533,
+          "height": 800,
+          "credit": "Thomas Quine",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Improvised_Dutch_wartime_resistance_radio_transmitter_(40443868012).jpg"
+        },
+        "vraag": {
+          "text": "Wat deed Anton de Kom tijdens de Tweede Wereldoorlog?"
+        },
+        "antwoord": {
+          "text": "Hij kwam in verzet tegen de Duitse bezetter."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "XV9v9H1XzA",
+      "ref": "4.f09",
+      "fields": {
+        "image": {
+          "src": "media/4.f09.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Sören Brandes",
+          "license": "CC BY 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:KZ_Neuengamme_Gedenk_Skulptur.jpg"
+        },
+        "vraag": {
+          "text": "Hoe kwam Anton de Kom om het leven?"
+        },
+        "antwoord": {
+          "text": "Hij werd door de Duitse politie opgepakt en stierf in een concentratiekamp."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "ytmjOhZr3l",
+      "ref": "4.f10",
+      "fields": {
+        "image": {
+          "src": "media/4.f10.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Richardkiwi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Beeld_voor_Anton_de_Kom(plein)_Amsterdam_Zuidoost1.jpg"
+        },
+        "vraag": {
+          "text": "Wie bleef het verhaal van Anton de Kom vertellen, ook toen daar weinig aandacht voor was?"
+        },
+        "antwoord": {
+          "text": "Zijn dochter Judith."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ],
+      "confusable": [
+        "IsxIAD9fDT"
+      ]
+    },
+    {
+      "id": "IBoqmEF5Lt",
+      "ref": "4.f11",
+      "fields": {
+        "image": {
+          "src": "media/4.f11.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Richardkiwi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Beeld_voor_Anton_de_Kom(plein)_Amsterdam_Zuidoost21.jpg"
+        },
+        "vraag": {
+          "text": "Wat gebeurde er mede dankzij Judith de Kom?"
+        },
+        "antwoord": {
+          "text": "Haar vader werd jaren later alsnog erkend voor wat hij had gedaan."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "GwqqiVJORy",
+      "ref": "4.f12",
+      "fields": {
+        "image": {
+          "src": "media/4.f12.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 522,
+          "credit": "Treck08",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Concentration_Camp_Cemetery_Dachau-Leitenberg_-_Netherlands_-_Belgium.jpg"
+        },
+        "vraag": {
+          "text": "Wie zaten er in de Tweede Wereldoorlog in concentratiekampen?"
+        },
+        "antwoord": {
+          "text": "Vooral joden, maar ook zigeuners en homoseksuelen."
+        }
+      },
+      "tags": [
+        "les-4",
+        "feit"
+      ]
+    },
+    {
+      "id": "NdwSfZCHtr",
+      "ref": "4.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom was het huwelijk van Anton de Kom en Nellie in die tijd bijzonder?"
+        },
+        "modelantwoord": {
+          "text": "Nellie was wit en Anton was zwart. Niet iedereen accepteerde dat in die tijd, wat leidde tot racisme."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "EhqowzmbYl",
+      "ref": "4.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom zagen de Nederlandse bestuurders Anton de Kom als een oproerkraaier?"
+        },
+        "modelantwoord": {
+          "text": "In Suriname zag hij hoe Surinaamse arbeiders werden uitgebuit, en hij begon een adviesbureau om hen te helpen. Daardoor zagen de bestuurders hem als oproerkraaier, en het gezin moest terug naar Nederland."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "p6Q3RT23n6",
+      "ref": "4.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat betekent uitbuiten? Geef een voorbeeld uit de les."
+        },
+        "modelantwoord": {
+          "text": "Misbruik maken van andere mensen om er zelf beter van te worden, bijvoorbeeld door mensen hard voor je te laten werken en heel weinig of niets te betalen. In Suriname werden arbeiders uitgebuit."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "vtpIxIImZt",
+      "ref": "4.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat deed Anton de Kom in de Tweede Wereldoorlog, en hoe liep dat af?"
+        },
+        "modelantwoord": {
+          "text": "Hij kwam in verzet tegen de Duitse bezetter. Hij werd door de Duitse politie opgepakt en stierf in een concentratiekamp."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "I71tsnExto",
+      "ref": "4.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom is het belangrijk dat Judith het verhaal van haar vader bleef vertellen?"
+        },
+        "modelantwoord": {
+          "text": "Er was lang weinig aandacht voor zijn verhaal. Mede dankzij haar werd haar vader jaren later alsnog erkend voor wat hij had gedaan."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "9C5VuFolOg",
+      "ref": "4.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is racisme? Waar kreeg Anton de Kom ermee te maken?"
+        },
+        "modelantwoord": {
+          "text": "Het idee dat mensen met een bepaalde huidskleur of afkomst minder waard zijn dan anderen en dat je ze daarom anders of slechter mag behandelen. Anton (zwart) trouwde met Nellie (wit), en niet iedereen accepteerde dat."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "RTJ7wtt8bZ",
+      "ref": "4.t07",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen verzet en een opstand?"
+        },
+        "modelantwoord": {
+          "text": "Verzet is in een oorlog in het geheim in opstand komen tegen de bezetter en stiekem blijven vechten voor de vrijheid. Bij een opstand komt een grote groep mensen in verzet tegen degene die de baas is, omdat ze het ergens niet mee eens zijn."
+        }
+      },
+      "tags": [
+        "les-4",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "Q1iuLDttUx",
+      "ref": "5.b01",
+      "fields": {
+        "image": {
+          "src": "media/5.b01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 792,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Opening_van_tentoonstelling_voor_huishoudelijke_apparaten,_Bestanddeelnr_911-5493.jpg"
+        },
+        "begrip": {
+          "text": "consumptiemaatschappij"
+        },
+        "betekenis": {
+          "text": "Een samenleving waarin alles draait om dingen kopen en gebruiken. Mensen worden voortdurend aangemoedigd om de nieuwste spullen te kopen, ook al hebben ze die niet echt nodig."
+        },
+        "omschrijving": {
+          "text": "Een samenleving waarin alles draait om dingen kopen en gebruiken. Mensen worden voortdurend aangemoedigd om de nieuwste spullen te kopen, ook al hebben ze die niet echt nodig."
+        }
+      },
+      "tags": [
+        "les-5",
+        "begrip"
+      ],
+      "confusable": [
+        "YXU0ez4wVt"
+      ]
+    },
+    {
+      "id": "q3wt9QEx2V",
+      "ref": "5.b02",
+      "fields": {
+        "image": {
+          "src": "media/5.b02.webp",
+          "type": "image/webp",
+          "width": 799,
+          "height": 800,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_en_modernisten_vieren_op_hun_manier_Kerstmis_in_de_Modern_Jazzclub,_Bestanddeelnr_911-9096.jpg"
+        },
+        "begrip": {
+          "text": "jongerencultuur"
+        },
+        "betekenis": {
+          "text": "Een groep jongeren met dezelfde interesses, manier van kleden en muzieksmaak. Ze hebben hun eigen regels en gebruiken. Vaak zijn die heel anders dan die van hun ouders."
+        },
+        "omschrijving": {
+          "text": "Een groep jongeren met dezelfde interesses, manier van kleden en muzieksmaak. Ze hebben hun eigen regels en gebruiken. Vaak zijn die heel anders dan die van hun ouders."
+        }
+      },
+      "tags": [
+        "les-5",
+        "begrip"
+      ],
+      "confusable": [
+        "3cIXVDG5WZ"
+      ]
+    },
+    {
+      "id": "3cIXVDG5WZ",
+      "ref": "5.b03",
+      "fields": {
+        "image": {
+          "src": "media/5.b03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 767,
+          "credit": "Jack de Nijs for Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_op_bromfietsen,_Bestanddeelnr_917-6119.jpg"
+        },
+        "begrip": {
+          "text": "nozem",
+          "accept": [
+            "nozems"
+          ]
+        },
+        "betekenis": {
+          "text": "Een bijnaam voor stoere, opstandige jongeren in de jaren 50. Zij vielen op door hun kleding en brommers, en gingen in tegen de regels van hun ouders."
+        },
+        "omschrijving": {
+          "text": "Een bijnaam voor stoere, opstandige jongeren in de jaren 50. Zij vielen op door hun kleding en brommers, en gingen in tegen de regels van hun ouders."
+        }
+      },
+      "tags": [
+        "les-5",
+        "begrip"
+      ],
+      "confusable": [
+        "q3wt9QEx2V"
+      ]
+    },
+    {
+      "id": "YXU0ez4wVt",
+      "ref": "5.b04",
+      "fields": {
+        "image": {
+          "src": "media/5.b04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 622,
+          "credit": "Harry Pot / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam-Damstad,_viering_500-jarig_bestaan_Kalverstraat_door_de_winkeliersvere,_Bestanddeelnr_904-0157.jpg"
+        },
+        "begrip": {
+          "text": "welvaart"
+        },
+        "betekenis": {
+          "text": "Als mensen in een land steeds meer geld en spullen krijgen en het daardoor beter hebben."
+        },
+        "omschrijving": {
+          "text": "Als mensen in een land steeds meer geld en spullen krijgen en het daardoor beter hebben."
+        }
+      },
+      "tags": [
+        "les-5",
+        "begrip"
+      ],
+      "confusable": [
+        "Q1iuLDttUx"
+      ]
+    },
+    {
+      "id": "oCBHX0dxka",
+      "ref": "5.f01",
+      "fields": {
+        "image": {
+          "src": "media/5.f01.webp",
+          "type": "image/webp",
+          "width": 551,
+          "height": 800,
+          "credit": "Yolandal",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:1963-06-06_Televisie_merk_Aristona,_Wilma_Lippens_bij_tv.jpg"
+        },
+        "vraag": {
+          "text": "Hoe ging het in de jaren 50 met Nederland?"
+        },
+        "antwoord": {
+          "text": "Steeds beter: er kwam meer welvaart."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "G4vfflaiLs",
+      "ref": "5.f02",
+      "fields": {
+        "image": {
+          "src": "media/5.f02.webp",
+          "type": "image/webp",
+          "width": 368,
+          "height": 276,
+          "credit": "Kryn Taconis / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Wederopbouw_Limburg_Wederopbouw_Limburg,_Bestanddeelnr_901-0963.jpg"
+        },
+        "vraag": {
+          "text": "In welke tijd waren de ouders van de jongeren uit de jaren 50 opgegroeid?"
+        },
+        "antwoord": {
+          "text": "In een tijd van oorlog en armoede."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ],
+      "confusable": [
+        "3rJ39C0ofx"
+      ]
+    },
+    {
+      "id": "7tJfAfDGE8",
+      "ref": "5.f03",
+      "fields": {
+        "image": {
+          "src": "media/5.f03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 531,
+          "credit": "Harry Pot / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Een_mistig_voorjaar_in_het_Oosterpark,_schoolklas_tijdens_wandeling,_Bestanddeelnr_911-1038.jpg"
+        },
+        "vraag": {
+          "text": "Wat vonden ouders in de jaren 50 belangrijk?"
+        },
+        "antwoord": {
+          "text": "Gehoorzaamheid en zuinig zijn."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "3rJ39C0ofx",
+      "ref": "5.f04",
+      "fields": {
+        "image": {
+          "src": "media/5.f04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 792,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Opening_van_tentoonstelling_voor_huishoudelijke_apparaten,_Bestanddeelnr_911-5493.jpg"
+        },
+        "vraag": {
+          "text": "In wat voor tijd groeiden de jongeren in de jaren 50 op?"
+        },
+        "antwoord": {
+          "text": "In een tijd van meer geld en spullen: een consumptiemaatschappij."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ],
+      "confusable": [
+        "G4vfflaiLs"
+      ]
+    },
+    {
+      "id": "bsL6EUAS8a",
+      "ref": "5.f05",
+      "fields": {
+        "image": {
+          "src": "media/5.f05.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 794,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_en_modernisten_vieren_op_hun_manier_Kerstmis_in_de_Montevideo,_Bestanddeelnr_911-9098.jpg"
+        },
+        "vraag": {
+          "text": "Wat wilden jongeren in de jaren 50?"
+        },
+        "antwoord": {
+          "text": "Meer vrijheid: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren of hun eigen geld uitgeven zoals zij wilden."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "JFRd4uanbO",
+      "ref": "5.f06",
+      "fields": {
+        "image": {
+          "src": "media/5.f06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 795,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_en_modernisten_vieren_op_hun_manier_Kerstmis_in_de_poffertjeskraam,_Bestanddeelnr_911-9107.jpg"
+        },
+        "vraag": {
+          "text": "Wat had de jongerencultuur van de jaren 50 eigen?"
+        },
+        "antwoord": {
+          "text": "Eigen kleding, muziek en regels."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "Ump5c70yza",
+      "ref": "5.f07",
+      "fields": {
+        "image": {
+          "src": "media/5.f07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "Hugo van Gelderen / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_en_modernisten_vieren_op_hun_manier_Kerstmis,_Bestanddeelnr_911-9092.jpg"
+        },
+        "vraag": {
+          "text": "Wat was de bekendste groep jongeren uit de jaren 50?"
+        },
+        "antwoord": {
+          "text": "De nozems."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "oNhm6aIpaR",
+      "ref": "5.f08",
+      "fields": {
+        "image": {
+          "src": "media/5.f08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 767,
+          "credit": "Jack de Nijs for Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_op_bromfietsen,_Bestanddeelnr_917-6119.jpg"
+        },
+        "vraag": {
+          "text": "Waardoor vielen nozems op?"
+        },
+        "antwoord": {
+          "text": "Door hun kleding en brommers."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "Wg9AnwhFWl",
+      "ref": "5.f09",
+      "fields": {
+        "image": {
+          "src": "media/5.f09.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 762,
+          "credit": "Jack de Nijs for Anefo / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nozems_verstoren_twee_minuten_stilte,_Bestanddeelnr_913-8716.jpg"
+        },
+        "vraag": {
+          "text": "Waar gingen nozems tegenin?"
+        },
+        "antwoord": {
+          "text": "Tegen de regels van hun ouders."
+        }
+      },
+      "tags": [
+        "les-5",
+        "feit"
+      ]
+    },
+    {
+      "id": "mGhgAjw5xJ",
+      "ref": "5.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom botsten ouders en jongeren in de jaren 50 met elkaar?"
+        },
+        "modelantwoord": {
+          "text": "De ouders waren opgegroeid in oorlog en armoede en vonden gehoorzaamheid en zuinig zijn belangrijk. Hun kinderen groeiden op in een tijd van meer geld en spullen (een consumptiemaatschappij) en wilden meer vrijheid: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren en hun eigen geld uitgeven."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "erB503wl7E",
+      "ref": "5.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is welvaart? Hoe ging het daarmee in de jaren 50?"
+        },
+        "modelantwoord": {
+          "text": "Als mensen in een land steeds meer geld en spullen krijgen en het daardoor beter hebben. In de jaren 50 kwam er in Nederland steeds meer welvaart."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "2LbukWe9qy",
+      "ref": "5.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is een consumptiemaatschappij?"
+        },
+        "modelantwoord": {
+          "text": "Een samenleving waarin alles draait om dingen kopen en gebruiken. Mensen worden voortdurend aangemoedigd om de nieuwste spullen te kopen, ook al hebben ze die niet echt nodig."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "DVYkGn60K8",
+      "ref": "5.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is een jongerencultuur? Hoe zag die eruit in de jaren 50?"
+        },
+        "modelantwoord": {
+          "text": "Een groep jongeren met dezelfde interesses, manier van kleden en muzieksmaak, met eigen regels en gebruiken, vaak heel anders dan die van hun ouders. In de jaren 50 ontstond een eigen jongerencultuur met eigen kleding, muziek en regels."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "T2NJQR0R7D",
+      "ref": "5.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wie waren de nozems?"
+        },
+        "modelantwoord": {
+          "text": "De bekendste groep jongeren uit de jaren 50: stoere, opstandige jongeren die opvielen door hun kleding en brommers, en die ingingen tegen de regels van hun ouders."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "BU0ZMpEWPv",
+      "ref": "5.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Noem drie dingen die jongeren in de jaren 50 zelf wilden doen of kiezen."
+        },
+        "modelantwoord": {
+          "text": "Drie van deze: uitgaan, zelf kiezen hoe ze eruitzagen, langer doorleren, hun eigen geld uitgeven zoals zij wilden."
+        }
+      },
+      "tags": [
+        "les-5",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "UPFr8ftqoG",
+      "ref": "6.b01",
+      "fields": {
+        "image": {
+          "src": "media/6.b01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "File:A TransGender-Symbol Plain3.svg: User:ParaDox – en:User:ParaDox – de:Benutzer:ParaDox derivative work Xavax",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Gender_sign_(bold).svg"
+        },
+        "begrip": {
+          "text": "gender"
+        },
+        "betekenis": {
+          "text": "Of je jezelf jongen, meisje of iets daartussenin voelt."
+        },
+        "omschrijving": {
+          "text": "Of je jezelf jongen, meisje of iets daartussenin voelt."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "0w1HHhKUdh"
+      ]
+    },
+    {
+      "id": "SoT6IusV35",
+      "ref": "6.b02",
+      "fields": {
+        "image": {
+          "src": "media/6.b02.webp",
+          "type": "image/webp",
+          "width": 600,
+          "height": 800,
+          "credit": "Tadeáš Bednarz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_Pride_Canal_Parade_2019_13.jpg"
+        },
+        "begrip": {
+          "text": "Gay Pride",
+          "accept": [
+            "gay pride"
+          ]
+        },
+        "betekenis": {
+          "text": "Een groot feest en optocht waarbij mensen laten zien dat ze trots zijn op wie ze zijn en op wie ze verliefd worden."
+        },
+        "omschrijving": {
+          "text": "Een groot feest en optocht waarbij mensen laten zien dat ze trots zijn op wie ze zijn en op wie ze verliefd worden."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ]
+    },
+    {
+      "id": "544XfTn3YL",
+      "ref": "6.b03",
+      "fields": {
+        "image": {
+          "src": "media/6.b03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "Fibonacci",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_sign.svg"
+        },
+        "begrip": {
+          "text": "heteroseksueel"
+        },
+        "betekenis": {
+          "text": "Als je een seksuele voorkeur hebt voor mensen van het andere geslacht."
+        },
+        "omschrijving": {
+          "text": "Als je een seksuele voorkeur hebt voor mensen van het andere geslacht."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "UrDoY6yrWQ"
+      ]
+    },
+    {
+      "id": "0w1HHhKUdh",
+      "ref": "6.b04",
+      "fields": {
+        "image": {
+          "src": "media/6.b04.webp",
+          "type": "image/webp",
+          "width": 525,
+          "height": 800,
+          "credit": "Geoff Charles",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Newborn_babies_at_St_David%27s_Hospital,_Bangor_(1543068).jpg"
+        },
+        "begrip": {
+          "text": "geslacht"
+        },
+        "betekenis": {
+          "text": "De lichamelijke kenmerken waarmee je geboren wordt; het geeft aan of je bij je geboorte een jongen of een meisje bent."
+        },
+        "omschrijving": {
+          "text": "De lichamelijke kenmerken waarmee je geboren wordt; het geeft aan of je bij je geboorte een jongen of een meisje bent."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "UPFr8ftqoG"
+      ]
+    },
+    {
+      "id": "dEVT68fkHE",
+      "ref": "6.b05",
+      "fields": {
+        "image": {
+          "src": "media/6.b05.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "Alf van Beem",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_Gay_Pride_2013_boat_no21_COCNederland_pridefonds_pic1.JPG"
+        },
+        "begrip": {
+          "text": "homo-emancipatie",
+          "accept": [
+            "homoemancipatie"
+          ]
+        },
+        "betekenis": {
+          "text": "Wanneer homoseksuele mensen strijden om dezelfde rechten te krijgen als anderen en om geaccepteerd te worden."
+        },
+        "omschrijving": {
+          "text": "Wanneer homoseksuele mensen strijden om dezelfde rechten te krijgen als anderen en om geaccepteerd te worden."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "CZ9AF0IfrS"
+      ]
+    },
+    {
+      "id": "UrDoY6yrWQ",
+      "ref": "6.b06",
+      "fields": {
+        "image": {
+          "src": "media/6.b06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "Kwamikagami",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Double_Mars_symbol.svg"
+        },
+        "begrip": {
+          "text": "homoseksueel"
+        },
+        "betekenis": {
+          "text": "Als je een seksuele voorkeur hebt voor mensen van hetzelfde geslacht."
+        },
+        "omschrijving": {
+          "text": "Als je een seksuele voorkeur hebt voor mensen van hetzelfde geslacht."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "544XfTn3YL"
+      ]
+    },
+    {
+      "id": "nA0A4MZQ2H",
+      "ref": "6.b07",
+      "fields": {
+        "image": {
+          "src": "media/6.b07.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 576,
+          "credit": "Mustleib (talk) Own work based on: LGBTQ+ rainbow flag Quasar \"Progress\" variant.svg by Paul2520",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Rainbow_Flag_Progress_Pride_Flag.svg"
+        },
+        "begrip": {
+          "text": "LHBTIQ+",
+          "accept": [
+            "LHBTIQ",
+            "lhbtiq+",
+            "lhbtiq"
+          ]
+        },
+        "betekenis": {
+          "text": "Letters die staan voor verschillende manieren waarop mensen liefhebben, zich voelen of eruitzien."
+        },
+        "omschrijving": {
+          "text": "Letters die staan voor verschillende manieren waarop mensen liefhebben, zich voelen of eruitzien."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ]
+    },
+    {
+      "id": "lsZTWrTCfd",
+      "ref": "6.b08",
+      "fields": {
+        "image": {
+          "src": "media/6.b08.webp",
+          "type": "image/webp",
+          "width": 685,
+          "height": 800,
+          "credit": "Netanel Azulay",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pride_family_in_the_Berlin_pride_parade_2023.jpg"
+        },
+        "begrip": {
+          "text": "regenbooggezin",
+          "accept": [
+            "regenbooggezinnen"
+          ]
+        },
+        "betekenis": {
+          "text": "Een gezin dat er anders uitziet dan een gezin met een vader en een moeder en kinderen, bijvoorbeeld een gezin met twee vaders of twee moeders en kinderen."
+        },
+        "omschrijving": {
+          "text": "Een gezin dat er anders uitziet dan een gezin met een vader en een moeder en kinderen, bijvoorbeeld een gezin met twee vaders of twee moeders en kinderen."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ]
+    },
+    {
+      "id": "CZ9AF0IfrS",
+      "ref": "6.b09",
+      "fields": {
+        "image": {
+          "src": "media/6.b09.webp",
+          "type": "image/webp",
+          "width": 493,
+          "height": 282,
+          "credit": "BoBink",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Homomonument-overview2.jpg"
+        },
+        "begrip": {
+          "text": "roze beweging"
+        },
+        "betekenis": {
+          "text": "Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijdt de roze beweging ook voor LHBTIQ+-rechten."
+        },
+        "omschrijving": {
+          "text": "Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijden ze ook voor LHBTIQ+-rechten."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ],
+      "confusable": [
+        "dEVT68fkHE"
+      ]
+    },
+    {
+      "id": "cNr1tPDHJy",
+      "ref": "6.b10",
+      "fields": {
+        "image": {
+          "src": "media/6.b10.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "Sarang",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Stop0.svg"
+        },
+        "begrip": {
+          "text": "taboe"
+        },
+        "betekenis": {
+          "text": "Iets waarvan mensen vinden dat je het niet mag doen of niet mag gebruiken, of dat je er niet over mag praten, omdat het als ongepast of gevoelig wordt gezien."
+        },
+        "omschrijving": {
+          "text": "Iets waarvan mensen vinden dat je het niet mag doen of niet mag gebruiken, of dat je er niet over mag praten, omdat het als ongepast of gevoelig wordt gezien."
+        }
+      },
+      "tags": [
+        "les-6",
+        "begrip"
+      ]
+    },
+    {
+      "id": "Z7WFl47eQd",
+      "ref": "6.f01",
+      "fields": {
+        "image": {
+          "src": "media/6.f01.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 512,
+          "credit": "Kristina Flour tinaflour",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Secret_(Unsplash).jpg"
+        },
+        "vraag": {
+          "text": "Hoe werd er vroeger over homoseksualiteit gedacht?"
+        },
+        "antwoord": {
+          "text": "Het was een taboe: mensen die zich aangetrokken voelden tot iemand van hetzelfde geslacht durfden dat vaak niet hardop te zeggen."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "k3FUK4g34j",
+      "ref": "6.f02",
+      "fields": {
+        "image": {
+          "src": "media/6.f02.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 533,
+          "credit": "Rob Croes / Anefo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:(Scheidend)_COC-voorzitter_N_Engelschman_(l)_krijgt_van_minister_Brinkman_Konin,_Bestanddeelnr_933-8334.jpg"
+        },
+        "vraag": {
+          "text": "Vanaf wanneer kwam de roze beweging op?"
+        },
+        "antwoord": {
+          "text": "Vanaf de jaren 70."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "TzIqbSU1OH",
+      "ref": "6.f03",
+      "fields": {
+        "image": {
+          "src": "media/6.f03.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 600,
+          "credit": "OSeveno",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pride_Walk_The_Hague_2017_-_photo_06.jpg"
+        },
+        "vraag": {
+          "text": "Waarvoor streden de mensen van de roze beweging?"
+        },
+        "antwoord": {
+          "text": "Voor homo-emancipatie en gelijke rechten voor homoseksuele mensen."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "MNoJ7YOUGL",
+      "ref": "6.f04",
+      "fields": {
+        "image": {
+          "src": "media/6.f04.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "The realm government of the Kingdom of the Netherlands (government logo). Daniel Quasar (Progress Pride flag). Gilbert Baker (original rainbow flag).",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rijksoverheid_Progress_Pride_flag_(2_June_2022).jpg"
+        },
+        "vraag": {
+          "text": "Wat veranderde er door de strijd van de roze beweging?"
+        },
+        "antwoord": {
+          "text": "Er kwamen nieuwe wetten, en steeds meer mensen durfden zichzelf te zijn."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "IRzSfH9oLJ",
+      "ref": "6.f05",
+      "fields": {
+        "image": {
+          "src": "media/6.f05.webp",
+          "type": "image/webp",
+          "width": 600,
+          "height": 800,
+          "credit": "Tadeáš Bednarz",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_Pride_Canal_Parade_2019_13.jpg"
+        },
+        "vraag": {
+          "text": "Waar wordt elk jaar gevierd dat mensen zichzelf durven te zijn?"
+        },
+        "antwoord": {
+          "text": "Tijdens de jaarlijkse Gay Pride."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "fBhYWVendG",
+      "ref": "6.f06",
+      "fields": {
+        "image": {
+          "src": "media/6.f06.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 538,
+          "credit": "Jeffpw",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Weddinginholland.jpg"
+        },
+        "vraag": {
+          "text": "Wat was een wereldprimeur in de rechten van homoseksuele mensen?"
+        },
+        "antwoord": {
+          "text": "Het eerste homohuwelijk ter wereld."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "Wo4vtGZDXt",
+      "ref": "6.f07",
+      "fields": {
+        "image": {
+          "src": "media/6.f07.webp",
+          "type": "image/webp",
+          "width": 685,
+          "height": 800,
+          "credit": "Netanel Azulay",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pride_family_in_the_Berlin_pride_parade_2023.jpg"
+        },
+        "vraag": {
+          "text": "Noem een voorbeeld van een regenbooggezin."
+        },
+        "antwoord": {
+          "text": "Een gezin met twee vaders of twee moeders."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "xDeZIA2F6l",
+      "ref": "6.f08",
+      "fields": {
+        "image": {
+          "src": "media/6.f08.webp",
+          "type": "image/webp",
+          "width": 800,
+          "height": 800,
+          "credit": "File:A TransGender-Symbol Plain3.svg: User:ParaDox – en:User:ParaDox – de:Benutzer:ParaDox derivative work Xavax",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Gender_sign_(bold).svg"
+        },
+        "vraag": {
+          "text": "Waarover wordt er tegenwoordig meer gesproken?"
+        },
+        "antwoord": {
+          "text": "Over gender: of je jezelf jongen, meisje of iets daartussenin voelt."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "fxDpZCP4ry",
+      "ref": "6.f09",
+      "fields": {
+        "image": {
+          "src": "media/6.f09.webp",
+          "type": "image/webp",
+          "width": 604,
+          "height": 800,
+          "credit": "Gemeente Amsterdam (uitgever)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Trouwboekje_van_Frank_en_Peter_Wittebrood,_objectnr_310.jpg"
+        },
+        "vraag": {
+          "text": "Waardoor zijn er nu veel meer verschillende soorten gezinnen dan vroeger?"
+        },
+        "antwoord": {
+          "text": "Doordat de rechten van homoseksuele mensen zijn veranderd: van een taboe tot het eerste homohuwelijk ter wereld."
+        }
+      },
+      "tags": [
+        "les-6",
+        "feit"
+      ]
+    },
+    {
+      "id": "RHCSyc1a2j",
+      "ref": "6.t01",
+      "fields": {
+        "toetsvraag": {
+          "text": "Hoe zijn de rechten van homoseksuele mensen veranderd?"
+        },
+        "modelantwoord": {
+          "text": "Vroeger was homoseksualiteit een taboe. Vanaf de jaren 70 streed de roze beweging voor homo-emancipatie en gelijke rechten. Er kwamen nieuwe wetten, steeds meer mensen durfden zichzelf te zijn, en er kwam het eerste homohuwelijk ter wereld."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "S1S5FsxB3B",
+      "ref": "6.t02",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen gender en geslacht?"
+        },
+        "modelantwoord": {
+          "text": "Geslacht zijn de lichamelijke kenmerken waarmee je geboren wordt: of je bij je geboorte een jongen of een meisje bent. Gender is of je jezelf jongen, meisje of iets daartussenin voelt."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "pSjunm2Idt",
+      "ref": "6.t03",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is het verschil tussen homoseksueel en heteroseksueel?"
+        },
+        "modelantwoord": {
+          "text": "Homoseksueel: je hebt een seksuele voorkeur voor mensen van hetzelfde geslacht. Heteroseksueel: je hebt een seksuele voorkeur voor mensen van het andere geslacht."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "WqfsEtqjsT",
+      "ref": "6.t04",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is de roze beweging, en waarvoor strijdt die tegenwoordig?"
+        },
+        "modelantwoord": {
+          "text": "Alle mensen en organisaties die samen streden voor gelijke rechten voor homoseksuele mensen. Tegenwoordig strijdt de roze beweging ook voor LHBTIQ+-rechten."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "bzBBjIK3ly",
+      "ref": "6.t05",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat is een regenbooggezin?"
+        },
+        "modelantwoord": {
+          "text": "Een gezin dat er anders uitziet dan een gezin met een vader en een moeder en kinderen, bijvoorbeeld een gezin met twee vaders of twee moeders en kinderen."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "NunnSfi6k7",
+      "ref": "6.t06",
+      "fields": {
+        "toetsvraag": {
+          "text": "Waarom zijn er nu meer verschillende soorten gezinnen dan vroeger?"
+        },
+        "modelantwoord": {
+          "text": "Doordat de rechten van homoseksuele mensen zijn veranderd: van een taboe naar nieuwe wetten en het eerste homohuwelijk ter wereld. Zo zijn er nu bijvoorbeeld regenbooggezinnen met twee vaders of twee moeders."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    },
+    {
+      "id": "8xWM6RYiPG",
+      "ref": "6.t07",
+      "fields": {
+        "toetsvraag": {
+          "text": "Wat betekent het als iets een taboe is? Geef een voorbeeld uit de les."
+        },
+        "modelantwoord": {
+          "text": "Iets waarvan mensen vinden dat je het niet mag doen of gebruiken, of dat je er niet over mag praten, omdat het als ongepast of gevoelig wordt gezien. Vroeger was homoseksualiteit een taboe."
+        }
+      },
+      "tags": [
+        "les-6",
+        "toetsvraag"
+      ]
+    }
+  ],
+  "cover": "media/2.f01.webp"
+}

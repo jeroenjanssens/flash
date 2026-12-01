@@ -28,8 +28,8 @@
   } = $props()
 
   const image = $derived(imageField(loaded.deck))
-  const main = $derived(mainTextField(loaded.deck))
-  const translation = $derived(translationField(loaded.deck))
+  const main = $derived(mainTextField(loaded.deck, card))
+  const translation = $derived(translationField(loaded.deck, card))
   let word = $state<FieldView>()
 
   onMount(() => {

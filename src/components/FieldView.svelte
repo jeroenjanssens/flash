@@ -39,6 +39,8 @@
   const syllables = $derived(
     groups && isText(value) ? parseSyllables(value.syllables, value.text) : undefined,
   )
+  /** Long texts (a meaning, an answer in a sentence) get a smaller font, so they fit. */
+  const length = $derived(isText(value) ? value.text.length : 0)
   let button = $state<AudioButton>()
 
   export function play() {
@@ -59,7 +61,12 @@
       draggable="false"
     />
   {:else if isText(value)}
-    <div class="text {size}">
+    <div
+      class="text {size}"
+      class:long={length > 20}
+      class:longer={length > 60}
+      class:longest={length > 140}
+    >
       {#if soundBlocks || syllables}
         <Blocks blocks={soundBlocks} groups={syllables} lang={langOf(loaded.deck, field, value)} />
       {:else}
@@ -118,5 +125,37 @@
   }
   .text.small :global(.word) {
     font-size: 1.1rem;
+  }
+  .text.long :global(.word) {
+    text-wrap: balance;
+  }
+  .text.big.long :global(.word) {
+    font-size: clamp(1.6rem, 5.5vw, 2.4rem);
+    line-height: 1.15;
+  }
+  .text.big.longer :global(.word) {
+    font-size: clamp(1.25rem, 3.8vw, 1.6rem);
+    line-height: 1.35;
+    font-weight: 600;
+    text-wrap: pretty;
+  }
+  .text.big.longest :global(.word) {
+    font-size: clamp(1.05rem, 3vw, 1.3rem);
+    line-height: 1.4;
+  }
+  .text.medium.longer :global(.word) {
+    font-size: 1.15rem;
+    line-height: 1.3;
+    font-weight: 600;
+    text-wrap: pretty;
+  }
+  .text.medium.longest :global(.word) {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  .text.small.longest :global(.word) {
+    font-size: 0.95rem;
+    line-height: 1.35;
+    font-weight: 600;
   }
 </style>

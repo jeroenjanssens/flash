@@ -56,7 +56,7 @@ async function finishSession(page: Page) {
 
 test('a first visit creates a profile and shows the decks', async ({ page }) => {
   await createProfile(page)
-  await expect(page.getByText('Er wachten 40 kaarten op je.')).toBeVisible()
+  await expect(page.getByText('Er wachten 50 kaarten op je.')).toBeVisible()
   await expect(page.getByRole('link', { name: /Stepping Stones Jr\. Thema 1/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /Kleuren/ })).toBeVisible()
 })
@@ -481,4 +481,13 @@ test("a big deck's pronunciation is kept once played, not downloaded up front", 
     .toBe(true)
   await page.evaluate((u) => fetch(u).then((r) => r.arrayBuffer()), clip)
   await expect.poll(() => cached(clip)).toBe(true)
+})
+
+test('the overview shows every card with its front and back', async ({ page }) => {
+  await createProfile(page)
+  await page.getByRole('link', { name: /Kleuren/ }).click()
+  await page.getByRole('link', { name: /Overzicht/ }).click()
+  await expect(page.locator('.row-card')).toHaveCount(11)
+  await expect(page.locator('.row-card').first().locator('.face')).toHaveCount(2)
+  await expect(page.locator('.row-card').first().locator('.face.back')).toBeVisible()
 })

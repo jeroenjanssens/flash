@@ -130,6 +130,14 @@ export const nl = {
   'practice.listenText': 'Luister naar het woord en kies het goede antwoord.',
   'practice.flip': 'Omdraaien',
   'practice.flipText': 'Net als papieren kaartjes: kijk, draai om, en zeg of je het wist.',
+  'practice.overview': 'Overzicht',
+  'practice.overviewShort': 'Alle kaarten in een tabel: voorkant en achterkant naast elkaar.',
+  'practice.overviewText':
+    'Alle kaarten op een rij: links de voorkant, rechts de achterkant, net zo groot als bij Omdraaien. Kaarten die niet passen krijgen een rode rand.',
+  'overview.front': 'Voorkant',
+  'overview.back': 'Achterkant',
+  'overview.tooBig': 'Past niet',
+  'overview.onlyTooBig': 'Alleen wat niet past ({count})',
   'practice.start': 'Start met {count|1 kaart|{count} kaarten}',
   'practice.noSchedule':
     'Oefenen is extra: het verandert niet wanneer kaarten terugkomen bij "Leren".',

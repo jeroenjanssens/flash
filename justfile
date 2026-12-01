@@ -66,6 +66,10 @@ new-deck extracted out *args:
 staal-deck *decks:
     uv run scripts/make_staal_deck.py {{decks}}
 
+# Rebuild the built-in Blink Wereld Familieverhalen deck (downloads new pictures from Wikimedia Commons)
+blink-deck:
+    uv run scripts/make_blink_deck.py
+
 # Rebuild the built-in Colours deck
 demo-deck:
     uv run scripts/make_demo_deck.py

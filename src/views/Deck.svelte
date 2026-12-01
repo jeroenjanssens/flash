@@ -60,6 +60,12 @@
       { path: 'flip', icon: 'flip', title: 'practice.flip', text: 'practice.flipText' },
       { path: 'sprint', icon: 'stopwatch', title: 'sprint.title', text: 'sprint.text' },
       { path: 'race', icon: 'flag', title: 'race.title', text: 'race.text' },
+      {
+        path: 'overview',
+        icon: 'table',
+        title: 'practice.overview',
+        text: 'practice.overviewShort',
+      },
     ].filter(Boolean) as { path: string; icon: IconName; title: MessageKey; text: MessageKey }[],
   )
 </script>

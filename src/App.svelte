@@ -10,6 +10,7 @@
   import DeckPage from './views/Deck.svelte'
   import DeckSettings from './views/DeckSettings.svelte'
   import Flip from './views/Flip.svelte'
+  import Overview from './views/Overview.svelte'
   import Home from './views/Home.svelte'
   import Learn from './views/Learn.svelte'
   import Pair from './views/Pair.svelte'
@@ -80,6 +81,8 @@
       {/key}
     {:else if sub === 'flip'}
       <Flip {loaded} />
+    {:else if sub === 'overview'}
+      <Overview {loaded} />
     {:else if sub === 'sprint'}
       <Sprint {loaded} />
     {:else if sub === 'race'}

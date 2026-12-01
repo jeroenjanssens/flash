@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { deckTags, tagName } from '../../src/lib/deck/items'
+import { deckTags, mainTextField, tagName, translationField } from '../../src/lib/deck/items'
 import type { Card, Deck } from '../../src/lib/deck/types'
 import { chooseOptions } from '../../src/lib/study/options'
 import { testDeck } from '../fixtures/deck'
@@ -73,5 +73,36 @@ describe('categories', () => {
     ])
     expect(tagName(deck, 'hakwoord', 'nl')).toBe('1 · Hakwoord')
     expect(tagName(deck, 'plankwoord', 'nl')).toBe('#plankwoord')
+  })
+})
+
+describe('main text field', () => {
+  /** A deck with two kinds of cards, each with its own fields (begrippen and facts). */
+  const mixed = (): Deck => ({
+    ...testDeck(),
+    fields: [
+      { id: 'begrip', type: 'text', lang: 'nl-NL', optional: true },
+      { id: 'betekenis', type: 'text', lang: 'nl-NL', optional: true },
+      { id: 'vraag', type: 'text', lang: 'nl-NL', optional: true },
+      { id: 'antwoord', type: 'text', lang: 'nl-NL', optional: true },
+    ],
+    cards: [
+      { id: 'b', fields: { begrip: { text: 'kolonie' }, betekenis: { text: 'Een gebied …' } } },
+      { id: 'f', fields: { vraag: { text: 'Wanneer?' }, antwoord: { text: '1863' } } },
+    ],
+  })
+  it('is the first text field of the deck without a card', () => {
+    expect(mainTextField(mixed())).toBe('begrip')
+    expect(translationField(mixed())).toBe('betekenis')
+  })
+  it('is the first text field the card has', () => {
+    const deck = mixed()
+    expect(mainTextField(deck, deck.cards[1])).toBe('vraag')
+    expect(translationField(deck, deck.cards[1])).toBe('antwoord')
+    expect(mainTextField(deck, deck.cards[0])).toBe('begrip')
+  })
+  it('prefers a spoken field', () => {
+    const deck = testDeck()
+    expect(mainTextField(deck, deck.cards[0])).toBe(mainTextField(deck))
   })
 })

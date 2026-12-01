@@ -42,7 +42,7 @@
       <div class="list">
         {#each mistakes as m (m.loaded.deck.id + m.card.id)}
           {@const img = imageField(m.loaded.deck)}
-          {@const word = mainTextField(m.loaded.deck)}
+          {@const word = mainTextField(m.loaded.deck, m.card)}
           <div class="mistake panel">
             {#if img && m.card.fields[img]}<FieldView
                 loaded={m.loaded}
