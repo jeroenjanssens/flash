@@ -4,7 +4,7 @@
   import ProfileForm from '../components/ProfileForm.svelte'
   import Segmented from '../components/Segmented.svelte'
   import type { AnswerStyle, Settings, Theme, VoiceSetting } from '../lib/storage/schema'
-  import { currentProfile, save, updateProfile, updateSettings } from '../state/app.svelte'
+  import { audio, currentProfile, save, updateProfile, updateSettings } from '../state/app.svelte'
   import { t } from '../state/i18n.svelte'
   import { href } from '../state/router.svelte'
   import { toast } from '../state/ui.svelte'
@@ -30,6 +30,23 @@
   const dailyGoal = bind('dailyGoal')
   const newPerDay = bind('newPerDay')
   const sessionSize = bind('sessionSize')
+
+  /** The volumes of spoken words and sound effects; letting go of a slider plays a sample. */
+  const volumes = [
+    {
+      key: 'speechVolume',
+      label: 'settings.speechVolume',
+      sample: () =>
+        void audio.speak(t('settings.speechSample'), s.language === 'en' ? 'en-GB' : 'nl-NL'),
+    },
+    { key: 'sfxVolume', label: 'settings.sfxVolume', sample: () => audio.sfx('correct') },
+  ] as const
+
+  function setVolume(key: 'speechVolume' | 'sfxVolume', volume: number) {
+    updateSettings(
+      key === 'sfxVolume' ? { sfxVolume: volume, sounds: volume > 0 } : { speechVolume: volume },
+    )
+  }
 </script>
 
 <main class="page narrow">
@@ -99,14 +116,24 @@
           onchange={(e) => updateSettings({ autoplay: e.currentTarget.checked })}
         />
       </label>
-      <label class="switch">
-        <span>{t('settings.sounds')}</span>
-        <input
-          type="checkbox"
-          checked={s.sounds}
-          onchange={(e) => updateSettings({ sounds: e.currentTarget.checked })}
-        />
-      </label>
+      {#each volumes as v (v.key)}
+        <label class="volume">
+          <span>{t(v.label)}</span>
+          <span class="slider">
+            <Icon name="speaker" size={20} />
+            <input
+              type="range"
+              min="0"
+              max="100"
+              step="5"
+              value={Math.round(s[v.key] * 100)}
+              oninput={(e) => setVolume(v.key, Number(e.currentTarget.value) / 100)}
+              onchange={() => v.sample()}
+            />
+            <output>{s[v.key] === 0 ? t('settings.off') : `${Math.round(s[v.key] * 100)}%`}</output>
+          </span>
+        </label>
+      {/each}
     </section>
 
     <section class="panel stack">
@@ -144,5 +171,26 @@
     display: grid;
     gap: 8px;
     font-weight: 700;
+  }
+  .volume {
+    display: grid;
+    gap: 4px;
+    font-weight: 700;
+  }
+  .slider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--ink-2);
+  }
+  .slider input {
+    flex: 1;
+    accent-color: var(--accent);
+    min-height: 44px;
+  }
+  .slider output {
+    min-width: 4ch;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
   }
 </style>

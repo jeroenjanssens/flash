@@ -68,6 +68,11 @@ export function sanitizeSettings(raw: Record<string, unknown>): Settings {
   pick('voice', oneOf('female', 'male', 'random'))
   pick('autoplay', (v) => typeof v === 'boolean')
   pick('sounds', (v) => typeof v === 'boolean')
+  pick('speechVolume', between(0, 1))
+  pick('sfxVolume', between(0, 1))
+  // Saved before there were volumes: sound effects that were switched off stay off.
+  if (raw.sfxVolume === undefined && raw.sounds === false) s.sfxVolume = 0
+  s.sounds = s.sfxVolume > 0
   pick('theme', oneOf('system', 'light', 'dark'))
   pick('dailyGoal', between(5, 500))
   pick('newPerDay', between(0, 100))

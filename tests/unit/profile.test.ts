@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { mergeFamily } from '../../src/lib/storage/gist'
-import { migrateProfiles } from '../../src/lib/storage/persistence'
+import { migrateProfiles, sanitizeSettings } from '../../src/lib/storage/persistence'
 import {
   addProfile,
   profileFile,
@@ -91,5 +91,20 @@ describe('removing a profile', () => {
     )
     expect(merged.profiles[0].name).toBe('')
     expect(merged.saves.f1).toBeUndefined()
+  })
+})
+
+describe('sound settings', () => {
+  it('turns the old sound effects switch into a volume', () => {
+    expect(sanitizeSettings({ sounds: false }).sfxVolume).toBe(0)
+    expect(sanitizeSettings({ sounds: true }).sfxVolume).toBe(1)
+    expect(sanitizeSettings({}).speechVolume).toBe(1)
+  })
+  it('keeps volumes between 0 and 1, and the switch in step', () => {
+    const s = sanitizeSettings({ sounds: true, sfxVolume: 0, speechVolume: 0.4 })
+    expect(s.sfxVolume).toBe(0)
+    expect(s.sounds).toBe(false)
+    expect(s.speechVolume).toBe(0.4)
+    expect(sanitizeSettings({ speechVolume: 7 }).speechVolume).toBe(1)
   })
 })

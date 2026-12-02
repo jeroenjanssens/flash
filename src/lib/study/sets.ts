@@ -4,10 +4,11 @@ import type { ProfileSave } from '../storage/schema'
 import { cardLevel } from './stats'
 
 /**
- * Which cards to practise: all, the ones seen so far, the ones seen but not mastered yet, one or
+ * Which cards to practise: all, the ones seen so far, the ones not seen yet, the ones seen but not
+ * mastered yet, one or
  * more tags (`tag:hakwoord+zingwoord`: cards with any of them), or a given list.
  */
-export type CardSet = 'all' | 'seen' | 'learning' | `tag:${string}` | 'list'
+export type CardSet = 'all' | 'seen' | 'unseen' | 'learning' | `tag:${string}` | 'list'
 
 /** The tags of a tag set (none for other sets). */
 export function setTags(set: CardSet): string[] {
@@ -28,7 +29,7 @@ export function toggleTag(deck: Deck, set: CardSet, tag: string): CardSet {
 }
 
 export function setOptions(deck: Deck): CardSet[] {
-  return ['all', 'seen', 'learning', ...deckTags(deck).map((t) => `tag:${t}` as const)]
+  return ['all', 'seen', 'unseen', 'learning', ...deckTags(deck).map((t) => `tag:${t}` as const)]
 }
 
 /** Sets whose cards don't change as you learn: only those keep best scores. */
@@ -57,12 +58,14 @@ export function cardsInSet(
 ): Card[] {
   const progress = save.decks[deck.id]
   const templates = activeTemplates(deck, progress?.templates)
-  const seen = set === 'seen' || set === 'learning' ? seenCards(deck, save) : undefined
+  const seen =
+    set === 'seen' || set === 'unseen' || set === 'learning' ? seenCards(deck, save) : undefined
   return deck.cards.filter((card) => {
     if (!applies(template, card)) return false
     if (set === 'all') return true
     if (set === 'list') return list.includes(card.id)
     if (set === 'seen') return seen!.has(card.id)
+    if (set === 'unseen') return !seen!.has(card.id)
     if (set === 'learning')
       return seen!.has(card.id) && cardLevel(card, templates, progress) !== 'mastered'
     const tags = setTags(set)

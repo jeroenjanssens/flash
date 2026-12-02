@@ -55,6 +55,14 @@ describe('card sets', () => {
     )
   })
 
+  it('not seen yet: the cards that were never answered', () => {
+    expect(ids(cardsInSet(deck, tpl, 'unseen', save())).sort()).toEqual(
+      ids(cardsInSet(deck, tpl, 'all', save()))
+        .filter((id) => !['cup', 'fork', 'knife'].includes(id))
+        .sort(),
+    )
+  })
+
   it('still learning leaves out cards that were never seen, and mastered ones', () => {
     const learning = ids(cardsInSet(deck, tpl, 'learning', save()))
     expect(learning).toContain('fork')
@@ -70,8 +78,8 @@ describe('card sets', () => {
   })
 
   it('keeps records only for sets that stay the same', () => {
-    const sets: CardSet[] = ['all', 'tag:kitchen', 'seen', 'learning', 'list']
-    expect(sets.map(isFixedSet)).toEqual([true, true, false, false, false])
+    const sets: CardSet[] = ['all', 'tag:kitchen', 'seen', 'unseen', 'learning', 'list']
+    expect(sets.map(isFixedSet)).toEqual([true, true, false, false, false, false])
   })
 })
 

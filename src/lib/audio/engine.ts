@@ -23,7 +23,55 @@ export class AudioEngine {
   private buffers = new Map<string, Promise<AudioBuffer | undefined>>()
   private playing: AudioBufferSourceNode | undefined
   private lastFlip = -1
-  sounds = true
+  /** The context may be dead (the app was in the background): make a new one on the next tap. */
+  private stale = false
+  /** Volumes from 0 (off) to 1 for spoken words and for sound effects, each on its own gain. */
+  private volumes = { speech: 1, sfx: 1 }
+  private gains: { speech: GainNode; sfx: GainNode } | undefined
+
+  /** Set a volume (0–1). Loudness is heard about logarithmically, so the gain is the square. */
+  setVolume(kind: 'speech' | 'sfx', volume: number): void {
+    this.volumes[kind] = Math.min(1, Math.max(0, volume))
+    if (this.gains) this.gains[kind].gain.value = this.volumes[kind] ** 2
+  }
+
+  volume(kind: 'speech' | 'sfx'): number {
+    return this.volumes[kind]
+  }
+
+  /** Where spoken words or sound effects go: through their gain to the speakers. */
+  private output(kind: 'speech' | 'sfx'): AudioNode | undefined {
+    if (!this.ctx) return undefined
+    if (!this.gains) {
+      const make = (k: 'speech' | 'sfx') => {
+        const g = this.ctx!.createGain()
+        g.gain.value = this.volumes[k] ** 2
+        g.connect(this.ctx!.destination)
+        return g
+      }
+      this.gains = { speech: make('speech'), sfx: make('sfx') }
+    }
+    return this.gains[kind]
+  }
+
+  /**
+   * The app went to the background (or the device to sleep). WebKit interrupts the audio context
+   * then, and afterwards it sometimes can't be resumed, or says it runs but stays silent. So start
+   * afresh: a new context on the next tap.
+   */
+  background(): void {
+    this.stop()
+    if (this.ctx) this.stale = true
+  }
+
+  private reset(): void {
+    const old = this.ctx
+    this.ctx = undefined
+    this.gains = undefined
+    this.buffers.clear()
+    this.stale = false
+    void old?.close().catch(() => {})
+  }
 
   /** Create or resume the audio context. Call on every user gesture (autoplay policies). */
   unlock(): void {
@@ -34,12 +82,18 @@ export class AudioEngine {
     } catch {
       // Not supported.
     }
+    if (this.ctx && (this.stale || (this.ctx.state as string) === 'closed')) this.reset()
     if (!this.ctx) {
       const Ctx =
         window.AudioContext ??
         (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
       if (!Ctx) return
-      this.ctx = new Ctx()
+      const ctx = new Ctx()
+      this.ctx = ctx
+      // A phone call, Siri or another app can interrupt it too (WebKit: 'interrupted').
+      ctx.onstatechange = () => {
+        if (this.ctx === ctx && (ctx.state as string) === 'interrupted') this.stale = true
+      }
       // Decode the flips now, so the first one plays without a delay.
       for (const url of FLIPS) void this.load(url)
     }
@@ -67,7 +121,8 @@ export class AudioEngine {
           if (!res.ok) return undefined
           const data = await res.arrayBuffer()
           this.unlock()
-          return await this.ctx!.decodeAudioData(data)
+          if (!this.ctx) return undefined
+          return await this.ctx.decodeAudioData(data)
         } catch {
           this.buffers.delete(url)
           return undefined
@@ -97,11 +152,21 @@ export class AudioEngine {
   async play(url: string): Promise<boolean> {
     this.unlock()
     const buffer = await this.load(url)
-    if (!buffer || !this.ctx) return false
+    const ctx = this.ctx
+    if (!buffer || !ctx) return false
+    // A context that doesn't run would never finish the clip.
+    if (ctx.state !== 'running') {
+      await Promise.race([ctx.resume().catch(() => {}), new Promise((r) => setTimeout(r, 400))])
+      if (this.ctx !== ctx) return false
+      if ((ctx.state as string) !== 'running') {
+        this.stale = true
+        return false
+      }
+    }
     this.stop()
-    const source = this.ctx.createBufferSource()
+    const source = ctx.createBufferSource()
     source.buffer = buffer
-    source.connect(this.ctx.destination)
+    source.connect(this.output('speech')!)
     this.playing = source
     return new Promise((resolve) => {
       source.onended = () => resolve(true)
@@ -128,6 +193,7 @@ export class AudioEngine {
     const u = new SpeechSynthesisUtterance(text)
     u.lang = lang
     u.rate = 0.9
+    u.volume = this.volumes.speech ** 2
     const voice = byGender[0] ?? pool[0]
     if (voice) u.voice = voice
     return new Promise((resolve) => {
@@ -139,10 +205,11 @@ export class AudioEngine {
 
   /** A short sound effect. */
   sfx(name: Sfx): void {
-    if (!this.sounds) return
+    if (this.volumes.sfx === 0) return
     this.unlock()
     const ctx = this.ctx
     if (!ctx || ctx.state !== 'running') return
+    const out = this.output('sfx')!
     const t = ctx.currentTime + 0.01
     const tone = (
       freq: number,
@@ -158,7 +225,7 @@ export class AudioEngine {
       g.gain.setValueAtTime(0, t + start)
       g.gain.linearRampToValueAtTime(gain, t + start + 0.012)
       g.gain.exponentialRampToValueAtTime(0.0001, t + start + length)
-      osc.connect(g).connect(ctx.destination)
+      osc.connect(g).connect(out)
       osc.start(t + start)
       osc.stop(t + start + length + 0.02)
     }
@@ -185,7 +252,7 @@ export class AudioEngine {
           const g = ctx.createGain()
           src.buffer = buffer
           g.gain.value = 0.7
-          src.connect(g).connect(ctx.destination)
+          src.connect(g).connect(out)
           src.start()
         })
         break

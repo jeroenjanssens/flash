@@ -89,7 +89,12 @@ export interface Settings {
   language: 'nl' | 'en'
   voice: VoiceSetting
   autoplay: boolean
+  /** Sound effects on: kept in step with `sfxVolume` (> 0), for older versions of the app. */
   sounds: boolean
+  /** Volume of spoken words, 0–1. */
+  speechVolume: number
+  /** Volume of sound effects, 0–1 (0 is off). */
+  sfxVolume: number
   theme: Theme
   /** Answers per day. */
   dailyGoal: number
@@ -105,6 +110,8 @@ export const DEFAULT_SETTINGS: Settings = {
   voice: 'random',
   autoplay: true,
   sounds: true,
+  speechVolume: 1,
+  sfxVolume: 1,
   theme: 'system',
   dailyGoal: 30,
   newPerDay: 10,

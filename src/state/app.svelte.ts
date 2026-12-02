@@ -145,7 +145,9 @@ export function startPersistence(): () => void {
       return () => clearTimeout(handle)
     })
     $effect(() => {
-      audio.sounds = app.save?.settings.sounds ?? true
+      const settings = app.save?.settings
+      audio.setVolume('speech', settings?.speechVolume ?? 1)
+      audio.setVolume('sfx', settings?.sfxVolume ?? (settings?.sounds === false ? 0 : 1))
     })
     $effect(() => {
       const theme = app.save?.settings.theme ?? 'system'
@@ -155,8 +157,15 @@ export function startPersistence(): () => void {
       document.documentElement.lang = app.save?.settings.language ?? 'nl'
     })
   })
-  const onHide = () => flush()
-  const onVisibility = () => document.visibilityState === 'hidden' && flush()
+  const onHide = () => {
+    flush()
+    audio.background()
+  }
+  const onVisibility = () => {
+    if (document.visibilityState !== 'hidden') return
+    flush()
+    audio.background()
+  }
   window.addEventListener('pagehide', onHide)
   document.addEventListener('visibilitychange', onVisibility)
   const unlock = () => audio.unlock()
