@@ -63,6 +63,33 @@ describe('card sets', () => {
     )
   })
 
+  it('wrong last time: the last answer in this direction was wrong', () => {
+    const s = save()
+    const other = deck.templates[1]
+    const answer = (card: string, correct: boolean, template = tpl.id, intro = false) =>
+      s.log.push({
+        t: NOW,
+        deck: deck.id,
+        card,
+        template,
+        mode: 'flip',
+        method: 'flip',
+        correct,
+        hints: 0,
+        ms: 1,
+        ...(intro ? { intro } : {}),
+      })
+    answer('fork', false) // wrong, then right: not any more
+    answer('fork', true)
+    answer('spoon', true) // right, then wrong
+    answer('spoon', false)
+    answer('knife', false, other.id) // wrong only in the other direction
+    answer('cup', false) // wrong, then just introduced again: still wrong
+    answer('cup', true, tpl.id, true)
+    expect(ids(cardsInSet(deck, tpl, 'wrong', s)).sort()).toEqual(['cup', 'spoon'])
+    expect(ids(cardsInSet(deck, other, 'wrong', s))).toEqual(['knife'])
+  })
+
   it('still learning leaves out cards that were never seen, and mastered ones', () => {
     const learning = ids(cardsInSet(deck, tpl, 'learning', save()))
     expect(learning).toContain('fork')
@@ -78,8 +105,8 @@ describe('card sets', () => {
   })
 
   it('keeps records only for sets that stay the same', () => {
-    const sets: CardSet[] = ['all', 'tag:kitchen', 'seen', 'unseen', 'learning', 'list']
-    expect(sets.map(isFixedSet)).toEqual([true, true, false, false, false, false])
+    const sets: CardSet[] = ['all', 'tag:kitchen', 'seen', 'unseen', 'learning', 'wrong', 'list']
+    expect(sets.map(isFixedSet)).toEqual([true, true, false, false, false, false, false])
   })
 })
 

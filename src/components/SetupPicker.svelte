@@ -33,7 +33,12 @@
     ),
   )
   const setLabel = (s: CardSet) =>
-    s === 'all' || s === 'seen' || s === 'unseen' || s === 'learning' || s === 'list'
+    s === 'all' ||
+    s === 'seen' ||
+    s === 'unseen' ||
+    s === 'learning' ||
+    s === 'wrong' ||
+    s === 'list'
       ? t(`set.${s}`)
       : tagName(deck, s.slice(4), lang())
 </script>

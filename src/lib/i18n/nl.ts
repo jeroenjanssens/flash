@@ -151,6 +151,7 @@ export const nl = {
   'set.all': 'Alle',
   'set.seen': 'Al gezien',
   'set.unseen': 'Nog niet gezien',
+  'set.wrong': 'Laatst niet goed',
   'set.learning': 'Nog aan het leren',
   'set.list': 'Je fouten',
   'set.noRecords': 'Geen records met deze kaarten: ze veranderen terwijl je leert.',

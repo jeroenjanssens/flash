@@ -148,6 +148,7 @@ export const en = {
   'set.all': 'All',
   'set.seen': 'Seen so far',
   'set.unseen': 'Not seen yet',
+  'set.wrong': 'Wrong last time',
   'set.learning': 'Still learning',
   'set.list': 'Your mistakes',
   'set.noRecords': 'No records with these cards: they change as you learn.',
