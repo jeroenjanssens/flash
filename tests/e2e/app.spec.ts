@@ -491,3 +491,9 @@ test('the overview shows every card with its front and back', async ({ page }) =
   await expect(page.locator('.row-card').first().locator('.face')).toHaveCount(2)
   await expect(page.locator('.row-card').first().locator('.face.back')).toBeVisible()
 })
+
+test('the version on the home page checks for updates', async ({ page }) => {
+  await createProfile(page)
+  await page.getByRole('button', { name: /Zoek naar updates/ }).click()
+  await expect(page.getByText(/Je hebt de nieuwste versie/)).toBeVisible()
+})

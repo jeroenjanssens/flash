@@ -352,6 +352,11 @@ export const nl = {
   'pair.failed': 'Koppelen lukte niet',
 
   'about.title': 'Over Flash',
+  'about.versionShort': 'v{version}',
+  'update.check': 'Zoek naar updates',
+  'update.updating': 'Bijwerken naar versie {version}…',
+  'update.latest': 'Je hebt de nieuwste versie ({version})',
+  'update.failed': 'Kon niet zoeken naar updates',
   'about.version': 'Versie {version}',
   'about.credits':
     'Stemmen: Kokoro (Apache-2.0). Lettertypen: Nunito en Andika (SIL Open Font License).',

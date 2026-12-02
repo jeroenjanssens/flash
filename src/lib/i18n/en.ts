@@ -347,6 +347,11 @@ export const en = {
   'pair.failed': "Couldn't connect",
 
   'about.title': 'About Flash',
+  'about.versionShort': 'v{version}',
+  'update.check': 'Check for updates',
+  'update.updating': 'Updating to version {version}…',
+  'update.latest': 'You have the latest version ({version})',
+  'update.failed': 'Could not check for updates',
   'about.version': 'Version {version}',
   'about.credits': 'Voices: Kokoro (Apache-2.0). Fonts: Nunito and Andika (SIL Open Font License).',
 

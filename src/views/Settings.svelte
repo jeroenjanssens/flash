@@ -3,6 +3,7 @@
   import Icon from '../components/Icon.svelte'
   import ProfileForm from '../components/ProfileForm.svelte'
   import Segmented from '../components/Segmented.svelte'
+  import VersionCheck from '../components/VersionCheck.svelte'
   import type { AnswerStyle, Settings, Theme, VoiceSetting } from '../lib/storage/schema'
   import { audio, currentProfile, save, updateProfile, updateSettings } from '../state/app.svelte'
   import { t } from '../state/i18n.svelte'
@@ -163,6 +164,7 @@
     </section>
 
     <a class="btn" href={href('parent')}><Icon name="user" />{t('nav.parent')}</a>
+    <VersionCheck />
   </div>
 </main>
 

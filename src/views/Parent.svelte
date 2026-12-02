@@ -4,6 +4,7 @@
   import Icon from '../components/Icon.svelte'
   import ProfileForm from '../components/ProfileForm.svelte'
   import Scanner from '../components/Scanner.svelte'
+  import VersionCheck from '../components/VersionCheck.svelte'
   import { parseRepo } from '../lib/deck/library'
   import type { Pairing } from '../lib/pairing'
   import { mergeFamily } from '../lib/storage/gist'
@@ -555,7 +556,7 @@
 
     <section class="panel stack small muted">
       <h2>{t('about.title')}</h2>
-      <p>{t('about.version', { version: __APP_VERSION__ })}</p>
+      <VersionCheck />
       <p>{t('about.credits')}</p>
       <p><a href="https://github.com/jeroenjanssens/flash">github.com/jeroenjanssens/flash</a></p>
     </section>

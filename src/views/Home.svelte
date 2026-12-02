@@ -3,6 +3,7 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Ring from '../components/Ring.svelte'
+  import VersionCheck from '../components/VersionCheck.svelte'
   import { deckCounts, weakest } from '../lib/srs/queue'
   import { answersToday, streak } from '../lib/study/stats'
   import { currentProfile, save } from '../state/app.svelte'
@@ -106,9 +107,14 @@
       </section>
     {/each}
   {/if}
+  <footer><VersionCheck compact /></footer>
 </main>
 
 <style>
+  footer {
+    margin-top: 32px;
+    text-align: center;
+  }
   .hello {
     display: flex;
     flex-wrap: wrap;
