@@ -21,7 +21,7 @@
 
   /**
    * With both: the klankgroepen, each with the pieces of blocks in it. A block that's in two
-   * klankgroepen (ng in zin-gen) is cut in two pieces.
+   * klankgroepen (eeuw in eeu-wen) is cut in two pieces.
    */
   const grouped = $derived.by(() => {
     if (!blocks || !groups) return []
@@ -89,10 +89,13 @@
   .gap {
     white-space: pre;
   }
+  /* A box of its own (not an inline background, which ends where the font says, above the tail
+     of j, g, p and y), with room below for those tails. */
   .block {
+    display: inline-block;
     border-radius: 0.18em;
-    padding: 0 0.1em 0.04em;
-    line-height: 1.15;
+    padding: 0.06em 0.1em 0.22em;
+    line-height: 1;
   }
   .wrong {
     outline: 3px solid var(--bad);

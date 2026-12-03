@@ -41,6 +41,25 @@
   )
   const shown = $derived(onlyTooBig ? tooBigCards : cards)
 
+  /** A page of cards at a time: big decks stay quick, and the sides get measured as you go. */
+  const PAGE_SIZE = 20
+  let page = $state(0)
+  const pages = $derived(Math.max(1, Math.ceil(shown.length / PAGE_SIZE)))
+  const onPage = $derived(shown.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE))
+  let table = $state<HTMLElement>()
+  // Another direction, set or filter starts at the first page.
+  $effect(() => {
+    void [template, set, onlyTooBig]
+    page = 0
+  })
+  $effect(() => {
+    if (page >= pages) page = pages - 1
+  })
+  function go(to: number) {
+    page = Math.min(pages - 1, Math.max(0, to))
+    table?.scrollIntoView({ block: 'start' })
+  }
+
   /** Watch whether a side's content is bigger than the side (after pictures load, on resizes). */
   function fits(node: HTMLElement, key: string) {
     let current = key
@@ -118,13 +137,30 @@
   </div>
 
   {#if tpl}
-    <div class="table" bind:clientWidth={listWidth} style:--zoom={zoom}>
+    {#snippet pager()}
+      {#if pages > 1}
+        <nav class="pager" aria-label={t('overview.pages')}>
+          <button type="button" class="btn" onclick={() => go(page - 1)} disabled={page === 0}
+            ><Icon name="back" />{t('overview.previous')}</button
+          >
+          <span class="muted">{t('overview.page', { page: page + 1, pages })}</span>
+          <button
+            type="button"
+            class="btn"
+            onclick={() => go(page + 1)}
+            disabled={page === pages - 1}>{t('overview.next')}<Icon name="next" /></button
+          >
+        </nav>
+      {/if}
+    {/snippet}
+    <div class="table" bind:this={table} bind:clientWidth={listWidth} style:--zoom={zoom}>
+      {@render pager()}
       <div class="head muted small">
         <span></span><span>{t('overview.front')}</span><span>{t('overview.back')}</span>
       </div>
-      {#each shown as card, i (card.id)}
+      {#each onPage as card, i (card.id)}
         <div class="row-card">
-          <span class="number muted small">{card.ref ?? i + 1}</span>
+          <span class="number muted small">{card.ref ?? page * PAGE_SIZE + i + 1}</span>
           {#each ['front', 'back'] as const as side (side)}
             {@const key = `${card.id}/${side}`}
             <div class="slot" class:too-big={tooBig[key]} use:fits={key}>
@@ -144,6 +180,7 @@
       {:else}
         <p class="muted">{t('cards.none')}</p>
       {/each}
+      {@render pager()}
     </div>
   {/if}
 </main>
@@ -163,6 +200,15 @@
     display: grid;
     gap: 20px;
     margin-top: 20px;
+  }
+  .table {
+    scroll-margin-top: 12px;
+  }
+  .pager {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
   }
   .head,
   .row-card {

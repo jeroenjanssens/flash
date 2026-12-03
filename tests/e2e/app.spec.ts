@@ -497,3 +497,15 @@ test('the version on the home page checks for updates', async ({ page }) => {
   await page.getByRole('button', { name: /Zoek naar updates/ }).click()
   await expect(page.getByText(/Je hebt de nieuwste versie/)).toBeVisible()
 })
+
+test('the overview shows 20 cards per page', async ({ page }) => {
+  await createProfile(page)
+  await page.goto('/#/deck/5c8e1f0a-2b7d-4c39-9e64-1a3f7b2d8c50/overview')
+  await expect(page.locator('.row-card')).toHaveCount(20)
+  await expect(page.getByText('Pagina 1 van 3').first()).toBeVisible()
+  await page.getByRole('button', { name: 'Volgende' }).first().click()
+  await expect(page.getByText('Pagina 2 van 3').first()).toBeVisible()
+  await expect(page.locator('.row-card').first().locator('.number')).toHaveText('3.b04')
+  await page.getByRole('button', { name: 'Volgende' }).first().click()
+  await expect(page.locator('.row-card')).toHaveCount(6)
+})

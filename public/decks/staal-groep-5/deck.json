@@ -3,9 +3,9 @@
   "format": "flash-deck",
   "formatVersion": 1,
   "id": "0b6f2c43-7f53-4d0e-9a5c-6c2d0e8a7b15",
-  "revision": 14,
+  "revision": 15,
   "createdAt": "2026-11-27T16:48:19+01:00",
-  "updatedAt": "2026-11-28T11:38:09+01:00",
+  "updatedAt": "2026-12-03T11:13:41+01:00",
   "title": {
     "nl": "Staal spelling groep 5",
     "en": "Staal spelling, group 5"
@@ -958,7 +958,7 @@
         "word": {
           "text": "brengen",
           "blocks": "b/m|r/m|e/k|ng/m|e/s|n/m",
-          "syllables": "bren|gen",
+          "syllables": "breng|en",
           "audio": {
             "male": "media/audio/male/aX579SmgIh-word.mp3"
           }
@@ -991,7 +991,7 @@
         "word": {
           "text": "wringen",
           "blocks": "w/m|r/m|i/k|ng/m|e/s|n/m",
-          "syllables": "wrin|gen",
+          "syllables": "wring|en",
           "audio": {
             "male": "media/audio/male/ETP7kaiKbq-word.mp3"
           }
@@ -1024,7 +1024,7 @@
         "word": {
           "text": "zanger",
           "blocks": "z/m|a/k|ng/m|e/s|r/m",
-          "syllables": "zan|ger",
+          "syllables": "zang|er",
           "audio": {
             "male": "media/audio/male/r1MfyQrARQ-word.mp3"
           }
@@ -1123,7 +1123,7 @@
         "word": {
           "text": "tangen",
           "blocks": "t/m|a/k|ng/m|e/s|n/m",
-          "syllables": "tan|gen",
+          "syllables": "tang|en",
           "audio": {
             "male": "media/audio/male/MsFzz8IVxV-word.mp3"
           }
@@ -1156,7 +1156,7 @@
         "word": {
           "text": "triangel",
           "blocks": "t/m|r/m|i/l|a/k|ng/m|e/s|l/m",
-          "syllables": "tri|an|gel",
+          "syllables": "tri|ang|el",
           "audio": {
             "male": "media/audio/male/1XMFTRsU2c-word.mp3"
           }
@@ -1222,7 +1222,7 @@
         "word": {
           "text": "kringen",
           "blocks": "k/m|r/m|i/k|ng/m|e/s|n/m",
-          "syllables": "krin|gen",
+          "syllables": "kring|en",
           "audio": {
             "male": "media/audio/male/yZDgzVR7cJ-word.mp3"
           }
@@ -1490,7 +1490,7 @@
         "word": {
           "text": "kachel",
           "blocks": "k/m|a/k|ch/m|e/s|l/m",
-          "syllables": "ka|chel",
+          "syllables": "kach|el",
           "audio": {
             "male": "media/audio/male/LIDfe3Xxbg-word.mp3"
           }
@@ -1688,7 +1688,7 @@
         "word": {
           "text": "danken",
           "blocks": "d/m|a/k|nk/m|e/s|n/m",
-          "syllables": "dan|ken",
+          "syllables": "dank|en",
           "audio": {
             "male": "media/audio/male/Kgssiwe2R9-word.mp3"
           }
@@ -1721,7 +1721,7 @@
         "word": {
           "text": "vinken",
           "blocks": "v/m|i/k|nk/m|e/s|n/m",
-          "syllables": "vin|ken",
+          "syllables": "vink|en",
           "audio": {
             "male": "media/audio/male/uK49ZXFai7-word.mp3"
           }
@@ -1820,7 +1820,7 @@
         "word": {
           "text": "bonken",
           "blocks": "b/m|o/k|nk/m|e/s|n/m",
-          "syllables": "bon|ken",
+          "syllables": "bonk|en",
           "audio": {
             "male": "media/audio/male/Ms0bn169Fm-word.mp3"
           }
@@ -2513,7 +2513,7 @@
         "word": {
           "text": "verhongeren",
           "blocks": "v/m|e/s|r/m|h/m|o/k|ng/m|e/s|r/m|e/s|n/m",
-          "syllables": "ver|hon|ge|ren",
+          "syllables": "ver|hong|e|ren",
           "audio": {
             "male": "media/audio/male/6Y3Bmr63L7-word.mp3"
           }
@@ -4332,7 +4332,7 @@
         "word": {
           "text": "tangetje",
           "blocks": "t/m|a/k|ng/m|e/s|t/m|j/m|e/s",
-          "syllables": "tan|get|je",
+          "syllables": "tang|et|je",
           "audio": {
             "male": "media/audio/male/frzBUKaJvC-word.mp3"
           }
@@ -8017,7 +8017,7 @@
         "word": {
           "text": "lachertje",
           "blocks": "l/m|a/k|ch/m|e/s|r/m|t/m|j/m|e/s",
-          "syllables": "la|cher|tje",
+          "syllables": "lach|er|tje",
           "audio": {
             "male": "media/audio/male/Ngkayq1Rcj-word.mp3"
           }
@@ -9566,7 +9566,7 @@
         "word": {
           "text": "pingelen",
           "blocks": "p/m|i/k|ng/m|e/s|l/m|e/s|n/m",
-          "syllables": "pin|ge|len",
+          "syllables": "ping|e|len",
           "audio": {
             "male": "media/audio/male/NAxCxo5jy5-word.mp3"
           }
@@ -9589,7 +9589,7 @@
         "word": {
           "text": "twinkelen",
           "blocks": "t/m|w/m|i/k|nk/m|e/s|l/m|e/s|n/m",
-          "syllables": "twin|ke|len",
+          "syllables": "twink|e|len",
           "audio": {
             "male": "media/audio/male/oUJzOMdvPN-word.mp3"
           }
@@ -17519,7 +17519,7 @@
         "word": {
           "text": "engel",
           "blocks": "e/k|ng/m|e/s|l/m",
-          "syllables": "en|gel",
+          "syllables": "eng|el",
           "audio": {
             "male": "media/audio/male/YEjNzymmUg-word.mp3"
           }
@@ -17552,7 +17552,7 @@
         "word": {
           "text": "vinger",
           "blocks": "v/m|i/k|ng/m|e/s|r/m",
-          "syllables": "vin|ger",
+          "syllables": "ving|er",
           "audio": {
             "male": "media/audio/male/LnFzi6Ch3A-word.mp3"
           }
@@ -17585,7 +17585,7 @@
         "word": {
           "text": "zwanger",
           "blocks": "z/m|w/m|a/k|ng/m|e/s|r/m",
-          "syllables": "zwan|ger",
+          "syllables": "zwang|er",
           "audio": {
             "male": "media/audio/male/OD0xhryO8q-word.mp3"
           }

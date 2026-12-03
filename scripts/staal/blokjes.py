@@ -152,13 +152,15 @@ ONSET_PAIRS = {"bl", "br", "dr", "fl", "fr", "gl", "gr", "kl", "kn", "kr", "pl",
 
 def klankgroepen(word: str, parts: list[str] | None = None, prefix: bool = False,
                  sounds: str | None = None) -> str:
-    """The word split into klankgroepen, with `|` between them: bo|men, bo|mmen, zin|gen, ijs|baan.
+    """The word split into klankgroepen, with `|` between them: bo|men, bo|mmen, zing|en, ijs|baan.
 
     The klankgroepen are the ones you hear, as in Staal: between two vowels, one consonant goes to
-    the next klankgroep (bo-men, la-chen), and so does a doubled one (bo-mmen, ba-kker: the
-    klankgroep ends in its short vowel, the doubling belongs to the next); of two or more others,
-    the last one goes, or a pair (or trio) that can start a klankgroep (ze-bra, mon-ster); ng and nk
-    are split (zin-gen, dan-ken), and so is the w of eeuw, ieuw and uw before a vowel (eeu-wen).
+    the next klankgroep (bo-men), and so does a doubled one (bo-mmen, ba-kker: the klankgroep ends
+    in its short vowel, the doubling belongs to the next); of two or more others, the last one
+    goes, or a pair (or trio) that can start a klankgroep (ze-bra, mon-ster). A klankgroep ends
+    after the whole ng, nk or ch, which are one sound (zing-en, bank-en, lach-en: Squla,
+    https://www.squla.nl/spelling/klankgroepen); the w of eeuw, ieuw and uw before a vowel is
+    split off (eeu-wen).
     A samenstelling is split between its words first (`parts`), ver- before a vowel stays together
     (ver-eist), and nothing is split across a space or an apostrophe. `sounds` are the word's
     blokjes (a notation, e.g. corrected by hand: pri-eel), so both agree on what the sounds are.
@@ -202,9 +204,7 @@ def klankgroepen(word: str, parts: list[str] | None = None, prefix: bool = False
     toks = [(t, "v" if k in "kls" else k) for t, k in given] if sounds else tokens(word)
     for i, (text, kind) in enumerate(toks):
         nxt_vowel = i + 1 < len(toks) and toks[i + 1][1] in "vltdrs"
-        if kind == "m" and text.lower() in ("ng", "nk"):
-            units += [(text[0], False), (text[1], False)]
-        elif kind == "r" and nxt_vowel:
+        if kind == "r" and nxt_vowel:
             units += [(text[:-1], True), (text[-1], False)]  # eeu-wen
         else:
             units.append((text, kind in "vltdrs"))
@@ -217,6 +217,9 @@ def klankgroepen(word: str, parts: list[str] | None = None, prefix: bool = False
             continue  # a space or an apostrophe
         if not between:
             cuts.add(b)  # pi-a-no
+            continue
+        if letters == ["ng"] or letters == ["nk"] or (letters == ["ch"] and len(units[a][0]) == 1):
+            cuts.add(b)  # zing-en, bank-en, lach-en: the klankgroep ends after the whole sound
             continue
         take = 1  # how many consonants go to the next klankgroep
         if len(letters) >= 2 and letters[0] == letters[1]:
@@ -279,7 +282,7 @@ def _hyphenation(word: str) -> set[int] | None:
 
 
 # Words whose klankgroepen you hear differently from how they're hyphenated (met-een).
-HEARD = {"meteen": "me|teen"}
+HEARD = {"meteen": "me|teen", "ingang": "in|gang", "ingooien": "in|gooi|en", "inkorten": "in|kor|ten"}
 
 
 def staal_klankgroepen(word: str, parts: list[str] | None = None, prefix: bool = False,
@@ -308,6 +311,11 @@ def staal_klankgroepen(word: str, parts: list[str] | None = None, prefix: bool =
     # Doubled consonants: bom-men → bo-mmen, where our rules put the cut there too.
     cuts = {c - 1 if 0 < c < n and w[c - 1] == w[c] and w[c] not in VOWEL_LETTERS and c - 1 in mine
             else c for c in cuts}
+    # ng, nk and ch are one sound, which ends the klankgroep (zing-en, bank-en, lach-en), where our
+    # rules say so too (not where two words meet: wijn-glas, een-den-kooi).
+    cuts = {c + 1 if 0 < c < n - 1 and w[c - 1:c + 1] in ("ng", "nk") and c + 1 in mine
+            else c + 2 if w[c:c + 2] == "ch" and c + 2 in mine
+            else c for c in cuts}
     # Two vowels next to each other: our cut between them (pi-a-no).
     cuts |= {c for c in mine if w[c - 1] in VOWEL_LETTERS and w[c] in VOWEL_LETTERS}
     # One letter at the start or end of a run of letters: our cut there (o-pa, 's a-vonds); and a
@@ -329,7 +337,8 @@ def staal_klankgroepen(word: str, parts: list[str] | None = None, prefix: bool =
             if pattern == ending + 1 and w[ending] == "t":
                 ending = pattern  # krant-je
             cuts = (cuts - near) | {ending}
-    # Never inside a sound that's one block (ie in pri-eel stays whole; ng, nk and eeu-w may be cut).
+    # Never inside a sound that's one block (ie in pri-eel stays whole; ng and nk may be cut where two
+    # words meet, and eeu-w before a vowel).
     if sounds:
         at = 0
         for b in sounds.split("|"):
@@ -339,7 +348,7 @@ def staal_klankgroepen(word: str, parts: list[str] | None = None, prefix: bool =
             at += len(text)
     # A klankgroep that starts with one vowel, a consonant and a vowel is two (te-gen-o-ver).
     for c in sorted(cuts | {0}):
-        g = w[c:]
+        g = w[c:min((x for x in cuts if x > c), default=n)]  # up to the next klankgroep
         if len(g) > 3 and g[0] in VOWEL_LETTERS and g[1] not in VOWEL_LETTERS and g[2] in VOWEL_LETTERS \
                 and g[1:3] not in ("ij",) and not (c > 0 and w[c - 1] in VOWEL_LETTERS):
             cuts.add(c + 1)

@@ -105,7 +105,7 @@ is complete, …). The ideas come from Anki:
   stomme klinker (orange), `m` medeklinker (blue), `d` 3-teken klinker (*aai*, double
   underline), `r` rest klinker (*eeuw*, dotted underline), `x` not a block (a space or an
   apostrophe). The blocks must spell the text. Learners can show words in blocks per template.
-  They can also have **`syllables`**: the klankgroepen, separated by `|` (`"bo|men"`, `"zin|gen"`);
+  They can also have **`syllables`**: the klankgroepen, separated by `|` (`"bo|men"`, `"zing|en"`);
   without the `|`s they must be the text. Learners can show words in coloured klankgroepen per
   template too.
 - Media: `{ "src": "media/…" }`, plus optionally `type` (MIME type), `width` and `height` (so the
